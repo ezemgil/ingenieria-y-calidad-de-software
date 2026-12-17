@@ -1,0 +1,814 @@
+{
+  "documents": [
+    {
+      "path": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "type": "EXAMEN",
+      "title": "Primer Parcial ICS 4K4 Tema B — Draft NBA (enunciado + resolución, nota 8)",
+      "author": "Cátedra ICS UTN FRC (docente: Laura Covara); resolución de [alumno]",
+      "year": "2024",
+      "pages": 9,
+      "lang": "es",
+      "primary_topic": "U2.7",
+      "summary": "P1 práctico del 10/05/2024: MVP, tarjeta de US \"Enviar oferta a jugador\" con estimación, US canónica y 5 preguntas teóricas (empírico vs definido, triple restricción, ciclo de vida proyecto vs producto, MVP vs MMP, INVEST y Ready). Resolución manuscrita corregida: 84/100, nota 8.",
+      "quality_notes": "Escaneo CamScanner sin capa de texto (pdftoppm no disponible; imágenes JPEG extraídas con node). Cada página trae además un sello \"Escaneado con CamScanner\". Transcripción en TRANSCRIPCION.md."
+    },
+    {
+      "path": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/TRANSCRIPCION.md",
+      "type": "EXAMEN",
+      "title": "Transcripción — P1 2024 4K4 Tema B Draft NBA",
+      "author": "Transcripción del PDF",
+      "year": "2024",
+      "pages": 0,
+      "lang": "es",
+      "primary_topic": "U2.7",
+      "summary": "Transcripción de consignas, síntesis del dominio, resolución manuscrita, correcciones (18+31+35) y lecciones.",
+      "quality_notes": "La descripción del dominio está sintetizada, no transcripta palabra por palabra; las consignas son textuales."
+    },
+    {
+      "path": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "type": "EXAMEN",
+      "title": "Primer Parcial ICS 4K3 Tema B — Venta Cambalache Solidario (práctico + multiple choice)",
+      "author": "Cátedra ICS UTN FRC; resolución de [alumno]",
+      "year": "2025",
+      "pages": 8,
+      "lang": "es",
+      "primary_topic": "U2.7",
+      "summary": "P1 del 27/09/2025: práctico (MVP, US de rendición detallada por beneficiarios con estimación, canónica) con 48/50 (\"diez\") y multiple choice de 10 preguntas (Brooks, triple restricción, tiempo en ágil, principios ágiles, release planning, estimaciones/WSJF, roles Scrum, gestión tradicional, gestión de cambios, auditoría SCM) con 20/50.",
+      "quality_notes": "Fotos sin capa de texto. Las p. 7-8 (multiple choice) tienen el encabezado \"Diseño de Sistemas de Información — Examen Final 23/09/2025\" (plantilla reutilizada), pero el contenido es de ICS. Curso 4K3 sólo según el nombre de la carpeta. Clave del MC inferida de las marcas rojas del docente."
+    },
+    {
+      "path": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/TRANSCRIPCION.md",
+      "type": "EXAMEN",
+      "title": "Transcripción — P1 2025 4K3 Tema B Cambalache Solidario",
+      "author": "Transcripción del PDF",
+      "year": "2025",
+      "pages": 0,
+      "lang": "es",
+      "primary_topic": "U2.7",
+      "summary": "Transcripción del práctico y del multiple choice, tabla de respuestas y puntajes por pregunta, clave inferida y lecciones.",
+      "quality_notes": "Clave del MC inferida (letras en rojo del docente); el puntaje del ítem 2 (31) se dedujo del total 48."
+    },
+    {
+      "path": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "type": "EXAMEN",
+      "title": "Recuperatorio teórico (multiple choice) 2023 Turno Noche — hojas 2 y 3",
+      "author": "Cátedra ICS UTN FRC",
+      "year": "2023",
+      "pages": 2,
+      "lang": "es",
+      "primary_topic": "U2.3",
+      "summary": "Preguntas 1-15 de multiple choice: Brooks, 3C de US, proyecto, variables ágiles, línea base, daily, DoD, INVEST, principios ágiles, ítem de configuración, repositorio, Product Backlog; la pregunta abierta 16 (story points vs horas) sólo se ve por transparencia.",
+      "quality_notes": "Fotos de celular; faltan las hojas 1 y 4 y la Hoja de Resultados. No hay respuestas (salvo la Q2 C encerrada) ni corrección. Que sea recuperatorio del P1 surge sólo del nombre de carpeta/archivo. La opción D de la Q11 dice \"C y D son correctas\" (error del enunciado)."
+    },
+    {
+      "path": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/TRANSCRIPCION.md",
+      "type": "EXAMEN",
+      "title": "Transcripción — Recuperatorio teórico 2023 Noche",
+      "author": "Transcripción del PDF",
+      "year": "2023",
+      "pages": 0,
+      "lang": "es",
+      "primary_topic": "U2.3",
+      "summary": "Transcripción textual de las 15 preguntas + consigna y pregunta 16 leídas por transparencia.",
+      "quality_notes": "Sin corrección docente; no incluye respuestas correctas (no inventadas)."
+    },
+    {
+      "path": "Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
+      "type": "EXAMEN",
+      "title": "Hoja 4 de un parcial 2024 — preguntas teóricas (Scrum, error bloqueante, inspección, CMMI)",
+      "author": "Cátedra ICS UTN FRC",
+      "year": "2024",
+      "pages": 1,
+      "lang": "es",
+      "primary_topic": "U2.5",
+      "summary": "Sección de 50 puntos con 5 preguntas a desarrollar: Scrum Master ante conflicto en la Daily, PO ante una Sprint Review sin build oficial, significado de error bloqueante, tiempo máximo de una inspección y características de organizaciones inmaduras según CMMI.",
+      "quality_notes": "No se puede determinar si es P1 o P2: el contenido U4 y el ítem previo de 30 puntos sugieren P2; la plantilla es igual a la del P1 2024 4K4. Sin respuestas ni corrección. exam=\"SIN_IDENTIFICAR\" en questions."
+    },
+    {
+      "path": "Examenes/Sin_identificar/TRANSCRIPCION.md",
+      "type": "EXAMEN",
+      "title": "Transcripción — Hoja 4 sin identificar (2024)",
+      "author": "Transcripción de la foto",
+      "year": "2024",
+      "pages": 0,
+      "lang": "es",
+      "primary_topic": "U2.5",
+      "summary": "Transcripción textual de los incisos a-e y la evidencia sobre si es P1 o P2.",
+      "quality_notes": "Fecha y número de parcial no visibles."
+    }
+  ],
+  "sections": [],
+  "concepts": [],
+  "questions": [
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 1 (a,b)",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "practico",
+      "text": "Como PO definir el MVP del Draft NBA: listar las US (frase verbal) y explicar/justificar el alcance (18 p). Alumno 18/18.",
+      "topics": [
+        "U2.7",
+        "U2.3"
+      ],
+      "concepts": [
+        "MVP (Mínimo Producto Viable)",
+        "User Story",
+        "Frase verbal"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 2a",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "practico",
+      "text": "Tarjeta completa de 1 US de \"Enviar oferta a jugador\" (frase verbal, descripción, criterios de aceptación, pruebas de usuario) con estimación en story points justificada por componente y relación con otras US (parte de 32 p). Alumno 31/32.",
+      "topics": [
+        "U2.3",
+        "U2.4"
+      ],
+      "concepts": [
+        "Tarjeta de User Story",
+        "Criterios de aceptación",
+        "Pruebas de usuario",
+        "Story points",
+        "Incertidumbre",
+        "Esfuerzo",
+        "Complejidad"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 2b",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "practico",
+      "text": "Indicar la US canónica por su frase verbal y justificar la elección.",
+      "topics": [
+        "U2.4"
+      ],
+      "concepts": [
+        "US canónica",
+        "Estimación relativa"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 3a",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "teorico",
+      "text": "¿Proceso empírico o definido para este proyecto? Diferencia entre una iteración en un proceso empírico y en uno definido dentro de un ciclo de vida iterativo e incremental (10 p). Alumno 5/10 \"Incompleto\".",
+      "topics": [
+        "U1.2"
+      ],
+      "concepts": [
+        "Proceso empírico",
+        "Proceso definido",
+        "Ciclo de vida iterativo e incremental",
+        "Inspección y adaptación"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 3b",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "teorico",
+      "text": "En gestión tradicional, cómo ajustar las variables de la triple restricción según lo planteado por el presidente de la NBA (10 p). Alumno 10/10.",
+      "topics": [
+        "U2.1"
+      ],
+      "concepts": [
+        "Triple restricción",
+        "Alcance",
+        "Tiempo",
+        "Costo"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 3c",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "teorico",
+      "text": "Diferencia entre ciclo de vida del proyecto y ciclo de vida del producto aplicada al dominio (10 p). Alumno 10/10.",
+      "topics": [
+        "U1.3"
+      ],
+      "concepts": [
+        "Ciclo de vida del proyecto",
+        "Ciclo de vida del producto",
+        "Proyecto",
+        "Producto"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 3d",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "teorico",
+      "text": "¿El MVP definido podría ser también el MMP? Justificar (10 p). Alumno respondió que sí: 0/10 (X).",
+      "topics": [
+        "U2.7"
+      ],
+      "concepts": [
+        "MVP (Mínimo Producto Viable)",
+        "MMP (Mínimo Producto Comercializable)"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
+      "loc": "p. 1 / ítem 3e",
+      "exam": "P1",
+      "year": "2024",
+      "course": "4K4",
+      "kind": "teorico",
+      "text": "¿INVEST forma parte del criterio de Ready? Definir un criterio de Ready propio para el ejercicio (10 p). Alumno 10/10.",
+      "topics": [
+        "U2.3"
+      ],
+      "concepts": [
+        "INVEST",
+        "Definition of Ready"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 1 / ítem 1 (a,b)",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "practico",
+      "text": "Como PO definir el MVP de Venta Cambalache Solidario: US por frase verbal + alcance y justificación (18 p). Alumno 17/18.",
+      "topics": [
+        "U2.7",
+        "U2.3"
+      ],
+      "concepts": [
+        "MVP (Mínimo Producto Viable)",
+        "Hipótesis de MVP",
+        "User Story"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 1 / ítem 2a",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "practico",
+      "text": "Tarjeta completa de la US de generación de la rendición detallada de beneficiarios (frase, descripción, criterios, pruebas) con estimación en story points justificada (parte de 32 p). Alumno 31/32; observación \"otras fallas\" en las pruebas.",
+      "topics": [
+        "U2.3",
+        "U2.4"
+      ],
+      "concepts": [
+        "Tarjeta de User Story",
+        "Criterios de aceptación",
+        "Pruebas de usuario",
+        "Story points"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 1 / ítem 2b",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "practico",
+      "text": "Indicar la US canónica por frase verbal y justificar (alumno: \"Registrar grado\", 1 SP).",
+      "topics": [
+        "U2.4"
+      ],
+      "concepts": [
+        "US canónica"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 6 / MC 1",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Low-code y desarrolladores junior: afirmaciones coherentes con Fred Brooks (dificultades esenciales vs accidentales). Clave inferida A,B,D; alumno 2/5.",
+      "topics": [
+        "U1.1"
+      ],
+      "concepts": [
+        "No Silver Bullet (Brooks)",
+        "Dificultades esenciales",
+        "Dificultades accidentales"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 6 / MC 2",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Proyecto bancario con plazo adelantado, sin reducir alcance ni aumentar presupuesto: afirmaciones consistentes con la triple restricción. Clave inferida A,B,C; alumno 2/5.",
+      "topics": [
+        "U2.1"
+      ],
+      "concepts": [
+        "Triple restricción",
+        "Calidad"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 6 / MC 3",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Cliente pide sprints más cortos: afirmaciones coherentes con la gestión del tiempo en ágil. Clave inferida A,C,D; alumno 1/5.",
+      "topics": [
+        "U2.5",
+        "U2.2"
+      ],
+      "concepts": [
+        "Sprint",
+        "Timebox",
+        "Deuda técnica"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 7 / MC 4",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Reducir la documentación formal de requerimientos: prácticas que lo justifican según los principios ágiles. Clave inferida B,D,E; alumno 5/5.",
+      "topics": [
+        "U2.2",
+        "U2.3"
+      ],
+      "concepts": [
+        "Manifiesto Ágil",
+        "Product Backlog",
+        "Comunicación cara a cara"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 7 / MC 5",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Elementos que influyen directamente en la planificación de un release en Scrum. Clave inferida A,B,D; alumno 1/5.",
+      "topics": [
+        "U2.5",
+        "U2.4"
+      ],
+      "concepts": [
+        "Planificación de release",
+        "Velocidad (Velocity)",
+        "Definition of Done",
+        "Capacidad del equipo"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 7 / MC 6",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Afirmaciones verdaderas sobre estimaciones ágiles (story points relativos, Planning Poker, WSJF). Clave inferida A,C,E; alumno 2/5.",
+      "topics": [
+        "U2.4"
+      ],
+      "concepts": [
+        "Story points",
+        "Planning Poker",
+        "WSJF (Weighted Shortest Job First)"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 7 / MC 7",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Roles y responsabilidades en Scrum (SM no toma decisiones técnicas, desarrolladores deciden el cómo, PO define el qué). Clave inferida A,C,E; alumno 0/5 (marcó D, incorrecta).",
+      "topics": [
+        "U2.5"
+      ],
+      "concepts": [
+        "Scrum Master",
+        "Product Owner",
+        "Developers",
+        "Sprint Review"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 8 / MC 8",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Planificación tradicional con presión para acortar plazos: buenas prácticas (contingencia, documentar supuestos, estimaciones realistas). Clave inferida A,B,D; alumno 2/5.",
+      "topics": [
+        "U2.1"
+      ],
+      "concepts": [
+        "Cronograma",
+        "Márgenes de contingencia",
+        "Supuestos",
+        "Estimación tradicional"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 8 / MC 9",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Cambio de alcance en un proyecto tradicional: buenas prácticas (evaluar impacto, gestión de cambios, renegociar cronograma). Clave inferida A,C,E; alumno 0/5 (marcó B, incorrecta).",
+      "topics": [
+        "U2.1"
+      ],
+      "concepts": [
+        "Gestión de cambios",
+        "Alcance",
+        "Triple restricción"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
+      "loc": "p. 8 / MC 10",
+      "exam": "P1",
+      "year": "2025",
+      "course": "4K3",
+      "kind": "multiple_choice",
+      "text": "Auditoría de configuración funcional que detecta ICs sin trazabilidad: buenas prácticas de auditoría SCM. Clave inferida B,D,E; alumno 5/5.",
+      "topics": [
+        "U3.1",
+        "U4.3"
+      ],
+      "concepts": [
+        "Auditoría funcional de configuración",
+        "Ítem de configuración",
+        "Control de cambios",
+        "Trazabilidad"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 1",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Características esenciales del software según Brooks (\"No existen balas de plata\").",
+      "topics": [
+        "U1.1"
+      ],
+      "concepts": [
+        "No Silver Bullet (Brooks)",
+        "Complejidad",
+        "Conformidad/Adaptabilidad",
+        "Modificabilidad",
+        "Invisibilidad"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 2",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Las tres partes de una user story (Card, Conversation, Confirmation). El alumno encerró la C.",
+      "topics": [
+        "U2.3"
+      ],
+      "concepts": [
+        "3C de la User Story"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 3",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Aspecto que distingue a la ingeniería de software de otras ingenierías (intangibilidad del producto).",
+      "topics": [
+        "U1.1"
+      ],
+      "concepts": [
+        "Intangibilidad del software"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 4",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Qué variables del proyecto se asumen fijas/variables en el enfoque ágil.",
+      "topics": [
+        "U2.2",
+        "U2.1"
+      ],
+      "concepts": [
+        "Triángulo de hierro invertido",
+        "Alcance variable"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 5",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Qué debe cumplirse para hablar de un \"proyecto\" (temporal, resultados únicos, orientado a objetivos, elaboración gradual).",
+      "topics": [
+        "U2.1"
+      ],
+      "concepts": [
+        "Proyecto",
+        "Elaboración gradual"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 6",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Qué son las user stories (necesidad, especificación, ítem de planificación, token para una conversación, mecanismo para diferir una conversación).",
+      "topics": [
+        "U2.3"
+      ],
+      "concepts": [
+        "User Story"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 7",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Concepto definido como especificación/producto revisado formalmente que sirve de base y sólo cambia por procedimiento formal.",
+      "topics": [
+        "U3.1"
+      ],
+      "concepts": [
+        "Línea base"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 8",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Pregunta no relevante para una daily meeting.",
+      "topics": [
+        "U2.5"
+      ],
+      "concepts": [
+        "Daily Scrum"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 1 / pregunta 9",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "V/F: el criterio de Done es un checklist exhaustivo que asegura que sólo lo completamente hecho se entrega, en funcionalidad y calidad.",
+      "topics": [
+        "U2.5"
+      ],
+      "concepts": [
+        "Definition of Done"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 / pregunta 10",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Por qué Brooks separa las dificultades en dos categorías (esenciales/accidentales).",
+      "topics": [
+        "U1.1"
+      ],
+      "concepts": [
+        "No Silver Bullet (Brooks)",
+        "Dificultades esenciales",
+        "Dificultades accidentales"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 / pregunta 11",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Síntoma de problema de la US \"Como responsable de Carrera quiero definir un plan de carrera rápidamente\" (no negociable / no testeable).",
+      "topics": [
+        "U2.3"
+      ],
+      "concepts": [
+        "INVEST",
+        "Testeable"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 / pregunta 12",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Afirmaciones correctas sobre métodos ágiles (no implementar más de lo acordado, cambios durante la iteración, excelencia técnica, proceso definido por el equipo).",
+      "topics": [
+        "U2.2"
+      ],
+      "concepts": [
+        "Manifiesto Ágil",
+        "Principios ágiles"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 / pregunta 13",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Cómo se reconoce un ítem de configuración.",
+      "topics": [
+        "U3.1"
+      ],
+      "concepts": [
+        "Ítem de configuración",
+        "Plan de gestión de configuración"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 / pregunta 14",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Concepto asociado a mantener la integridad, compartir información con control de accesos e historia de cada IC (repositorio).",
+      "topics": [
+        "U3.1"
+      ],
+      "concepts": [
+        "Repositorio",
+        "Ítem de configuración"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 / pregunta 15",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "multiple_choice",
+      "text": "Cómo debe el PO descomponer temas de alto nivel del Product Backlog en user stories.",
+      "topics": [
+        "U2.3",
+        "U2.5"
+      ],
+      "concepts": [
+        "Product Backlog",
+        "Épica",
+        "Refinamiento del Product Backlog"
+      ]
+    },
+    {
+      "source": "Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
+      "loc": "p. 2 (dorso, por transparencia) / pregunta 16",
+      "exam": "RECUP",
+      "year": "2023",
+      "course": "",
+      "kind": "teorico",
+      "text": "Pregunta abierta: justificar por qué es cierta la frase \"No existe una relación lineal de Story Points a Horas\".",
+      "topics": [
+        "U2.4"
+      ],
+      "concepts": [
+        "Story points",
+        "Estimación relativa"
+      ]
+    },
+    {
+      "source": "Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
+      "loc": "foto / inciso a",
+      "exam": "SIN_IDENTIFICAR",
+      "year": "2024",
+      "course": "",
+      "kind": "teorico",
+      "text": "Juan, Scrum Master, en una Daily donde el equipo discute a fondo y se culpa entre sí: ¿qué debería hacer?",
+      "topics": [
+        "U2.5"
+      ],
+      "concepts": [
+        "Scrum Master",
+        "Daily Scrum"
+      ]
+    },
+    {
+      "source": "Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
+      "loc": "foto / inciso b",
+      "exam": "SIN_IDENTIFICAR",
+      "year": "2024",
+      "course": "",
+      "kind": "teorico",
+      "text": "Sprint Review en la que el build oficial no está disponible y el equipo ofrece una demo en el ambiente de desarrollo: ¿qué debería hacer el PO?",
+      "topics": [
+        "U2.5"
+      ],
+      "concepts": [
+        "Sprint Review",
+        "Product Owner",
+        "Incremento",
+        "Definition of Done"
+      ]
+    },
+    {
+      "source": "Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
+      "loc": "foto / inciso c",
+      "exam": "SIN_IDENTIFICAR",
+      "year": "2024",
+      "course": "",
+      "kind": "teorico",
+      "text": "\"El error es bloqueante\": ¿qué significa? ¿qué se puede hacer para solucionarlo?",
+      "topics": [
+        "U4.4"
+      ],
+      "concepts": [
+        "Severidad de defectos",
+        "Defecto bloqueante"
+      ]
+    },
+    {
+      "source": "Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
+      "loc": "foto / inciso d",
+      "exam": "SIN_IDENTIFICAR",
+      "year": "2024",
+      "course": "",
+      "kind": "teorico",
+      "text": "Tiempo máximo aconsejable para una reunión de Inspección al revisar casos de prueba; justificar.",
+      "topics": [
+        "U4.5"
+      ],
+      "concepts": [
+        "Inspección",
+        "Revisión técnica"
+      ]
+    },
+    {
+      "source": "Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
+      "loc": "foto / inciso e",
+      "exam": "SIN_IDENTIFICAR",
+      "year": "2024",
+      "course": "",
+      "kind": "teorico",
+      "text": "Según CMMI, características de las organizaciones inmaduras.",
+      "topics": [
+        "U4.2"
+      ],
+      "concepts": [
+        "CMMI",
+        "Organización inmadura"
+      ]
+    }
+  ]
+}

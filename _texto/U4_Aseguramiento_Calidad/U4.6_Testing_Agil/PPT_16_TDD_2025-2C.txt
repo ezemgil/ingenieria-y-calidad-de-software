@@ -1,0 +1,241 @@
+# FUENTE: U4_Aseguramiento_Calidad/U4.6_Testing_Agil/PPT_16_TDD_2025-2C.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería de Software
+Docentes: Judith Meles & Laura Covaro
+
+Test Driven
+Development
+
+(TDD)
+
+                                                      Judith Meles – Laura Covaro – Cecilia Massano
+
+                                                                                         Cecilia Massano
+
+=== [p. 2] ===
+2  TDD
+
+   “El acto de diseñar tests es uno de los
+   mecanismos conocidos más efectivos para
+   prevenir errores…El proceso mental que
+   debe desarrollarse para crear tests útiles
+   puede descubrir y eliminar problemas en
+   todas las etapas del desarrollo”
+
+   B. Beizer
+   “Test-Driven Development”: Kent Beck. XP
+
+=== [p. 3] ===
+3  Desarrollo tradicional vs TDD
+
+   Desarrollo tradicional                               TDD
+
+   Diseñar  Desarrollar                                 Diseñar Probar
+
+            Probar                                      Desarrollar
+
+    Los desarrolladores diseñas las pruebas unitarias   Los desarrolladores diseñas las pruebas unitarias
+         después de escribir el código                        antes de escribir el código
+
+    El aseguramiento y control de calidad es más        El aseguramiento y control de calidad es mas
+         reactivo                                             proactivo
+
+=== [p. 4] ===
+Cómo ver el
+desarrollo
+de software
+ágil con TDD
+
+4
+
+=== [p. 5] ===
+        TDD  Desarrollo guiado por pruebas de
+             software, o Test-driven
+5            development (TDD)
+
+                   Es una técnica avanzada que
+                   involucra otras dos prácticas:
+                   Escribir las pruebas primero (Test
+                   First Development) y
+                   Refactorización (Refactoring).
+
+                         Para escribir las pruebas
+                         generalmente se utilizan las
+                         pruebas unitarias
+
+=== [p. 6] ===
+6  Beneficios
+
+    Código robusto
+
+          Código más predecible y limpio, que permite saber cuándo el código
+            está terminado
+
+          Código más tolerable al cambio, al tener escritas las pruebas es más
+            fácil de entender
+
+          Código más seguro
+
+          Aumenta la posibilidad de reducir la duplicación de código (si el test
+            pasa el código ya existe)
+
+    Código más barato de mantener, al ser más entendible
+
+    Con la práctica acelera la velocidad de desarrollo y la posibilidad de
+       despliegue continuo
+
+    Asegura cobertura de prueba, lo que conlleva a código de calidad
+
+    Obliga a pensar en cómo usar el componente, por lo tanto, el diseño de
+       las API
+
+    Promueve el desarrollo de componentes con alta cohesión y bajo
+       acoplamiento
+
+=== [p. 7] ===
+7  El Corazón de TDD
+
+   El ciclo Red-Green-Refactor
+
+=== [p. 8] ===
+8                     No escribir una línea de código
+                      hasta que no hayas escrito antes un
+  Las 3 leyes         test case que falla
+  de TDD
+                      No es necesario escribir más test de
+    Robert C. Martin  los necesarios para que falle.
+                      Normalmente con un test que falle
+                      es suficiente.
+
+                      No vas a escribir más código en
+                      Producción que el necesario para
+                      que el test pase.
+
+=== [p. 9] ===
+9  Pasos del Desarrollo conducido por
+
+   Testing (TDD)
+
+   Escribir un test  Hacer que el      Hacer que el
+                     test compile     test falle (Red)
+
+   Has un cambio       Corre el test       Quitar
+   para que pase     para que pase    duplicaciones
+
+         el test          (Green)       (Re-factor)
+
+=== [p. 10] ===
+10  Patrones de TDD
+
+    Patrones red bar                                Patrones green bar
+
+     One Step Test: Escribe un solo test que     Fake it: Devuelve un valor fijo o
+        verifique una pieza mínima de                solución “falsa” solo para hacer
+        funcionalidad.                               pasar el test.
+
+     Starter Test: Primer test que te ayuda a    Triangulación: Introduces un
+        explorar la API o comportamiento             segundo test con diferentes datos
+        deseado.                                     para forzar una implementación
+                                                     más general
+     Explanation test: Escribe comentarios o
+        preguntas para aclarar qué esperas que    Obvious implementation: Cuando
+        haga el código                               la solución es trivial y obvia,
+                                                     puedes implementarla
+     Learning test: permite conocer APIs            directamente sin "Fake It".
+        externas sobre las que no sabemos su
+        comportamiento.                           One to many: Patrón para
+                                                     resolver test para colecciones de
+     Another Test: Añade un nuevo test para         elementos.
+        cubrir un caso adicional o una variante
+        del comportamiento.
+
+     Regression Test: Agrega un test que
+        reproduce un bug descubierto, para
+        evitar regresiones futuras.
+
+=== [p. 11] ===
+                            Patrones de TDD
+
+11
+
+   Patrones de TDD                                  Otros patrones
+
+ Test: para nombrar las pruebas con la              Patrones de testing
+    palabra test y la clase a probar.                Patrones de diseño
+                                                     xUnit Patterns
+ Isolated test: mantener los test totalmente
+    independientes
+
+ Test List: primero escribe la lista de tests que
+    vas a realizar
+
+ Test first: escribe primero la prueba
+
+ Assert test: primero escribir la confirmación y
+    luego la prueba
+
+ Test data: usa datos para el testing que sean
+    fáciles de leer y seguir.
+
+ Evident data: Incluye los resultados
+    esperados y reales dentro del test, e intenta
+    que la relación entre los distintos datos sea
+    evidente.
+
+=== [p. 12] ===
+            Refactoring                    Son cambios que se realizan en el sistema que:
+                                            No cambien el comportamiento observable (todas las
+ Es una forma disciplinada de introducir
+     cambios reduciendo la posibilidad de       pruebas aún pasan)
+     introducir defectos.                   Eliminan la duplicación o la complejidad innecesaria
+                                            Mejoran la calidad del software
+ Es una transformación del software que:   Hacen que el código sea más simple y más fácil de
+       Preserva la estructura externa
+       Mejora la estructura interna            entender
+                                            Flexibiliza el código
+                                            Hace que el código sea más fácil de cambiar
+
+=== [p. 13] ===
+¿Por qué es necesario hacer Refactoring?
+
+  Evitar el "deterioro del diseño"
+  Limpiar desorden en el código
+  Simplificar el código
+  Incrementar la legibilidad y la comprensibilidad
+  Encontrar errores
+  Reducir el tiempo de depuración
+  Incorporar el aprendizaje que hacemos sobre la
+
+    aplicación
+  Rehacer las cosas es fundamental en todo proceso
+
+    creativo
+
+=== [p. 14] ===
+                     ¿Cómo hacer Refactoring?
+
+ Asegurarse que las  Encontrar un código     Determinar cómo
+pruebas pasen (TDD)     que "huela mal"     simplificar el código
+
+                     Ejecutar pruebas para      Hacer las
+                        asegurarse que las  simplificaciones
+
+                     pruebas sigan pasando
+
+=== [p. 15] ===
+   15
+
+En resumen
+
+=== [p. 16] ===
+16  Fuentes y Bibliografía
+
+     Test Driven Development by example. Ken Beck
+     Clean Code. Robert C. Martin
+     Artículo Embracing Test Driven Development. Brad Huett
+
+     Material introductorio para consultar:
+       https://www.youtube.com/watch?v=1gttkO9JKtU

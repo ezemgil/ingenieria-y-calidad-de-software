@@ -1,0 +1,194 @@
+# FUENTE: U4_Aseguramiento_Calidad/U4.6_Testing_Agil/PPT_08b_Agile_Testing.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería de Software
+Docentes: Judith Meles & Laura Covaro
+
+          Testing en Ambientes
+          Ágiles
+
+                                                                    Judith Meles – Laura Covaro
+
+=== [p. 2] ===
+2
+
+=== [p. 3] ===
+     3         Testing Ágil  Manifiesto de Testing  Testing en enfoque
+                                                          tradicional
+Testing Ágil:                        Contexto
+Agenda                                                    Testing en
+                             Principios de Testing   ambientes ágiles
+                                         Ágil
+                                                          Ambientes
+                             Prácticas de Testing       Tradicionales
+                                         Ágil
+                                                     Ambientes Ágiles
+                                      Roles y
+                              Competencias del      Principios y Valores
+                                                    para el Tester Ágil
+                                        Tester
+                                                            Cultura
+                             Desafíos culturales      Organizacional
+
+                               Cuadrantes del             Gestión de
+                                      Testing               Cambio
+
+                                 Pirámide del            Manejo de
+                                      Testing           Expectativas
+
+                               Automatización           En Ambientes
+                                   del Testing          tradicionales
+
+                                                        En Ambientes
+                                                             Ágiles
+
+=== [p. 4] ===
+  Testing
+Manifesto
+
+                                                                                                                                                           4
+
+=== [p. 5] ===
+5 Valores Testing Manifiesto
+
+=== [p. 6] ===
+6 Valores Testing Manifiesto
+
+=== [p. 7] ===
+7 Valores Testing Manifiesto
+
+=== [p. 8] ===
+8 Valores Testing Manifiesto
+
+=== [p. 9] ===
+9 Valores Testing Manifiesto
+
+=== [p. 10] ===
+10
+
+=== [p. 11] ===
+11
+
+       Enfoque Tradicional (cascada) vs.
+       Agile
+
+=== [p. 12] ===
+12
+
+          Enfoque Tradicional (cascada) vs.
+          Agile
+
+=== [p. 13] ===
+13               Testing se mueve hacia adelante en el proyecto
+                 Testing no es una fase
+   9 Principios  Todos hacen testing
+   para          Reducir la latencia del feedback
+   Testing en    Las pruebas representan expectativas
+   Proyectos     Mantener el código limpio, corregir los defectos rápido
+   Ágiles        Reducir la sobrecarga de documentación de las pruebas
+                 Las pruebas son parte del “done”
+                 De probar al final a Conducido por Pruebas
+
+=== [p. 14] ===
+14  6 Prácticas Concretas
+
+    Pruebas de unidad e     TDD (Test Driven
+    integración             Development)
+    automatizadas
+
+    Pruebas de Regresión a  ATDD (Desarrollo
+    nivel de sistema        conducido por Pruebas
+    automatizadas           de aceptación
+
+    Pruebas exploratorias   Control de versión de
+                            las pruebas con el
+                            código
+
+=== [p. 15] ===
+15
+
+          El rol del Tester en los equipos ágiles
+
+=== [p. 16] ===
+16 Cambios culturales
+
+=== [p. 17] ===
+17
+
+ Cuadrantes
+ de Testing
+ Ágil
+
+=== [p. 18] ===
+18 Pirámide de Testing Agile
+
+=== [p. 19] ===
+19 Entendiendo la pirámide del Testing ágil
+
+=== [p. 20] ===
+20 Pirámide del Testing Tradicional vs. Agile
+
+=== [p. 21] ===
+21 Niveles de Prueba
+
+=== [p. 22] ===
+22 Beneficios de la automatización del testing
+
+          Rápida ejecución
+          Reusabilidad
+          Mayor cobertura
+          Mayor precisión
+          Mayor alcance
+          Reducción de costos
+
+=== [p. 23] ===
+23  TDD
+
+    “El acto de diseñar tests es uno de los
+    mecanismos conocidos más efectivos para
+    prevenir errores…El proceso mental que
+    debe desarrollarse para crear tests útiles
+    puede descubrir y eliminar problemas en
+    todas las etapas del desarrollo”
+
+    B. Beizer
+    “Test-Driven Development”: Kent Beck. XP
+
+=== [p. 24] ===
+24      Desarrollo guiado por pruebas de
+        software, o Test-driven
+   TDD  development (TDD)
+
+              Es una técnica avanzada que
+              involucra otras dos prácticas:
+              Escribir las pruebas primero (Test
+              First Development) y
+              Refactorización (Refactoring).
+
+                    Para escribir las pruebas
+                    generalmente se utilizan las
+                    pruebas unitarias
+
+=== [p. 25] ===
+25  El Corazón de TDD
+
+=== [p. 26] ===
+26              No escribir una línea de código
+                hasta que no hayas escrito antes un
+   Las 3 leyes  test case que falla
+   de TDD
+                No es necesario escribir más test de
+                los necesarios para que falle.
+                Normalmente con un test que falle
+                es suficiente.
+
+                No vas a escribir más código en
+                Producción que el necesario para
+                que el test pase.
+
+=== [p. 27] ===
+   27
+
+En resumen

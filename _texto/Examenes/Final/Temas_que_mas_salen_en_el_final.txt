@@ -1,0 +1,2396 @@
+# FUENTE: Examenes/Final/Temas_que_mas_salen_en_el_final.pdf
+
+=== [p. 1] ===
+LISTADO DE TEMAS QUE MÁS SALEN EN EL FINAL
+
+Basado en el chat de WhatsApp.
+
+🔝 1. Gestión de la Configuración de Software (SCM)
+
+(Aparece en casi todos los exámenes finales, ya sea como tema principal o como tema
+aleatorio secundario).
+
+    ●​ Definición e Ítem de Configuración (CI):
+              ○​ ¿Qué es la Gestión de la Configuración de Software (SCM)?
+              ○​ ¿Qué es un Ítem de Configuración (CI)? Ejemplo de CIs que no sean código
+                   (historias de usuario, prototipos, minutas, fotos, etc.).
+              ○​ ¿Un mail donde el cliente aprueba una línea base puede ser un ítem de
+                   configuración?
+
+    ●​ Línea Base (Baseline):
+              ○​ ¿Qué es una Línea Base? ¿Cómo y quién la aprueba?
+              ○​ ¿Se puede modificar/abrir una línea base? (Proceso formal a cargo del
+                   Comité de Control de Cambios - CCB).
+              ○​ ¿Una línea base es lo mismo que una versión? (No, una línea base contiene
+                   múltiples CIs en distintas versiones estables).
+              ○​ ¿Qué motiva a realizar un cambio en una línea base? (Ej: cambio en los
+                   requerimientos).
+
+    ●​ Actividades y Repositorio:
+              ○​ ¿Cuáles son las 4 actividades de SCM?
+              ○​ ¿Qué es un Repositorio, qué estructura tiene y cómo asegura la trazabilidad?
+              ○​ Concepto de Rama (Branch): bifurcación, ciclo de vida de una rama y sus
+                   posibles resultados (merge o descartar).
+              ○​ Configuración de software: definición.
+
+    ●​ SCM en Enfoques Ágiles:
+              ○​ ¿Cómo se adaptan/relativizan las actividades de SCM en un entorno ágil?
+
+🔝 ○​ Auditorías en SCM: tipos (funcional y física).
+    2. Métricas de Software y Estimaciones
+
+(Tema sumamente recurrente en las mesas de examen).
+
+    ●​ Métricas:
+              ○​ Conceptos generales: ¿Qué es una métrica? Propósitos, costo/beneficio de
+                   medir y la regla de "no medir a las personas".
+              ○​ 3 Dominios de Métricas: Proceso, Producto y Proyecto/Negocio (ejemplos y
+                   fórmulas de cada uno).
+              ○​ Métricas Tradicionales: Métricas de tamaño, esfuerzo, calendario, densidad
+                   de defectos
+              ○​ Métricas Ágiles: Basadas en el producto funcionando. Velocidad y
+                   Burndown/Burnup Charts en Scrum; Lead Time, Cycle Time, WIP,
+                   Throughput y CFD en Kanban.
+
+    ●​ Estimaciones:
+              ○​ Diferencia clave: Diferencia entre estimar, medir (métrica) y planificar.
+
+                                                                                                                          1
+
+=== [p. 2] ===
+              ○​ Orden/Secuencia en Tradicional: Secuencia causal de estimación (Tamaño
+                   → Esfuerzo --> Duración/Calendario --> Costo).
+
+              ○​ Estimaciones en Ágil: Story Points (Fibonacci y por qué es una escala no
+                   lineal), complejidad/riesgo vs. tiempo, técnica de Planning Poker y sesgo de
+
+🔝 anclaje.
+    3. Testing de Software y Testing en Ambientes
+Ágiles
+
+    ●​ Testing Tradicional:
+              ○​ Definición de Testing, objetivos y artefactos.
+              ○​ Niveles de prueba (Unitario, Integración, Sistema, Aceptación).
+              ○​ Tipos de prueba: Caja Negra (funcional) vs. Caja Blanca (estructural).
+              ○​ Testing sistemático vs. Testing Ad-Hoc.
+
+    ●​ Testing Ágil:
+              ○​ Los Cuadrantes del Testing Ágil (Pregunta "trampa" muy frecuente de la
+                   cátedra/Covaro).
+              ○​ Pirámide de Automatización de Testing.
+              ○​ Valores y Principios del Manifiesto de Testing Ágil.
+              ○​ TDD (Test-Driven Development), BDD y ATDD (¿TDD es una técnica de
+                   testing o de desarrollo?).
+
+🔝 ○​ Diferencias estructurales entre Testing Tradicional y Testing Ágil.
+    4. Prácticas Continuas del Desarrollo de Software
+
+    ●​ Ciclo Continuo:
+              ○​ Definición e integración de: Integración Continua (CI), Entrega Continua
+                   (CD - Delivery) y Despliegue Continuo (CD - Deployment).
+              ○​ Diferencia entre un Build y un Deploy.
+              ○​ Diferencia entre Entrega Continua y Despliegue Continuo.
+
+    ●​ Estrategias de Deployment:
+              ○​ Blue/Green Deployment.
+              ○​ Canary Deployment.
+
+🔝 ○​ Relación entre Prácticas Continuas y los niveles de Testing.
+    5. Kanban y Filosofía Lean
+
+    ●​ Kanban:
+              ○​ Definición, propósito y principios.
+              ○​ Explicación y dibujo del Tablero Kanban (columnas, flujo, políticas
+                   explícitas).
+              ○​ WIP (Work In Progress): Definición, cómo se limita y por qué pasa de ser un
+                   sistema Push a un sistema Pull (sistema de colas).
+              ○​ Métricas de Kanban (Lead Time, Cycle Time, Throughput, CFD).
+              ○​ Comparación entre Scrum y Kanban (eventos, roles, cadencia) y concepto de
+                   Scrumban.
+
+    ●​ Filosofía Lean:
+              ○​ Los 7 principios de Lean Software Development.
+
+                                                                                                                          2
+
+=== [p. 3] ===
+🔝 ○​ Relación y diferencias entre la filosofía Lean y el Manifiesto Ágil.
+    6. Marcos Ágiles: Scrum y Requerimientos Ágiles
+
+    ●​ Scrum:
+              ○​ Pilares (Transparencia, Inspección, Adaptación) y cómo se reflejan en cada
+                   ceremonia.
+              ○​ Roles (PO, Scrum Master, Developers), Eventos/Ceremonias y Artefactos.
+              ○​ Concepto de Timebox y duraciones típicas de los eventos.
+              ○​ Diferencia entre Definition of Ready (DoR) y Definition of Done (DoD).
+
+    ●​ Requerimientos Ágiles / User Stories:
+              ○​ Definición y estructura de una User Story (Tarjeta, Conversación,
+                   Confirmación - 3C).
+              ○​ Criterios de Aceptación vs. Pruebas de Aceptación.
+              ○​ Modelo INVEST para evaluar historias de usuario.
+
+🔝 ○​ Desglose: Épicas, Temas, Historias de Usuario y Spikes.
+    7. Procesos de Software y Ciclos de Vida
+
+    ●​ Fundamentos:
+              ○​ Diferencia entre Proceso de Software (cómo se trabaja) y Ciclo de Vida
+                   (organización en etapas).
+              ○​ Las 3 P: Proceso, Producto y Proyecto.
+
+    ●​ Procesos Empíricos vs. Procesos Definidos:
+              ○​ Diferencias estructurales (Predicción/Control vs. Inspección/Adaptación).
+              ○​ Iteraciones e incrementos en modelos definidos (ej: PUD) vs. empíricos (ej:
+                   Scrum).
+
+🔝 ○​ ¿Se puede tener un ciclo en cascada dentro de un Sprint?
+    8. Planificación y Gestión de Productos en Ágil/Lean
+
+    ●​ Planificación del Producto:
+              ○​ Conceptos de MVP (Producto Mínimo Viable), MMP y MMF.
+              ○​ Formulación de hipótesis en el MVP.
+              ○​ Dinámica del Dinosaurio Carpaccio para la división de historias de
+                   usuario/funcionalidades.
+
+🔝 ○​ Gestión y priorización del Product Backlog y Release Planning.
+    9. Aseguramiento de Calidad, Auditorías y
+Revisiones
+
+    ●​ Calidad de Producto y Proceso:
+              ○​ Diferencia entre Aseguramiento de Calidad de Producto y Calidad de
+                   Proceso.
+              ○​ Diferencia entre Verificación (procesos/especificación) y Validación
+                   (necesidad del usuario).
+
+    ●​ Revisiones Técnicas vs. Auditorías:
+              ○​ Diferencias conceptuales.
+
+                                                                                                                          3
+
+=== [p. 4] ===
+🔝 10.  ○​ Tipos de Revisiones Técnicas (Inspección, Walkthrough, etc.) y uso de
+           Checklists.
+Ágil)
+       ○​ Auditorías de software: tipos (de proceso, de proyecto, de producto).
+       ○​ ¿Cómo se aplican o relativizan las auditorías en metodologías ágiles? (No
+
+           son obligatorias/externas, sino que la capacidad de inspección la realiza el
+           propio equipo, p. ej. en la Retrospectiva).
+
+       Frameworks para Escalar Scrum (Escalamiento
+
+    ●​ Nexus:
+              ○​ ¿Qué es, para qué sirve y por qué se escala?
+              ○​ Integración, ceremonias (ej. Nexus Sprint Planning), roles (Nexus Integration
+                   Team - NIT) e Incremento Integrado.
+              ○​ Diferencia entre el Product Owner en Scrum vs. en Nexus.
+
+    ●​ LeSS (Large-Scale Scrum):
+
+🔝 ○​ Conceptos generales, ceremonias y comparación básica con Nexus.
+    11. Modelos de Calidad y Gestión Tradicional (Menor
+
+Frecuencia)
+
+●​ CMMI (Capability Maturity Model Integration):
+         ○​ ¿Qué es CMMI y cómo se representa? (Enfoque por Etapas/Escalonado vs.
+              Enfoque Continuo).
+         ○​ Áreas de proceso.
+
+●​ Gestión de Riesgos y Proyecto Tradicional:
+         ○​ Componentes de un proyecto de software (Plan de proyecto, WBS/EDT,
+              Triple Restricción).
+         ○​ Exposición al riesgo y actitudes ante el riesgo.
+         ○​ Matriz de Trazabilidad / Rastreabilidad.
+
+                                                                                         4
+
+=== [p. 5] ===
+🔝Respuestas a las preguntas, basadas en las transcripciones de las clases
+    Gestión de la Configuración de Software (SCM)
+
+1. Definición Formal de SCM (Pregunta Trampa de Examen)
+
+    ●​ ¿Qué NO es SCM? No es solamente una herramienta de versionado de código
+         (como Git o Subversion). Reducirlo a eso es una visión extremadamente sesgada.
+
+    ●​ ¿Qué ES SCM? Es una disciplina de soporte (o "actividad paraguas") que aplica
+         dirección y monitoreo técnico y administrativo a lo largo de todo el ciclo de vida del
+         producto para establecer y mantener la integridad del producto de software.
+
+    ●​ Integridad del Producto: Significa que el software
+              1.​ satisface las necesidades del usuario,
+              2.​ es estable durante su ciclo de vida,
+              3.​ cumple con los criterios de performance y RNF
+              4.​ y se ajusta a las expectativas de costo.
+
+    ●​ Ciclo de Vida: El ciclo de vida del producto trasciende al del proyecto (un producto
+         puede abarcar múltiples proyectos sucesivos a lo largo de los años).
+
+2. Ítem de Configuración (CI - Configuration Item)
+
+    ●​ Definición: Cualquier producto de trabajo o artefacto generado en el ciclo de vida
+         que se decide colocar bajo control formal de SCM.
+
+    ●​ Regla Fundamental: Software NO es solo código. Un CI es cualquier archivo
+         digital que entre en una computadora:
+              ○​ Documentos de requerimientos (Word, Excel, User Stories).
+              ○​ Fotos de tableros físicos o esquemas.
+              ○​ Diagramas de arquitectura, modelos de base de datos, prototipos, código
+                   fuente, casos de prueba, manuales, Historias de usuario, manuales, minutas
+                   de reunión, archivos Excel o fotos de tableros.
+
+    ●​ Configuración de Software: Conjunto de ítems de configuración con sus
+         respectivas versiones en un momento dado.
+
+3. Repositorio, Estructura y Trazabilidad
+
+    ●​ Repositorio: Contenedor centralizado y estructurado donde se almacenan y
+         custodian los CIs junto con todo su historial de cambios.
+
+    ●​ ¿Por qué debe tener estructura? Evita el caos (no es una "bolsa de gatos"),
+         permite ubicar los ítems rápidamente, aporta seguridad, control de acceso y políticas
+         de backup.
+
+    ●​ Trazabilidad (Rastreabilidad): Capacidad de vincular los CIs entre sí (ej.
+         Requerimiento→ Diseño → Código → Caso de Prueba) para realizar el Análisis de
+         Impacto cuando surge un cambio.
+
+4. Responsabilidad y Roles en SCM
+
+    ●​ Responsabilidad Compartida: Todo el equipo es responsable de mantener la
+         integridad del producto y respetar los lineamientos de SCM (patrones de
+         ramificación, reglas de nombrado, etc.).
+
+                                                                                                                          5
+
+=== [p. 6] ===
+    ●​ Configuration Manager (Gestor de Configuración): Es un rol (no requiere
+         dedicación full-time exclusiva) encargado de coordinar la disciplina, mantener la
+         infraestructura/repositorios, definir la estructura y organizar los procesos de cambio.
+
+5. Las 4 Actividades / Funciones Principales de SCM
+
+(Pregunta infaltable de examen; representan también las 4 secciones de un Plan de SCM)
+
+🔹 1. Identificación de CIs
+
+    ●​ Consiste en definir la estructura del repositorio, seleccionar qué artefactos serán CIs
+         y definir reglas y esquemas de nombrado único/lógico.
+
+    ●​ Tipos de CIs según su ciclo de vida:
+              ○​ De Producto: Trascienden los proyectos (ej. Documento de Arquitectura,
+                   Código principal).
+              ○​ De Proyecto: Duran lo que dura el proyecto (ej. Cronograma, Plan de
+                   proyecto).
+              ○​ De Iteración: Los de vida más corta; mueren al finalizar la iteración (ej.
+                   Scripts temporales, reportes de defectos de un sprint).
+
+🔹 2. Control de Cambios y Líneas Base (Baselines)
+
+    ●​ Línea Base (Baseline): Conjunto formal de uno o más CIs con sus versiones y
+         estados específicos, que han sido revisados, probados y aprobados, sirviendo
+         como punto de referencia estable para el desarrollo futuro.
+
+    ●​ REGLA DE ORO EN EXÁMENES:
+              ○​ Si un CI NO forma parte de una Línea Base: El desarrollador tiene total
+                   libertad de modificarlo o borrarlo sin pedir autorización.
+              ○​ Si un CI FORMA PARTE de una Línea Base: No se puede modificar
+                   libremente. Requiere pasar por un Proceso Formal de Control de Cambios
+                   a cargo del Comité de Control de Cambios.
+
+    ●​ Comité de Control de Cambios : Integrado por referentes del equipo (arquitecto,
+         líder de proyecto, desarrolladores, cliente en ciertos casos) que evalúan el Análisis
+         de Impacto (costo, tiempo, recursos) antes de autorizar o rechazar un cambio en una
+         línea base.
+
+🔹 3. Auditorías de la Configuración
+
+Son revisiones independientes y objetivas hechas por alguien externo al equipo de
+desarrollo sobre una Línea Base.
+
+    ●​ Auditoría Física: Verifica la integridad del repositorio (que los CIs estén en su lugar,
+         con el nombre correcto y según lo definido en el Plan de SCM).
+
+    ●​ Auditoría Funcional: Valida que los CIs de la línea base cumplan con los
+         requerimientos funcionales aprobados (se apoya en la Matriz de Trazabilidad).
+
+    ●​ ORDEN DE EJECUCIÓN: 1º la Física, 2º la Funcional. Si la auditoría física falla, la
+         funcional directamente no se ejecuta.
+
+🔹 4. Informes de Estado de la Configuración
+
+    ●​ Tienen como objetivo dar visibilidad sobre el estado de los CIs y las líneas base
+         para la toma de decisiones informadas (ej. Inventario de CIs, cantidad de solicitudes
+         de cambio procesadas, historial de versiones).
+
+                                                                                                                          6
+
+=== [p. 7] ===
+6. Ramas (Branches) y Fusión (Merge)
+
+    ●​ Rama (Branch): Bifurcación de la línea de desarrollo principal (Master/Main/Trunk)
+         para trabajar de forma aislada en una nueva funcionalidad, corrección o experimento
+         sin romper la estabilidad de la línea base.
+
+    ●​ Merge: Integración de los cambios de una rama secundaria de regreso a la rama
+         principal tras ser revisada y probada. Si la idea es descartada, la rama simplemente
+         se elimina.
+
+7. SCM en Entornos Ágiles vs. Tradicionales
+
+    ●​ ¿Aplica SCM en Ágil? SÍ, 100%. Scrum no lo menciona explícitamente porque
+         Scrum es un marco de gestión de proyectos, pero la calidad e integridad del
+         producto exigen SCM.
+
+    ●​ ¿Qué cambia en Ágil? No se discute el qué, sino el cómo.
+              ○​ Se elimina el exceso de burocracia.
+              ○​ Auditorías Externas: Generalmente se omiten o sustituyen por inspecciones
+                   internas del propio equipo (en la Retrospectiva).
+              ○​ Automatización Máxima: La gestión de cambios y versionado se integra al
+                   Pipeline automatizado a través de las Prácticas Continuas (CI/CD).
+
+8. Evolución de SCM: Prácticas Continuas (CI / CD / CD)
+
+Las Prácticas Continuas son la evolución automatizada de SCM y Testing:
+
+    1.​ Integración Continua (CI): Cada desarrollador integra su código frecuentemente.
+         Un servidor automatizado ejecuta el build y las pruebas unitarias/integración.
+
+    2.​ Entrega Continua (Continuous Delivery): Automatiza las pruebas de aceptación.
+         Deja el producto listo para desplegar en producción (QUE EL CÓDIGO COMPILE
+         Y SEA DE CALIDAD), pero el paso final requiere autorización/botón manual.
+
+    3.​ Despliegue Continuo (Continuous Deployment): El flujo es 100% automatizado
+         de extremo a extremo. Todo cambio que aprueba las pruebas automatizadas
+         impacta directamente en producción (ej. Netflix).
+
+🔑 Puntos Clave SCM
+
+"¿Qué es una Línea Base (Baseline) y por qué es la 'figurita difícil'?"
+Es un conjunto estable de ítems de configuración formalmente revisado y aprobado que
+sirve como referencia para construir. No se puede modificar arbitrariamente sin pasar por un
+Comité de Control de Cambios.
+"¿Es lo mismo una Línea Base que una Versión?"
+No. Una línea base se compone de múltiples ítems de configuración, y cada uno de esos
+ítems puede tener un número de versión distinto (ej: Componente A v2, Componente B v3).
+Una versión es el estado o la forma que tiene un ítem en un momento determinado del
+tiempo.
+"¿De quién es la responsabilidad de la Gestión de la Configuración?"
+Es responsabilidad de todo el equipo de desarrollo, aunque exista el rol específico de
+Configuration Manager.
+
+                                                                                                                          7
+
+=== [p. 8] ===
+📌Estimaciones
+    Definición en General
+    ●​ ¿Qué son? Es el proceso de predecir o proyectar el esfuerzo, tiempo, costo o
+         recursos necesarios para desarrollar un sistema de software, operando siempre bajo
+         un margen de incertidumbre y riesgo (es un proceso probabilístico).
+
+         Definición básica: Estimar es atribuir un valor cuantitativo a un trabajo o producto.
+
+         Resultado cuantitativo: La estimación debe arrojar un número o medida
+         comparable (en tiempo, costo, esfuerzo o tamaño) para ser útil en la toma de
+         decisiones.
+
+         Incertidumbre y Probabilidad: Toda estimación es un cálculo probabilístico, no una
+         certeza. Debe entenderse como una declaración de probabilidad (ej. "existe un 50%
+         de probabilidad de entregar esto en determinada fecha").
+
+         Estimaciones vs. Compromisos / Planes: Un error frecuente es tratar las
+         estimaciones como promesas o contratos inamovibles. La estimación es la base
+         sobre la cual se planifica, pero no es la planificación en sí misma ni representa un
+         compromiso rígido.
+
+         NO son planes ni compromiso.
+         Sirven para planificar, pero al final el plan no tiene porqué coincidir con lo estimado.
+         Pueden servir para saber si lo planificado es factible o no.
+
+         Lo más beneficioso son “el proceso de hacerlas”.
+
+         Requieren: experiencia, acceso a buena información histórica (métricas).
+         A medida que avanza el proyecto, las estimaciones son más precisas. Al inicio hay
+         poca información, mucha incertidumbre.
+         Son de naturaleza optimista. La primera estimación difiere hasta un 400% de la
+         realidad.
+
+         Estimar es la segunda tarea más compleja de la Ingeniería de Software,
+         ubicándose solo por detrás de la elicitación de requerimientos (que representa el
+         80% de las fallas del software). Ante la presión comercial por convertir estimaciones
+         en promesas fijas, suelen aparecer dos reacciones nocivas:
+
+              ○​ Subestimación (Aceptar el riesgo a ciegas): Se simplifica el trabajo real o
+                   se minimiza la complejidad del producto para no perder un cliente o licitación.
+                        ■​ Consecuencia: Pérdida de dinero, atraso en calendarios y entregas
+                             de mala calidad.
+
+              ○​ Sobreestimación ("El colchoncito"): Agregar horas o días extra
+                   arbitrariamente para cubrirse de interrupciones o imprevistos.
+                        ■​ Consecuencia: Falta de transparencia y pérdida de competitividad en
+                             el mercado.
+
+                                                                                                                          8
+
+=== [p. 9] ===
+         Técnicas Generales de Estimación:
+
+              ○​ Top-Down (De arriba hacia abajo): Se estima el proyecto globalmente
+                   usando analogías o datos históricos y se desglosa.
+
+              ○​ Bottom-Up (De abajo hacia arriba): Se descompone el trabajo en las tareas
+                   más pequeñas posibles, se estima cada una y se suman.
+
+Métodos y Técnicas de Estimación
+
+A. Juicio Experto (Individual)
+
+    ●​ Un profesional de amplia trayectoria indica cuánto tomará la tarea.
+    ●​ Desventaja: Alta dependencia de la persona (riesgoso dado el alto índice de
+
+         rotación en la industria, de al menos un 25% anual). El experto estima según su
+         propia capacidad, no la de quien programará.
+
+B. Técnica PERT / Tres Valores (Juicio Experto Ajustado)
+
+Para reducir el sesgo del experto, se utiliza una fórmula ponderada basada en tres
+escenarios:
+
+    ●​ O: Tiempo Optimista
+    ●​ M: Tiempo Más Probable
+    ●​ P: Tiempo Pesimista
+
+Tiempo Estimado = (O + 4M + P)/6
+
+C. Método Delphi
+
+    ●​ Estimación en grupo basada en el principio de que "varias mentes ven más que
+         una".
+
+    ●​ Cada integrante realiza primero una estimación individual e independiente (para
+         evitar condicionales o el sesgo del resto). Luego se exponen los números, se
+         debaten los extremos y se busca convergencia mediante el consenso.
+
+D. Datos Históricos y Analogías
+
+    ●​ Se consulta la base de datos de proyectos anteriores de la empresa y se busca un
+         grupo de proyectos con parámetros similares (misma tecnología, mismo dominio de
+         negocio, tamaño de equipo semejante).
+
+    ●​ Visión Ágil sobre los históricos: Los marcos empíricos advierten que la
+         experiencia de un equipo o proyecto no siempre es directamente extrapolable a otro,
+         ya que el contexto humano y del cliente nunca es idéntico.
+
+Factores que distorsionan las estimaciones:
+
+    ●​ Falta de información inicial: Se exige un valor definitivo al principio del proyecto,
+         cuando la incertidumbre es máxima.
+
+    ●​ Actividades omitidas: Generalmente solo se estima el tiempo de programación. Se
+         pasan por alto reuniones con clientes, arquitectura, diseño y testing.​
+         Distribución real del esfuerzo: La codificación no debería representar más del 35%
+
+                                                                                                                          9
+
+=== [p. 10] ===
+         del esfuerzo total. El 65% restante se destina a análisis, reuniones, arquitectura e
+         integración, además del tiempo significativo reservado al testing.
+    ●​ Quien estima no es quien ejecuta: Tradicionalmente estimaba un "experto/gurú",
+         desconectado del ritmo o la experiencia real de la persona que termina realizando la
+         tarea.
+
+🏛️ Estimaciones en Tradicional (Cascada / Predictivo)
+
+    ●​ Enfoque: Absoluto, predictivo y Up-Front (se hace todo al inicio del proyecto).
+    ●​ Unidad de medida: Horas, días u hombres/mes (unidades absolutas de tiempo y
+
+         costo).
+    ●​ Objetivo: Fijar la línea base del alcance para cerrar un presupuesto y cronograma
+
+         rígido.
+    ●​ Técnicas específicas:
+
+              ○​ WBS / EDT (Estructura de Descomposición del Trabajo): Desglose
+                   jerárquico del trabajo para estimar desde las tareas base (Bottom-Up).
+
+              ○​ Puntos de Función (FPA - Function Point Analysis): Mide el tamaño del
+                   software en función de la complejidad de sus entradas, salidas, archivos y
+                   consultas.
+
+              ○​ COCOMO (Constructive Cost Model): Modelo matemático algorítmico que
+                   calcula el esfuerzo en meses-persona según las líneas de código (KLOC).
+
+📌 El Orden de la Estimación Tradicional (Secuencia Lógica)
+
+En el modelo Cascada, la estimación sigue un flujo de dependencias muy claro. No se
+puede avanzar al siguiente paso sin tener el anterior:
+
+    1.​ 1º - Estimar el Tamaño (Size):​
+         Lo primero es definir "qué tan grande" es el software que vamos a construir
+         basándonos en los requerimientos tomados en la etapa de relevamiento. Es la más
+         importante, ya que si cambia, afecta el costo y el tiempo.
+              ○​ Técnicas: Puntos de Función (FPA), Líneas de Código (KLOC).
+
+    2.​ 2º - Estimar el Esfuerzo (Effort):​
+         Una vez que sabemos el tamaño, calculamos cuánto trabajo humano requerirá
+         construirlo.
+              ○​ Unidad: Horas-Hombre, Días-Hombre o Meses-Persona.
+              ○​ Técnicas: Estimación Bottom-Up sumando el esfuerzo de cada paquete de
+                   trabajo.
+
+    3.​ 3º - Calendario:​
+         Sabiendo el esfuerzo total y asignando los recursos disponibles (no es lo mismo
+         tener 2 programadores que 5), calculamos cómo se distribuye ese trabajo en el
+         calendario.
+              ○​ Técnicas/Herramientas: Método de la Ruta Crítica (CPM), Diagrama de Red,
+                   y finalmente el Diagrama de Gantt.
+
+    4.​ 4º - Estimar el Costo (Cost):​
+         Por último, con los recursos asignados, el esfuerzo calculado y el tiempo en
+         calendario, se "monetiza" todo el proyecto (costo de horas/hombre + infraestructura
+         + licencias) para conformar el Presupuesto final o Línea Base de Costo.
+
+                                                                                                                        10
+
+=== [p. 11] ===
+   💡 El remate para el tribunal: "El gran problema de este orden secuencial
+
+        (Tamaño → Esfuerzo → Duración → Costo) es que un error en la estimación
+        del Tamaño al inicio del proyecto genera un efecto bola de nieve que destruye
+        el presupuesto y el cronograma al final."
+
+        PROBLEMAS
+
+              ●​ Estimar demasiado pronto
+              ●​ Resistencia a las reestimaciones
+              ●​ Buscar precisión
+              ●​ Estimaciones hechas por personas distintas a las que realizan el
+
+                   trabajo
+              ●​ Pretenden ser absolutas (inflexibles)
+
+⚡ Estimaciones en Ágil (Iterativo / Adaptativo)
+
+    ●​ Quien estima es quien hace el trabajo.
+    ●​ El esfuerzo destinado para estimar es bajo (timebox)
+    ●​ Enfoque: Relativo y adaptativo. Separa el tamaño/complejidad del trabajo del
+
+         tiempo que tomará ejecutarlo.
+    ●​ NO son basadas en el tiempo.
+    ●​ Somos buenos comparando, es más rápido.
+    ●​ Mejor dinámica grupal que individual.
+    ●​ Story Points (Puntos de Historia):
+
+              ○​ Unidad homogeneizadora que permite comparar US. Da una idea de “peso”
+                   de la US.
+
+              ○​ Unidad de medida abstracta y relativa que combina complejidad, esfuerzo y
+                   riesgo/incertidumbre.
+
+              ○​ Lo importante no es el valor particular, sino en conjunto.
+              ○​ No representan horas directas. Se usa comúnmente la Secuencia de
+
+                   Fibonacci modificada (1, 2, 3, 5, 8, 13, 21...) para reflejar que a mayor
+                   tamaño, mayor es la incertidumbre.
+    ●​ Planning Estimation:
+              ○​ Técnica basada en el consenso para estimar Historias de Usuario.
+              ○​ Resulta de la conjunción de juicio experto, analogía y desagregación.
+              ○​ Dinámica:
+
+                        ■​ Definición de las US a estimar.
+                        ■​ Definición de la US canónica (la que tiene menos incertidumbre,
+
+                             utilizada como referencia para la comparación)
+                        ■​ Cada miembro del equipo tiene cartas con la secuencia de Fibonacci.
+
+                             El Product Owner explica la historia, el equipo aclara dudas, cada uno
+                             selecciona una carta en secreto y la revelan en simultáneo. Si hay
+                             discrepancias (ej. uno puso 2 y otro 13), los extremos justifican su
+                             postura y se vuelve a votar hasta llegar a un acuerdo. Evita el "efecto
+                             ancla" o sesgo de influencia.
+
+¿Para qué se estima?
+
+                                                                                                                         11
+
+=== [p. 12] ===
+    ●​ Para determinar cuántas US se puede comprometer el equipo a terminar en 1
+         iteración.
+
+    ●​ Al finalizar la iteración, contamos los SP aceptados por el PO y obtenemos la
+         VELOCIDAD del sprint (métrica del progreso de trabajo de un equipo).
+
+Tamaño Adecuado para un Sprint y Cálculo de
+Velocidad
+
+    ●​ Gestión Binaria: En agilidad una tarea está Terminada (100%) o No Terminada
+         (0%). No existen porcentajes de avance intermedios.
+
+    ●​ Tamaño recomendado: Las Historias de Usuario seleccionadas para un Sprint
+         deberían ser pequeñas, idealmente de 1, 2, 3 o 5 Puntos de Historia. Historias de 8
+         o 13 puntos conllevan un alto riesgo de quedar incompletas al finalizar la iteración. Si
+         se identifican historias de mayor tamaño, deben dividirse en fragmentos más
+         pequeños.
+
+Velocidad
+
+    ●​ Definición: Suma total de Puntos de Historia correspondientes a las Historias de
+         Usuario aceptadas como "Terminadas" (Done) por el Product Owner al final de una
+         iteración.
+
+    ●​ Regla fundamental: La velocidad NO se estima, SE CALCULA de forma empírica
+         al cerrar el Sprint.
+
+    ●​ Ajuste continuo: La velocidad real alcanzada permite evaluar los errores de la
+         estimación inicial durante la Retrospectiva y calcular con mayor precisión cuántos
+         puntos de historia podrá asumir el equipo en las iteraciones futuras.
+
+ACLARACIONES
+
+    ●​ Que una US sea compleja no equivale a que necesite más tiempo.
+    ●​ Una US de igual tamaño puede implicar más o menos esfuerzo según la persona
+
+         que la realice.
+
+⚡ Estimaciones en Lean
+
+Lean asume que las estimaciones son desperdicio dado que hay alta probabilidad de que se
+modifiquen. Son opcionales.
+
+⚡ Estimaciones en Proyectos Pequeños
+
+Lo mejor es utilizar datos históricos
+
+                                                                                                                        12
+
+=== [p. 13] ===
+📌2. Métricas
+    Definición en General
+    ●​ ¿Qué son? Mediciones cuantitativas del comportamiento, desempeño o calidad de
+         un sistema, proceso o proyecto de software. Su objetivo principal es fundamentar la
+         toma de decisiones y promover la mejora continua.
+
+         Una métrica es un número, un valor cuantitativo y objetivo que determina la
+         presencia de un atributo en el contexto donde se aplica.
+
+         Relación Costo/Beneficio: Medir requiere una inversión de recursos y tiempo. El
+         beneficio obtenido de la información para la toma de decisiones debe ser siempre
+         mayor al costo de recolección. Si se mide algo que no se usa, constituye un
+         desperdicio (enfoque Lean).
+
+         ¿Para qué medir?
+
+              1.​ Señalar, controlar y supervisar el desarrollo del proyecto.
+              2.​ Para predecir al estimar.
+              3.​ Para evaluar.
+              4.​ Para mejorar el proceso/proyecto/producto.
+
+    ●​ Tipos de Métricas:
+              1.​ Métricas de Proceso: Miden la eficiencia del equipo, la productividad y el
+                   cumplimiento de tiempos durante el desarrollo. Estratégicas a nivel
+                   organizacional. Experiencia extrapolable.
+              2.​ Métricas de Producto / Calidad: Miden atributos internos y externos del
+                   software (complejidad, mantenibilidad, densidad de defectos).
+              3.​ Métricas de Proyecto / Negocio: Miden el uso de recursos, desvíos
+                   presupuestarios y el valor entregado al negocio/cliente.
+
+    Diferencia entre Métricas de Proyecto y Métricas de Proceso
+
+    ●​ Métricas de Proyecto: Son privadas del proyecto o producto específico.
+    ●​ Métricas de Proceso: Son públicas para toda la organización. Se construyen a
+
+         partir de la consolidación, promedio y despersonalización de los datos de
+         múltiples proyectos.
+
+              ○​ Ejemplo de Producto: "Defectos hallados en la versión 1.0 del Sistema X".
+              ○​ Ejemplo de Proceso: "Promedio de 3 defectos por cada millón de líneas de
+
+                   código en la organización".
+
+🛠️ Métricas por Paradigma / Marco
+
+    Las 4 Métricas Básicas en la Gestión Tradicional
+
+                                                                                                                        13
+
+=== [p. 14] ===
+    Miden y exponen avances (a diferencia de ágil, que la medida de avance son los
+         entregables)
+
+    A. Tamaño del Producto
+
+    ●​ Regla de Oro: Tamaño del producto NO es lo mismo que Esfuerzo.
+    ●​ Líneas de Código (LOC): Presentan limitaciones porque dependen del lenguaje, del
+
+         programador y no están disponibles en etapas iniciales.
+    ●​ Requerimientos y Casos de Uso por Complejidad: Se mide el alcance
+
+         agrupándolo por complejidad (simples, medianos, complejos). No sirve contar casos
+         de uso "sueltos" sin contemplar su peso relativo (similar a los Story Points en Ágil).
+
+    B. Esfuerzo
+
+    ●​ Se mide en Horas-Persona Lineales.
+    ●​ Representa una "bolsa de horas" asumiendo a una sola persona realizando una
+
+         tarea a la vez. No tiene en cuenta el trabajo en paralelo, el solapamiento, las
+         interacciones ni los tiempos muertos.
+    ●​ Analogía: "Una mujer hace un bebé en 9 meses, pero 9 mujeres no hacen un bebé
+         en 1 mes".
+
+    C. Tiempo / Calendario
+
+    ●​ Responde al ¿Cuándo? (el Esfuerzo responde al ¿Cómo? y el Tamaño al ¿Qué?).
+    ●​ Considera la cantidad de personas, solapamientos e interdependencias. Se
+
+         recomienda expresarlo en semanas o meses para no confundirlo con el esfuerzo.
+
+    D. Defectos
+
+    ●​ Se miden evaluando la severidad y densidad (diferenciando errores bloqueantes
+         de errores cosméticos o leves).
+
+    Métricas en el Enfoque Ágil (Scrum)
+
+Parten de la filosofía minimalista: "La mejor métrica de progreso es el software
+funcionando". La experiencia de un equipo no es directamente extrapolable a otros.
+
+    ●​ Velocidad: Cantidad de Story Points aceptados por el Product Owner al final del
+         sprint.
+              ○​ Regla de Examen: NO SE ESTIMA, SE CALCULA al finalizar el sprint.
+                   Jamás se mide en horas (las horas son esfuerzo, no producto).
+              ○​ Lo que importa es el promedio.
+              ○​ Permite retroalimentar el proceso de estimación. Se busca obtener una
+                   velocidad constante.
+              ○​ Se utiliza para medir la estabilidad del equipo.
+
+    ●​ Capacidad: Disponibilidad estimada del equipo para el siguiente sprint. Se mide en
+         horas ideales o puntos de historia. No existe tabla de conversión entre horas y Story
+         Points. Métrica del proyecto. Se utiliza para planificar y se estima al principio del
+         sprint.
+
+                                                                                                                        14
+
+=== [p. 15] ===
+●​ Features Probadas (Running Tested Features): Cantidad de características
+    funcionales listas por interacción. Medida absoluta. No tiene en cuenta la
+    complejidad. El gráfico debe ser creciente.
+
+Métricas en Kanban (Lean)
+
+    Su foco exclusivo es medir el Proceso y la unidad básica es cada pieza de trabajo
+    individual:
+
+         ●​ Lead Time: Tiempo total transcurrido desde que una solicitud es
+              creada/pedida por el cliente hasta que está entregada en producción.
+
+         ●​ Cycle Time: Tiempo en el que el equipo trabaja activamente en la tarea
+              (desde que pasa a "En Progreso" hasta que se completa).
+
+         ●​ Touch Time: Tiempo en el que las personas efectivamente están trabajando.
+         ●​ Eficiencia de proceso: Touch Time/Lead Time (tiempo de entrega/tiempo de
+
+              ejecución)
+
+❓ ​  TOUCH TIME <= CYCLE TIME <= LEAD TIME
+
+    Preguntas de Examen que suele hacer el Profesor
+(UTN)
+
+1.​ "¿Por qué en el modelo tradicional decimos que la estimación sigue una
+    secuencia causal rígida?"
+         ○​ Respuesta esperada: Porque primero se necesita estimar el Tamaño , para
+              con ello calcular el Esfuerzo (Horas/Hombre), con el esfuerzo y los recursos
+              asignados calcular la Duración (Gantt/CPM) y finalmente determinar el Costo.
+              Un error al estimar el tamaño inicial arrastra desvíos en cascada hacia el
+              presupuesto.
+
+2.​ "¿Cuál es la diferencia entre medir en Horas/Hombre vs. Story Points?"
+         ○​ Respuesta esperada: Las horas son una medida absoluta que no considera
+              las diferencias de seniority entre desarrolladores ni la incertidumbre. Los
+              Story Points son una medida relativa de complejidad, esfuerzo y riesgo que
+              no varía según quién ejecute la tarea; el tiempo de resolución se traduce
+              después mediante la Velocidad del equipo.
+
+3.​ "¿Para qué sirve el Planning Poker y qué sesgo evita?"
+         ○​ Respuesta esperada: Busca el consenso del equipo en la estimación de
+              Historias de Usuario. Evita el "efecto ancla" o sesgo de influencia (que el
+              desarrollador más senior o el que habla primero determine la estimación de
+              los demás).
+
+4.​ "Diferencie Lead Time de Cycle Time en Kanban."
+         ○​ Respuesta esperada: El Lead Time mide todo el proceso desde que el cliente
+              solicita la funcionalidad hasta que está disponible en producción. El Cycle
+              Time mide únicamente el tiempo en el que el equipo de desarrollo está
+              trabajando activamente en ella (desde In Progress hasta Done).
+
+                                                                                15
+
+=== [p. 16] ===
+Testing Ágil
+1. Los Cuadrantes del Testing Ágil
+
+La profesora explica los Cuadrantes del Testing Ágil como un esquema gráfico dividido por
+dos ejes de ordenamiento:
+
+    ●​ Eje Vertical (Orientación): Separa las pruebas de cara a la tecnología/técnicas
+         (parte inferior) de las pruebas de cara al negocio/funcionales (parte superior).
+
+    ●​ Eje Horizontal (Propósito/Soporte): Separa las pruebas que brindan soporte al
+         equipo para saber qué código escribir (lado izquierdo) de las pruebas que evalúan
+         el producto para aprender sobre sus funcionalidades (lado derecho).
+
+Detalle cuadrante por cuadrante:
+
+    ●​ Cuadrante 1 (Inferior Izquierdo - Técnico / Soporte al equipo):
+         Abarca las pruebas unitarias y de componentes. Apuntan directamente a la
+         automatización y le indican al equipo técnico de qué forma escribir el código.
+
+    ●​ Cuadrante 2 (Superior Izquierdo - Negocio / Soporte al equipo):
+         Orientadas al negocio pero siguen dando soporte al equipo. Incluyen prototipos y
+         ejemplos sobre historias de usuario que ayudan a definir qué funcionalidad se debe
+         construir antes de programarla.
+
+    ●​ Cuadrante 3 (Superior Derecho - Negocio / Evalúa el producto):
+         Son de cara al negocio y buscan que el equipo aprenda más sobre las
+         funcionalidades existentes para descubrir nuevas historias o hacer ajustes. Abarca el
+         testing exploratorio, la usabilidad y los escenarios manuales de cara al usuario. Se
+         vinculan a una ejecución manual e intuitiva por parte del humano.
+
+    ●​ Cuadrante 4 (Inferior Derecho - Técnico / Evalúa el producto):
+         Pruebas de naturaleza técnica y no funcional que evalúan atributos del producto
+         terminado, tales como pruebas de rendimiento, carga y seguridad.
+
+                                                                                                                        16
+
+=== [p. 17] ===
+2. Pirámide de Automatización de Testing
+
+    ●​ Modelo Tradicional (Pirámide Invertida o Cono de Helado):
+         La gran mayoría de las pruebas se hacen de manera manual. Existe un grado de
+         automatización muy reducido y las pruebas unitarias son ejecutadas por separado
+         por los desarrolladores. Su propósito principal es encontrar errores/bugs al final de
+         la etapa.
+
+    ●​ Modelo Ágil (Pirámide de Mike Cohn):
+              ○​ Base ancha: Formada masivamente por pruebas unitarias automatizadas.
+              ○​ Capa media: Pruebas de integración y pruebas de aceptación
+                   automatizadas.
+              ○​ Cúspide reducida: Se intenta minimizar la prueba manual tradicional,
+                   reservando la capa superior únicamente para el testing exploratorio y de
+                   usabilidad. Su propósito cambia radicalmente a prevenir errores.
+
+                                                                                                                        17
+
+=== [p. 18] ===
+3. Valores y Principios del Manifiesto de Testing Ágil
+
+Basado en la misma estructura del Manifiesto Ágil, se priorizan las premisas de la izquierda
+por sobre las de la derecha:
+
+Valores:
+
+    1.​ Testing como una actividad continua a lo largo de todo el proyecto por sobre el
+         testing como una fase que se hace al final.
+
+    2.​ Prevenir defectos por sobre encontrarlos.
+    3.​ Entender la funcionalidad (validación) por sobre chequear/verificar con un
+
+         checklist.
+    4.​ Construir el mejor sistema posible por sobre intentar romper el producto.
+    5.​ Responsabilidad de todo el equipo por la calidad por sobre la responsabilidad
+
+         exclusiva del tester/QA.
+
+Principios centrales destacados por la profesora:
+
+    ●​ Testing continuo: No hay una fase posterior; la actividad ocurre en simultáneo con
+         el desarrollo.
+
+    ●​ Responsabilidad colectiva: Todos los miembros del equipo hacen testing y
+         responden por la calidad.
+
+    ●​ Reducción de la latencia del feedback: Como el testing acompaña al desarrollo, el
+         tiempo para recibir la retroalimentación es mínimo, lo que reduce significativamente
+         el costo de corregir un error.
+
+    ●​ Código limpio impulsado por pruebas: El desarrollo se guía por las pruebas para
+         evitar la acumulación de defectos.
+
+4. TDD y ATDD
+
+La profesora enfatiza que técnicas como TDD (Test-Driven Development) y ATDD
+(Acceptance Test-Driven Development) son conceptualmente prácticas de desarrollo
+conducidas por el testing, NO técnicas de prueba puras.
+
+    ●​ ¿TDD es una técnica de testing o de desarrollo?
+         Es una técnica de diseño y desarrollo de software.
+         Bajo TDD, la prueba no es algo que se ejecuta al final. Primero se escribe el
+         código de la prueba unitaria (en fallo/rojo), luego se implementa el código fuente
+         mínimo necesario para que la prueba pase (en verde) y finalmente se realiza
+         refactorización (refactoring). Las pruebas actúan como la guía que conduce y
+         orienta el desarrollo.
+
+    ●​ ATDD (Acceptance Test-Driven Development):
+         Aplica la misma filosofía pero a nivel de pruebas de aceptación y requisitos,
+         definiendo primero los criterios de aceptación en pruebas antes de construir la
+         funcionalidad.
+
+                                                                                                                        18
+
+=== [p. 19] ===
+5. Diferencias entre Testing Tradicional y Testing Ágil
+
+Criterio           Testing Tradicional          Testing Ágil
+Naturaleza
+Responsabilidad    Es una fase aislada que va   Es una actividad continua
+                   al final del desarrollo.     que atraviesa todo el ciclo.
+Objetivo
+                   Exclusiva del equipo de QA   De todo el equipo de
+Enfoque principal  / Testers.                   desarrollo (el tester es un rol,
+Feedback                                        no una persona o depto.
+Automatización                                  único).
+
+                   Encontrar la mayor           Prevenir defectos
+                   cantidad de errores/bugs     colaborando antes de
+                   ("romper el sistema").       programar ("construir un mejor
+                                                sistema").
+
+                   Verificación manual basada   Validación y exploración; se
+                   en la ejecución de           automatiza todo lo repetitivo.
+                   checklists.
+
+                   Alta latencia (el error se   Feedback inmediato,
+                   descubre mucho tiempo        minimizando el costo de
+                   después de codificar).       corrección.
+
+                   Limitada; concentrada en la  Masiva en unitarias,
+                   fase final.                  integración y regresión.
+
+                                                                                  19
+
+=== [p. 20] ===
+🔝 Testing Tradicional
+
+1. Definición Formal y Propósito del Testing
+
+    ●​ Definición de Testing: Es un proceso destructivo cuyo propósito fundamental es
+         encontrar defectos en el software.
+
+    ●​ Testing Exitoso: Se considera exitoso únicamente si encuentra defectos cuya
+         presencia se asume previamente en el producto.
+
+    ●​ Premisa de Cátedra: "Si se realiza una actividad de testing y no se encuentran
+         defectos, no significa necesariamente que el desarrollo fue perfecto, sino que no se
+         hizo suficiente testing o no se hizo bien", ya que el software lo construyen
+         personas y el error humano es inherente.
+
+    ●​ Testing vs. Código: El testing se le aplica exclusivamente al código. Otras
+         actividades como las Revisiones Técnicas se le pueden aplicar a requerimientos,
+         diseños o arquitecturas.
+
+2. Diferencia Crítica: Error vs. Defecto vs. Falla
+
+    ●​ Error: Equivocación humana cometida durante la construcción del artefacto. Si se
+         detecta y corrige en la misma etapa en la que se introdujo, sigue siendo un error.
+
+    ●​ Defecto: Ocurre cuando un error no es detectado a tiempo y se traslada a una
+         etapa posterior (por ejemplo, del diseño al código, o de la codificación a la fase de
+         pruebas).
+
+    ●​ Falla: La manifestación visible/operativa del defecto durante la ejecución del
+         sistema.
+
+3. Aseguramiento de Calidad (SQA) vs. Testing
+
+    ●​ Aseguramiento de Calidad: Enfocado en la prevención y detección temprana de
+         errores antes de que se conviertan en defectos. Se aplica a lo largo de todo el ciclo
+         de vida.
+
+    ●​ Testing: Es una actividad de control de calidad que actúa sobre el código ya
+         escrito.
+
+    ●​ Comentario de Cátedra: En muchas organizaciones confunden gerencias de SQA
+         cuando en realidad solo hacen testing (un control de calidad que llega tarde cuando
+         el código ya está construido).
+
+4. Costos y Resistencia al Testing
+
+    ●​ El testing representa entre el 30% y el 50% del costo total de un proyecto de
+         software.
+
+    ●​ En muchos sistemas críticos, el costo de testear es mayor que el costo de
+         desarrollarlo en sí mismo.
+
+    ●​ Responsabilidad: El testing no introduce los defectos, los visibiliza. Criticarlo
+         por hallar fallas es "querer matar al cartero por traer una mala noticia".
+
+5. Clasificación de Defectos: Severidad vs. Prioridad
+
+    ●​ Severidad: Mide el impacto técnico/daño que el defecto causa en el software y el
+         esfuerzo requerido para corregirlo. La define el analista de pruebas / tester.
+
+    ●​ Prioridad: Mide la urgencia del negocio por tener resuelto el problema. La define
+         el cliente / negocio.
+
+                                                                                                                        20
+
+=== [p. 21] ===
+    ●​ No hay relación lineal 1 a 1: Un defecto puede tener severidad cosmética pero
+         prioridad alta para el negocio (o viceversa).
+
+6. Niveles de Prueba y Workflow Asoc. (Proceso Unificado)
+
+    1.​ Pruebas de Unidad (Unitarias):
+              ○​ Quién las hace: El propio desarrollador en su ambiente de desarrollo.
+              ○​ Detecta: Errores (no se trasladaron de etapa aún).
+              ○​ Workflow: Implementación.
+
+    2.​ Pruebas de Integración:
+              ○​ Propósito: Probar la interacción entre componentes o módulos.
+              ○​ Práctica asociada: Integración Continua (automatización para obtener un
+                   build estable).
+
+    3.​ Pruebas de Sistema (o Pruebas de Versión):
+              ○​ Propósito: Probar los requerimientos sobre la versión/incremento del sistema.
+              ○​ Principio clave: Un desarrollador NO debe probar su propio código en
+                   este nivel. El sesgo y el cariño por su "hijo" le impiden tener la actitud
+                   destructiva/objetiva requerida.
+              ○​ Workflow: Prueba.
+
+    4.​ Pruebas de Aceptación de Usuario (UAT - User Acceptance Testing):
+              ○​ Quién las hace: El usuario/cliente final.
+              ○​ Workflow: Despliegue (Deployment).
+
+7. Ambientes / Entornos de Prueba
+
+Para evitar la típica excusa "En mi compu andaba", se requiere probar la instalación y
+configuración en entornos aislados:
+
+    ●​ Mínimo recomendado (3 ambientes): Desarrollo, Prueba y Producción.
+    ●​ Ideal (4 ambientes): Desarrollo, Prueba, Pre-producción (o Staging/réplica idéntica
+
+         a producción para UAT) y Producción.
+    ●​ Peligro de no tener Pre-producción: Si se hacen pruebas de aceptación
+
+         directamente sobre Producción, se corren riesgos catastróficos (ejemplos dados por
+         la profesora: Tarjeta Naranja enviando 30.000 plásticos sin validación crediticia, o
+         Claro enviando miles de SMS de saldo promocional por error).
+    ●​ Aislamiento: El ambiente de prueba debe ser una "sala limpia": los desarrolladores
+         no pueden retocar ni aplicar "parches" ahí directamente. Estadísticamente: "Por
+         cada error que se corrige rápido sin control, se introducen 3 errores nuevos".
+
+8. Derivación y Diseño de Casos de Prueba
+
+    ●​ Artefacto principal: El Caso de Prueba (contiene condiciones de seteo, datos de
+         entrada y el resultado esperado).
+
+    ●​ Origen Ideal: Se deben derivar de los Requerimientos / Casos de Uso / Criterios
+         de Aceptación.
+
+    ●​ Pregunta de Examen (¿Qué pasa si se derivan del código?):
+              ○​ Si derivás los casos del código, solo podés hacer Verificación (comprobar
+                   que no tire error o no se clave), pero NUNCA Validación (no podés saber si
+                   el software está haciendo lo que el cliente realmente necesitaba o si
+                   construiste el producto incorrecto).
+
+9. Concepto de Cobertura de Testing
+
+                                                                                                                        21
+
+=== [p. 22] ===
+    ●​ Definición: Es el porcentaje de pruebas ejecutadas sobre el total de
+         condiciones probables del sistema.
+
+    ●​ Premisa de Cátedra: "La cobertura del 100% en testing es IMPOSIBLE" debido
+         a la combinatoria infinita de condiciones y a las restricciones de tiempo y costo.
+
+    ●​ Objetivo de los Métodos: Usar técnicas (Partición de Equivalencia, Valores Límite)
+         para lograr la menor cantidad de casos de prueba que encuentren la mayor
+         cantidad de defectos posible.
+
+10. Métodos de Caja Negra vs. Caja Blanca
+
+    ●​ Caja Negra (Dinámico): Requiere ejecutar el código. Prueba entradas y salidas
+         sin mirar la estructura interna.
+
+    ●​ Caja Blanca (Estático): NO ejecuta el código. Revisa estáticamente la estructura
+         interna para analizar complejidad ciclomática, ciclos infinitos, sintaxis o variables sin
+         uso.
+
+11. Ciclo de Prueba, Criterios de Finalización y Testing Ad-Hoc
+
+    ●​ Ciclo de Prueba: Inicia con la ejecución del primer caso y termina cuando se corren
+         todos los casos planificados o se interrumpe por un defecto
+         bloqueante/invalidante. El primer ciclo se denomina Ciclo 0.
+
+    ●​ Testing de Regresión:
+              1.​ Con Regresión: En el Ciclo 1 se vuelven a correr TODOS los casos de
+                   prueba del Ciclo 0 como si fuera la primera vez. (Es lo ideal para evitar que
+                   las correcciones hayan roto cosas que antes funcionaban).
+              2.​ Sin Regresión: Solo se re-prueban las fallas corregidas reportadas.
+                   (Riesgoso por aparición de errores ocultos).
+
+    ●​ Testing Ad-Hoc: Probar "a ciegas" o sin documentación. Un error no reproducible
+         por falta de pasos documentados no es considerado un error por desarrollo (tirar
+         tiempo/plata a la basura).
+
+    ●​ Criterios para Dejar de Probar:
+              1.​ El real en la industria: Se acabó el tiempo/presupuesto.
+              2.​ Profesional: Proyección de defectos alcanzada o ejecución completa del ciclo
+                   sin defectos bloqueantes/graves.
+
+12. Regla del 50% de Adelanto de Esfuerzo en Testing
+
+(Típico mito de examen: "No se puede hacer nada de testing hasta que desarrollo no
+entregue el código")
+
+    ●​ FALSO: Hasta un 50% del trabajo de testing se puede adelantar en paralelo
+         mientras desarrollo programa.
+
+    ●​ Trabajo que se adelanta: Plan de pruebas, diseño de casos de prueba, preparación
+         del set de datos y configuración del entorno de pruebas. Cuando llega el código, solo
+         resta el 50% correspondiente a la ejecución y reporte.
+
+                                                                                                                        22
+
+=== [p. 23] ===
+♾️ 1. El Ciclo Continuo: CI, CD (Delivery) y CD
+
+(Deployment)
+
+El ciclo continuo es la evolución de la gestión de la configuración y del testing tradicionales
+hacia un flujo automatizado de valor de extremo a extremo.
+
+    ●​ Integración Continua (CI - Continuous Integration):
+              ○​ Definición: Práctica de desarrollo donde los miembros del equipo integran
+                   su trabajo de forma frecuente en un repositorio compartido (mínimo una vez
+                   al día). Cada integración es verificada por una construcción automática
+                   (build) y la ejecución de pruebas unitarias/integración automatizadas.
+              ○​ Propósito: Detectar errores de integración de forma temprana (feedback
+                   inmediato) y evitar el "infierno de la integración" al final del proyecto.
+
+    ●​ Entrega Continua (CD - Continuous Delivery):
+              ○​ Definición: Extensión de la Integración Continua que asegura que el código
+                   en la rama principal (main/master) esté siempre en un estado desplegable
+                   en cualquier entorno (incluido producción).
+              ○​ Punto clave: La automatización abarca desde el build hasta las pruebas de
+                   aceptación y empaquetado, pero la puesta en producción final es una
+                   decisión MANUAL del negocio (alguien presiona un botón).
+
+    ●​ Despliegue Continuo (CD - Continuous Deployment):
+              ○​ Definición: Paso siguiente a la Entrega Continua donde TODO cambio que
+                   pasa exitosamente todas las etapas del pipeline automatizado se
+                   despliega en producción de forma 100% AUTOMÁTICA, sin intervención
+
+🛠️ humana directa.
+    2. Diferencia entre un Build y un Deploy
+
+Esta es una pregunta conceptual muy común en exámenes:
+
+Concepto                    Definición                     ¿Qué
+                                                           involucra?
+Build                       Proceso de tomar el código
+(Construcción/Compilación)  fuente, resolver               Compilación,
+                            dependencias, compilarlo y     linters,
+                            empaquetarlo en un             empaquetado y
+                            artefacto ejecutable e         ejecución de
+                            inmutable (ej. un .jar, .war,  pruebas
+                            ejecutable o una imagen de     unitarias
+                            Docker).                       básicas.
+
+Deploy                      Proceso de tomar un            Configuración de
+(Despliegue/Instalación)    artefacto ejecutable ya        servidor,
+                            construido (el Build) y        variables de
+                            transferirlo/instalarlo en     entorno,
+                            un entorno de destino          migración de
+                            determinado (Desarrollo,       BD, inicio de
+                            Test, Staging o Producción)    servicios.
+                            para que pueda ejecutarse.
+
+                                                                             23
+
+=== [p. 24] ===
+🔄 3. Diferencia entre Entrega Continua y Despliegue
+
+Continuo
+
+    ●​ Entrega Continua (Continuous Delivery): El software está listo para producción,
+         pero el despliegue a producción requiere autorización o gatillo manual (por
+         decisiones de negocio, marketing, legales, etc.).
+
+    ●​ Despliegue Continuo (Continuous Deployment): Cero intervención humana. Si
+         las pruebas automáticas pasan el pipeline, el cambio impacta a los usuarios en
+         producción en cuestión de minutos de forma automatizada.
+
+🚀 4. Estrategias de Deployment
+
+Técnicas avanzadas de despliegue diseñadas para minimizar o eliminar el tiempo de parada
+(downtime) y reducir el riesgo de fallas en producción.
+
+🔹 Blue/Green Deployment (Azul/Verde)
+
+    ●​ ¿En qué consiste? Se mantienen dos entornos de producción idénticos: uno
+         activo (Blue, recibiendo el tráfico real) y otro inactivo (Green, donde se despliega la
+         nueva versión).
+
+    ●​ Mecanismo: La nueva versión se despliega en Green y se prueban los
+         componentes. Cuando está lista, se cambia el enrutador o balanceador de carga
+         para dirigir el 100% del tráfico de Blue a Green.
+
+    ●​ Ventajas:
+              ○​ Cero Downtime: El cambio de tráfico es instantáneo.
+              ○​ Rollback Inmediato: Si la nueva versión en Green falla, simplemente se
+                   vuelve a conmutar el balanceador de carga a Blue.
+
+    ●​ Desventaja: Duplica los costos de infraestructura de producción.
+
+🔹 Canary Deployment (Despliegue Canario)
+
+    ●​ ¿En qué consiste? Consiste en desplegar la nueva versión de software en un
+         subconjunto muy pequeño de la infraestructura o dirigir solo a un porcentaje
+         reducido de usuarios reales (ej. 5%), mientras el resto (95%) sigue en la versión
+         estable.
+
+    ●​ Mecanismo: Se monitorea activamente la salud del sistema (errores, rendimiento).
+         Si no hay fallas, se va incrementando gradualmente el porcentaje (10%, 25%, 50%,
+         100%) hasta completar la migración de todos los usuarios.
+
+    ●​ Origen del nombre: Inspirado en los canarios que usaban los mineros en las minas
+         de carbón para detectar gases tóxicos antes de que afectara a las personas.
+
+    ●​ Ventajas: Limita el "radio de impacto" de un bug en producción a un número
+         pequeño de usuarios.
+
+🧪 5. Relación entre Prácticas Continuas y los Niveles
+
+de Testing
+
+Sin un pipeline de testing automatizado multi-nivel, las prácticas continuas son
+imposibles de sostener. Cada nivel de testing se ubica en un eslabón específico del flujo
+continuo:
+
+                                                                                                                        24
+
+=== [p. 25] ===
+Pruebas Unitarias (Nivel de Unidad):
+    ●​ Paso en el Pipeline: Se ejecutan en la fase de Integración Continua (CI) durante
+         el Build.
+    ●​ Función: Dan feedback inmediato al desarrollador en segundos/minutos. Si fallan, el
+         build se "rompe" y el pipeline se detiene.
+
+Pruebas de Integración:
+    ●​ Paso en el Pipeline: Se ejecutan tras un build exitoso en la etapa de CI/CD.
+    ●​ Función: Verifican que los distintos módulos y servicios interactúen correctamente
+         (comunicación con bases de datos, APIs, servicios).
+
+Pruebas de Sistema / Regresión:
+    ●​ Paso en el Pipeline: Ocurren en el entorno de Pruebas/Testing en el pipeline de
+         Entrega Continua.
+    ●​ Función: Garantizan de forma automatizada que las nuevas funcionalidades no
+         rompieron nada de lo existente (Regresión Automatizada).
+
+Pruebas de Aceptación (UAT / BDD) y No Funcionales:
+    ●​ Paso en el Pipeline: Se ejecutan en entornos de Staging / Pre-producción dentro
+         del pipeline de Entrega y Despliegue Continuo.
+    ●​ Función: Validan los criterios de aceptación del negocio de forma automatizada y
+         prueban rendimiento, carga y seguridad antes de liberar o desplegar a producción.
+
+                                                                                                                        25
+
+=== [p. 26] ===
+📋 Framework Kanban
+
+1. Definición, Propósito y Principios
+
+    ●​ Definición: NO es un proceso prescriptivo de desarrollo de software ni una
+         metodología. Es un framework para la mejora continua de procesos basado en
+         la teoría de administración de colas y el pensamiento Lean.
+
+    ●​ Trampa de Examen (Kanban vs. kanban):
+              1.​ Kanban (con K mayúscula): El framework de gestión de flujo acuñado por
+                   David J. Anderson.
+              2.​ kanban (con k minúscula): Término japonés que significa "tarjeta de señal"
+                   o señalización visual.
+
+    ●​ Propósito: Visualizar el flujo de trabajo, limitar el trabajo en progreso (WIP), detectar
+         cuellos de botella y gestionar el flujo de extremo a extremo para maximizar la
+         entrega de valor de forma sostenible.
+
+    ●​ Principios Rectores:
+              1.​ Comenzar con lo que se hace ahora (no impone reestructuraciones drásticas
+                   de entrada).
+              2.​ Acordar perseguir la mejora continua y evolutiva.
+              3.​ Fomentar el liderazgo en todos los niveles.
+              4.​ Gestionar el trabajo, no a las personas.
+
+2. Explicación y Esquema del Tablero Kanban
+
+    ●​ Elementos del Tablero:
+              ○​ Columnas de Trabajo (Active/Doing): Dónde se realiza la actividad de valor
+                   (ej. In Progress). Tienen un límite de WIP asignado.
+              ○​ Columnas de Acumulación / Buffer (Ready/Done intermedio):
+                   Subcolumnas para indicar que una tarea está terminada en esa fase y lista
+                   para ser "arrastrada" por la siguiente etapa.
+              ○​ Tarjetas: Representan las unidades de trabajo (ej. User Stories, Bugs,
+                   Tasks). Se clasifican por colores o códigos según el tipo de trabajo o clase de
+                   servicio.
+              ○​ Avatares: Fotos o íconos asignados a las tarjetas que muestran quién está
+                   trabajando en esa tarea activa.
+
+    ●​ Políticas Explícitas: Reglas visibles debajo de cada columna que establecen las
+         condiciones bajo las cuales una tarjeta puede entrar o salir de esa etapa (ej.
+         Definition of Done de cada fase).
+
+3. WIP (Work In Progress) y el Cambio de Push a Pull
+
+    ●​ Definición de WIP: Es la cantidad máxima de ítems o tareas permitidas de forma
+         simultánea en una columna o etapa del proceso. Se establece un número fijo (ej.
+         WIP = 2 en Desarrollo). Si la columna ya tiene 2 tareas, está bloqueada y no se
+         puede ingresar una nueva tarjeta hasta que una salga. Evita la sobrecarga, visibiliza
+         los cuellos de botella y reduce drásticamente el Lead Time.
+
+    ●​ Paso de Sistema Push a Sistema Pull:
+              ○​ Sistema Push (Empujar): Se "empuja" trabajo sobre las personas sin
+                   importar si tienen capacidad disponible, generando atascamientos, estrés y
+                   cuellos de botella.
+              ○​ Sistema Pull: Funciona como un sistema de colas. El trabajador arrastra
+                   una nueva tarjeta de la columna anterior únicamente cuando tiene capacidad
+                   libre disponible (cuando el WIP de su columna no está saturado).
+
+                                                                                                                        26
+
+=== [p. 27] ===
+📋 7 principios de Lean Software Development
+
+1. Eliminar Desperdicios
+
+Es el principio central. Consiste en eliminar todo aquello que no agregue valor directo al
+cliente. Se identifican 7 desperdicios principales en el software:
+
+    ●​ Requerimientos / Características extras (Over-production): Desarrollar
+         funcionalidades que nadie pidió o nadie usa (aplica el principio de Pareto: el 80% del
+         valor proviene de solo el 20% de las características).
+
+    ●​ Trabajo parcialmente terminado (Inventory): Código sin testear, especificaciones
+         no implementadas o tareas a medio hacer.
+
+    ●​ Pasos extras: Procesos burocráticos, actividades innecesarias o documentación
+         que no genera valor.
+
+    ●​ Re-trabajo y Defectos: Corregir lo que se hizo mal (los defectos representan hasta
+         el 50% del costo total del software).
+
+    ●​ Esperas: Bloqueos por falta de información, aprobaciones o entregas de terceros.
+    ●​ Movimiento innecesario: Fricciones de comunicación o equipos desalineados
+
+         geográficamente.
+    ●​ Multitarea / Cambio de contexto (Task Switching): Pérdida de productividad por el
+
+         reseteo mental al saltar entre tareas. Se exige una tarea por vez por persona.
+
+2. Amplificar el Aprendizaje
+
+    ●​ Convertir el conocimiento implícito individual en conocimiento explícito para todo el
+         equipo.
+
+    ●​ Basado en la mejora continua permanente (Kaizen), ciclos cortos de
+         retroalimentación y la naturaleza empírica del desarrollo.
+
+3. Embeber Integridad / Construir Calidad
+
+    ●​ La calidad no se negocia y se va construyendo junto con el producto a lo largo de
+         todo el proceso.
+
+    ●​ No es algo que se pueda "agregar al final" simplemente haciendo más testing.
+
+4. Diferir Compromisos / Tomar Decisiones Informadas
+
+    ●​ Retrasar las decisiones irreversibles hasta el Último Momento Responsable (Last
+         Responsible Moment), cuando se cuenta con la mayor cantidad de información
+         posible.
+
+    ●​ Ayuda a vencer la parálisis por análisis (quedarse sobre-diseñando en lugar de
+         avanzar).
+
+5. Entregar Rápido
+
+    ●​ Entregar incrementos pequeños de valor en intervalos cortos.
+    ●​ Permite obtener feedback real y rápido del mercado para validar la dirección del
+
+         producto.
+
+6. Empoderar al Equipo
+
+                                                                                                                        27
+
+=== [p. 28] ===
+●​ Fomentar equipos capacitados, motivados, autoorganizados y autogestionados.
+●​ Se les permite tomar sus propias decisiones (como las estimaciones) sin necesidad
+
+    de microgestión ni un jefe autoritario.
+
+7. Ver el Todo
+
+    ●​ Entender la cadena de valor completa del negocio y no solo la línea de código o la
+         pantalla individual.
+
+    ●​ Busca optimizar el proceso global en lugar de suboptimizar partes aisladas.
+
+📋 Lean & Manifiesto Ágil
+
+Lean es una filosofía de gestión/pensamiento amplia, mientras que el Manifiesto Ágil
+
+🤝es un conjunto de valores y principios específicos para el desarrollo de software.
+    1. Relación Fundamental
+
+    ●​ Origen histórico: Lean nació mucho antes en la industria manufacturera con el
+         Toyota Production System (TPS) y luego fue adaptado al software por Mary y Tom
+         Poppendieck. El Manifiesto Ágil fue redactado en 2001 por 17 líderes de la industria
+         del software para unificar metodologías livianas (Scrum, XP, Crystal, etc.).
+
+    ●​ Complementariedad: Lean le aporta a lo Ágil el sustento teórico-económico
+         (teoría de colas, gestión de flujo, eliminación de desperdicio). Por eso se suele decir
+         que "Lean le da el 'por qué' a las prácticas de 'cómo' trabaja Agile".
+
+    ●​ Mismo objetivo: Ambos buscan entregar el máximo valor al cliente en el menor
+         tiempo posible, adaptándose activamente al cambio en lugar de seguir ciegamente
+
+⚖️ un plan estático.
+    2. Diferencias Clave (Para Examen)
+
+Criterio    Filosofía Lean                    Manifiesto Ágil
+
+Enfoque     Optimización del proceso y        Adaptación al cambio y
+Principal   del flujo. Se centra en           colaboración. Se centra en
+            identificar la cadena de valor y  la interacción entre las
+            eliminar cualquier forma de       personas, el software
+            desperdicio (waste).              funcionando y la respuesta
+                                              flexible.
+
+Nivel de    Holístico / Organizacional.       Específico de Software.
+Aplicación  Se puede aplicar a toda la        Diseñado puntualmente para
+            empresa (producción, logística,   la ingeniería y construcción
+            software, atención al cliente).   de productos de software.
+
+                                                                                           28
+
+=== [p. 29] ===
+Unidad de         Mide el tiempo de flujo (Lead      "El software funcionando es
+Medida            Time, Cycle Time, Touch Time)      la medida principal de
+                  y la eficiencia general del        progreso" (foco en
+Gestión del       proceso.                           entregables de valor).
+Trabajo
+                  Sistemas Pull de flujo             Enfoque iterativo e
+Postura ante las  continuo (ej. Kanban,              incremental por bloques de
+Estimaciones      limitando el Work In Progress /    tiempo (Timeboxing, ej.
+                  WIP para evitar cuellos de         Sprints en Scrum).
+                  botella).
+                                                     Las utiliza como herramienta
+                  Las considera desperdicio          de planificación del equipo
+                  (waste) porque tienen alta         (ej. Story Points, Planning
+                  probabilidad de cambiar y no       Poker).
+                  agregan valor directo al cliente.
+
+📌 3. Alineación Directa: Principios Lean vs. Valores
+
+Ágiles
+
+Podés relacionar los 7 principios de Lean directamente con el Manifiesto Ágil en tu
+respuesta:
+
+    1.​ Eliminar Desperdicios - Simplicidad: Coincide con el principio ágil de "la simplicidad,
+         o el arte de maximizar la cantidad de trabajo no realizado, es esencial".
+
+    2.​ Entregar Rápido- Entregas Frecuentes: Ambos promueven ciclos cortos para
+         obtener feedback continuo del mercado.
+
+    3.​ Empoderar al Equipo - Equipos Autoorganizados: El Manifiesto señala que "las
+         mejores arquitecturas y diseños emergen de equipos autoorganizados".
+
+    4.​ Construir Calidad In situ - Excelencia Técnica: La calidad no es una fase final de
+         testing, sino una práctica continua de ingeniería.
+
+    5.​ Diferir Compromisos - Respuesta ante el Cambio: Aceptar la incertidumbre y tomar
+         decisiones en el Último Momento Responsable en lugar de atarse a un plan inicial.
+
+                                                                                   29
+
+=== [p. 30] ===
+🚀 1. Conceptos de MVP, MMP y MMF (Diferencias
+
+Críticas de Examen)
+
+El mayor error en los exámenes es confundir el propósito de cada artefacto. La diferencia
+radica en la madurez del producto y el propósito de negocio:
+
+[ Hipótesis de Valor ] ──> MVP ──(Validación)──> MMF ──> MMP (1º Release) ──>
+Releases Futuros
+
+🔹 MVP (Minimal Viable Product / Producto Mínimo Viable)
+
+    ●​ Definición: Es la versión más económica, rápida y simple de un producto que
+         permite probar una hipótesis de valor con el menor esfuerzo y dinero posibmle.
+
+    ●​ Propósito: VALIDAR UNA HIPÓTESIS y obtener feedback rápido de usuarios
+         potenciales. NO está hecho para ganar dinero.
+
+    ●​ Formato: No necesita ser código ejecutable ni un software completo. Puede ser un
+         prototipo en papel, un wireframe, una presentación o un video de 3 minutos
+         (ejemplo clásico de examen: Dropbox comenzó validando su hipótesis con un simple
+         video explicativo).
+
+🔹 MMF (Minimal Marketable Feature / Característica Mínima
+
+Comercializable)
+
+    ●​ Definición: Es la unidad funcional o fragmento mínimo de valor que un usuario o el
+         mercado puede percibir de forma independiente.
+
+    ●​ Propósito: Representa una característica del software que por sí sola aporta un
+         beneficio claro al cliente. Un producto (MVP o MMP) se conforma por un conjunto de
+         MMFs.
+
+🔹 MMP (Minimal Marketable Product / Producto Mínimo
+
+Comercializable)
+
+    ●​ Definición: Es el conjunto mínimo de MMFs que tiene la madurez, calidad y
+         estabilidad suficiente para salir al mercado y ser vendido/comercializado. Dirigido
+         a los primeros usuarios con características clave,
+
+    ●​ Propósito: GANAR DINERO / COMERCIALIZAR y escalar el negocio. Coincide
+         con el Primer Release (Release 1) del producto.
+
+🔹 MMR (Minimal Marketable Release / Release Mínimo Comercializable)
+
+    ●​ Definición: Versión que se publica a más usuarios que el MMP.
+
+🦕●​ El MMP = MMR1.
+    3. Dinámica del Dinosaurio Carpaccio
+
+         Es una metáfora para hacer un producto en mercados inciertos.
+
+              1.​ UVP/MVP1: A partir de la hipótesis inicial UVP se lanza el 1er experimento
+                   MVP1 para probarla. Si cada cliente pide cosas diferentes significa que aun
+                   no encontramos el mercado.
+
+              2.​ Pivote MVP2 (opcional): Con lo aprendido en lo anterior, se realizan los
+                   ajustes y se lanza el MVP2. Puede ser un camino alternativo.
+
+                                                                                                                        30
+
+=== [p. 31] ===
+              3.​ Exploración MVF: Lanzamos funciones experimentales enfocados en 1
+                   característica.
+
+              4.​ MMF: Se combina el MVP con los MVF formando el dinosaurio completo.
+              5.​ Producto final: Se construye en iteraciones.
+
+🎯 4. Gestión y Priorización del Product Backlog &
+
+Release Planning
+
+🔹 Priorización y la Regla del 80/20 (Pareto)
+
+    ●​ La trampa del "Ya que estamos": La cátedra enfatiza que en la industria se
+         demuestra que solo el 20% de las funcionalidades del software se usan de
+         manera frecuente o constante, mientras que el 80% rara vez o nunca se utiliza.
+
+    ●​ Rol del Product Owner: Es el único responsable y "dueño" del Product Backlog.
+         Debe evitar que el backlog sea definido con criterios puramente técnicos (como
+         "ABM de productos") y priorizar en la cima las User Stories que aportan verdadero
+         valor de negocio.
+
+🔹 Planificación del Release (Release Planning)
+
+    ●​ Release: Versión estable y madura del software que se empaqueta para su
+         despliegue a los usuarios finales.
+
+    ●​ Relación con las Iteraciones: Un Release generalmente requiere la acumulación
+         del trabajo completado durante múltiples Sprints/Iteraciones.
+
+    ●​ Criterio de Inclusión: Se define el conjunto mínimo de historias/MMFs necesarias
+         para cumplir el objetivo del Release (MMR1, MMR2, MMRn). Las fechas de
+         lanzamiento muchas veces responden a ventanas de oportunidad del mercado o
+         eventos estratégicos.
+
+                                                                                                                        31
+
+=== [p. 32] ===
+🌐 1. Nexus (Escalamiento de Scrum por Scrum.org)
+
+🔹 ¿Qué es, para qué sirve y por qué se escala?
+
+    ●​ ¿Qué es? Es un framework de escalamiento desarrollado por Ken Schwaber
+         (co-creador de Scrum) y Scrum.org. Se define como un marco de trabajo que
+         superpone una capa de coordinación sobre 3 a 10 equipos Scrum que trabajan
+         sobre el mismo Product Backlog.
+
+    ●​ ¿Para qué sirve? Para coordinar múltiples equipos Scrum sin perder la esencia de
+         Scrum ni caer en burocracia, enfocándose en identificar y resolver dependencias
+         entre equipos.
+
+    ●​ ¿Por qué se escala? Se escala cuando el volumen de trabajo o la complejidad del
+         producto supera la capacidad de un solo equipo Scrum (de 3 a 9 desarrolladores).
+         Sin embargo, escalar sin control genera dependencias cruzadas (de código,
+         arquitectura o integración); Nexus nace para evitar la "degradación del software" en
+         estos entornos.
+
+🔹 Componentes Clave de Nexus
+
+1. Incremento Integrado (Integrated Increment)
+    ●​ Regla de Oro en Examen: No importa cuántos equipos trabajen (3, 5 u 8), al final
+         de cada Sprint se DEBE generar UN ÚNICO Incremento Integrado, combinado,
+         probado y en estado desplegable (Done).
+
+2. Nexus Integration Team (NIT - Equipo de Integración de Nexus)
+Es el rol/equipo coordinador de Nexus. Su función no es "hacer el trabajo por los demás",
+sino asegurar que exista la infraestructura, arquitectura y herramientas para que la
+integración ocurra de forma continua.
+
+    ●​ Integrantes del NIT:
+              ○​ Product Owner único (del producto).
+              ○​ Scrum Master (de Nexus).
+              ○​ Miembros del NIT (expertos técnicos, arquitectos o desarrolladores tomados
+                   de los equipos Scrum individuales).
+
+3. Eventos / Ceremonias en Nexus
+Nexus extiende los eventos tradicionales de Scrum agregando la palabra "Nexus" antes
+del evento para coordinar a todos los equipos:
+
+    ●​ Nexus Sprint Planning: Representantes de cada equipo y el PO se reúnen para
+         revisar las dependencias del Product Backlog. Se define una Meta del Sprint de
+         Nexus (Nexus Sprint Goal) y luego cada equipo hace su Sprint Planning individual.
+
+    ●​ Nexus Daily Scrum: Los representantes de cada equipo se reúnen ANTES de las
+         Dailies de sus propios equipos para discutir problemas de integración o
+         dependencias cruzadas detectadas en las últimas 24 horas.
+
+    ●​ Nexus Sprint Review: Reemplaza a las revisiones individuales. Una sola reunión
+         con los stakeholders donde se muestra el Incremento Integrado completo.
+
+    ●​ Nexus Sprint Retrospective: Ocurre en 3 tiempos:
+
+                                                                                                                        32
+
+=== [p. 33] ===
+              1.​ Representantes de los equipos identifican problemas transversales de
+                   integración.
+
+              2.​ Cada equipo realiza su Retrospectiva individual.
+              3.​ Representantes vuelven a reunirse para acordar acciones globales de
+
+                   mejora.
+
+🔹 Diferencia entre el Product Owner en Scrum vs. en Nexus
+
+Criterio         Product Owner en          Product Owner en Nexus
+                 Scrum Tradicional
+
+Cobertura        Gestiona el Product       Gestiona un único Product
+                 Backlog de un solo        Backlog para MÚLTIPLES
+                 equipo.                   equipos (3 a 10).
+
+Responsabilidad  Maximiza el valor         Maximiza el valor entregado por
+                 entregado por su equipo.  el conjunto integrado de todos
+                                           los equipos.
+
+Integración      No forma parte de un      Es miembro obligatorio del NIT
+                 equipo de escalamiento.   (Nexus Integration Team).
+
+   📌 Aclaración clave: Tanto en Scrum como en Nexus, SIEMPRE hay UN
+
+        SOLO Product Owner por Producto, sin importar cuántos equipos trabajen.
+
+🟢 2. LeSS (Large-Scale Scrum)
+
+🔹 Conceptos Generales
+
+    ●​ ¿Qué es LeSS? Creado por Craig Larman y Bas Vodde, LeSS se basa en el
+         principio de que "LeSS es Scrum". A diferencia de otros frameworks que agregan
+         capas, LeSS busca desescalar la complejidad organizacional para aplicar Scrum
+         puro a gran escala.
+
+    ●​ Regla básica: Un solo Product Backlog, un solo Product Owner, un solo Incremento
+         Integrado, pero múltiples equipos multifuncionales actuando en paralelo.
+
+    ●​ Variantes de LeSS:
+              ○​ LeSS Básico: Diseñado para 2 a 8 equipos (hasta ~50 personas).
+              ○​ LeSS Huge: Diseñado para miles de personas trabajando en el mismo
+                   producto (introduce el concepto de Area Product Owners).
+
+🔹 Ceremonias en LeSS
+
+Al igual que Nexus, mantiene los eventos de Scrum pero ajusta la logística:
+
+1.​ Sprint Planning Part 1: Asisten el PO y representantes de todos los equipos para
+    seleccionar los ítems del Product Backlog único.
+
+2.​ Sprint Planning Part 2: Cada equipo la realiza de forma independiente para armar
+    su Sprint Backlog particular (pueden reunirse en la misma sala para coordinar
+    dependencias).
+
+                                                                                        33
+
+=== [p. 34] ===
+    3.​ Daily Scrum: Cada equipo la realiza por separado. Para coordinar entre equipos,
+         simplemente envían a un "observador" a la Daily del otro equipo (Obeya/Cross-team
+         coordination).
+
+    4.​ Overall Retrospective (Retrospectiva Global): Se realiza para evaluar la eficacia
+         del sistema organizacional completo, asistida por el PO, Scrum Masters y
+
+📊 representantes de los equipos.
+    3. Comparación Básica entre Nexus y LeSS
+
+Característica    Nexus (Scrum.org)           LeSS (Large-Scale Scrum)
+
+Filosofía         Agrega una capa de          Busca simplificar la
+                  integración (el NIT) sobre  estructura organizacional
+                  los equipos Scrum para      manteniendo "Scrum puro"
+                  gestionar dependencias.     aplicado por múltiples equipos.
+
+Manejo de         A cargo del NIT (Nexus      A cargo de los propios
+Integración       Integration Team), que      equipos, fomentando la
+                  custodia la integración     coordinación directa sin un rol
+Escala Principal  continua.                   específico de integración.
+
+                  Diseñado para 3 a 10        LeSS Básico (hasta 8 equipos)
+                  equipos.                    / LeSS Huge (más de 8
+                                              equipos).
+Eventos de        Crea eventos explícitos
+Coordinación      como el Nexus Daily Scrum   Divide los eventos tradicionales
+                  y Nexus Sprint Planning.    en dos partes (Part 1 global /
+                                              Part 2 local) u Overall
+                                              Retrospectives.
+
+                                                                                34
+
+=== [p. 35] ===
+🏅 1. Calidad de Producto vs. Calidad de Proceso
+
+    ●​ Calidad de Proceso: Enfocada en la prevención. Define, evalúa y mejora las
+         actividades, estándares y métodos utilizados durante la construcción del software.
+         Su premisa es: "Un buen proceso reduce la probabilidad de introducir errores".
+
+    ●​ Calidad de Producto: Enfocada en el resultado/artefacto. Mide y evalúa el grado
+         en que el software final cumple con las especificaciones técnicas y las necesidades
+
+🔍 del usuario (mediante testing, revisiones y métricas de producto).
+    2. Diferencia Fundamental: Verificación vs.
+
+Validación
+
+Concepto      Pregunta Clave   Enfoque              Artefactos sobre
+                                                    los que actúa
+
+Verificación  ¿Estamos         Cumplimiento de      Código,
+              construyendo el  especificaciones,    arquitectura,
+              producto         estándares y         diseños técnicos,
+              CORRECTAMENTE?   diseños.             especificaciones.
+
+Validación    ¿Estamos         Satisfacción de las  Software
+              construyendo el  necesidades          funcionando en
+              PRODUCTO         reales y             contexto real
+              CORRECTO?        expectativas del     (UAT),
+                               usuario/negocio.     requerimientos de
+                                                    usuario.
+
+🔎 3. Revisiones Técnicas vs. Auditorías
+
+🔹 Diferencias Conceptuales
+
+    ●​ Revisión Técnica: Evaluación interna del equipo de trabajo sobre un artefacto
+         específico (diseño, código, requerimiento) para encontrar errores, inconsistencias o
+         mejoras técnicas.
+
+    ●​ Auditoría: Evaluación independiente y objetiva realizada por un ente externo al
+         equipo de desarrollo para verificar el cumplimiento de planes, estándares
+         contractuales o procesos normativos.
+
+🔹 Tipos de Revisiones Técnicas
+
+1.​ Inspección (Formal):
+         ○​ La técnica de revisión más estructurada y formal.
+         ○​ Cuenta con roles definidos (Moderador, Inspector, Autor, Lector, Secretario).
+         ○​ Se apoya fuertemente en Checklists (Listas de Chequeo) preparadas
+              previamente para verificar reglas de codificación, estándares de diseño o
+              completitud de requerimientos.
+
+2.​ Walkthrough / Camiñada (Semiformal):
+
+                                                                       35
+
+=== [p. 36] ===
+              ○​ Guiada por el autor del artefacto, quien explica paso a paso la lógica del
+                   documento o código al resto del equipo para recibir feedback y detectar
+                   fallas.
+
+    3.​ Revisión por Pares / Peer Review (Informal):
+              ○​ Dos desarrolladores o analistas revisan el trabajo del otro de manera
+                   colaborativa (ej. Code Review en un Pull Request).
+
+🔹 Auditorías de Software: Tipos
+
+    ●​ Auditoría de Proceso: Evalúa si el proyecto está siguiendo las metodologías,
+         procedimientos y marcos de trabajo definidos por la organización.
+
+    ●​ Auditoría de Proyecto: Evalúa la gestión administrativa, cumplimiento de hitos,
+         alcance, presupuesto y planes de contingencia.
+
+    ●​ Auditoría de Producto (SCM): Inspecciona las Líneas Base (Baselines) del
+         repositorio. Se divide en:
+              ○​ Física: Verifica la existencia e integridad del repositorio e ítems de
+                   configuración.
+              ○​ Funcional: Valida que los ítems cumplan con los requerimientos aprobados.
+
+🔹 Relativización de las Auditorías en Metodologías Ágiles
+
+    ●​ ¿Cómo se aplican? En metodologías ágiles se elimina la auditoría externa
+         tradicional y burocrática.
+
+    ●​ El principio: La capacidad de inspección y adaptación no la ejerce un auditor
+         externo, sino el propio equipo de forma continua.
+
+    ●​ Mecanismos Ágiles:
+              ○​ La Retrospectiva: Funciona como un espacio interno de "auto-auditoría" de
+                   proceso, donde el equipo analiza cómo trabajó en el Sprint y define mejoras
+                   inmediatas.
+              ○​ Definición de Terminado (Definition of Done - DoD): Funciona como la
+                   política explícita de calidad de producto que el equipo audita
+                   automáticamente en cada User Story.
+
+🏗️ 4. CMMI (Capability Maturity Model Integration)
+
+🔹 ¿Qué es y cómo se representa?
+
+    ●​ ¿Qué es? Un modelo de referencia de madurez y mejora de procesos desarrollado
+         por el Software Engineering Institute (SEI). Evalúa la capacidad de los procesos de
+         una organización.
+
+    ●​ Dos Formas de Representación:
+    1.​ Representación por Etapas / Escalonada (Staged): Evalúa la madurez de toda la
+
+         organización en 5 niveles acumulativos:
+              ○​ Nivel 1 (Inicial): Proceso caótico, impredecible y dependiente del "héroe"
+                   individual.
+              ○​ Nivel 2 (Gestionado): Proceso planificado y gestionado a nivel de proyecto.
+              ○​ Nivel 3 (Definido): Proceso estandarizado e institucionalizado para toda la
+                   organización.
+              ○​ Nivel 4 (Gestionado Cuantitativamente): Proceso medido con métricas
+                   estadísticas previsibles.
+              ○​ Nivel 5 (En Optimización): Enfoque continuo en la innovación y mejora de
+                   procesos.
+
+                                                                                                                        36
+
+=== [p. 37] ===
+    2.​ Representación Continua (Continuous): Permite a la organización seleccionar
+         Áreas de Proceso específicas para mejorar y medir su capacidad de forma
+         individual (Niveles de Capacidad de 0 a 3).
+
+🔹 Áreas de Proceso (Process Areas - PAs)
+
+Son conjuntos de prácticas interrelacionadas que, al ejecutarse colectivamente, satisfacen
+un conjunto de objetivos clave. Se agrupan en 4 categorías principales:
+
+    1.​ Gestión de Procesos: Definición, enfoque y entrenamiento del proceso
+         organizacional.
+
+    2.​ Gestión de Proyectos: Planificación, monitoreo, gestión de riesgos y gestión de
+         acuerdos con proveedores.
+
+    3.​ Ingeniería: Desarrollo de requerimientos, solución técnica, integración del producto,
+         verificación y validación.
+
+    4.​ Soporte: Gestión de la configuración (SCM), aseguramiento de calidad (SQA),
+
+🔹 medición y análisis.
+    Exposición al Riesgo y Actitudes ante el Riesgo
+    ●​ Riesgo: Un evento o condición incierta que, si sucede, tiene un impacto positivo
+         (oportunidad) o negativo (amenaza) en los objetivos del proyecto.
+    ●​ Exposición al Riesgo (Efecto / Severidad del Riesgo):​
+         Exposición al Riesgo = Probabilidad de Ocurrencia*Impacto
+    ●​ Actitudes ante el Riesgo:
+              ○​ Aversión al riesgo: Evita asumir riesgos a toda costa (prefiere soluciones
+                   seguras aunque sean más costosas).
+              ○​ Tolerancia / Neutralidad: Acepta el riesgo si el impacto está dentro de
+                   márgenes manejables.
+              ○​ Apetito / Buscador de riesgo: Dispuesto a asumir altos niveles de riesgo a
+                   cambio de altas recompensas o innovación.
+
+🔹 Matriz de Trazabilidad / Rastreabilidad
+
+    ●​ Definición: Es una tabla o herramienta que vincula de manera bidireccional cada
+         requerimiento con sus correspondientes artefactos de diseño, código, casos de
+         prueba y solicitudes de cambio.
+
+    ●​ Propósito en el Examen:
+              ○​ Análisis de Impacto: Evaluar qué partes del sistema se ven afectadas
+                   cuando un requerimiento cambia.
+              ○​ Garantía de Cobertura: Verificar que no existan requerimientos sin
+                   código/casos de prueba asignados (Verificación) ni código "huérfano" que no
+                   responda a ningún requerimiento (Validación).
+
+                                                                                                                        37
+
+=== [p. 38] ===
+🔁 Marcos Ágiles: Scrum
+
+🔹 Los 3 Pilares Empíricos y su Reflejo en las Ceremonias
+
+Scrum se basa en el control de procesos empírico (tomar decisiones basadas en lo
+observado y en la experiencia real):
+
+    ●​ Transparencia: El estado del trabajo y los procesos deben ser visibles para quienes
+         gestionan y ejecutan.
+              ○​ Reflejo: El Product Backlog, el Sprint Backlog, el Tablero de Scrum y el
+                   Incremento son visibles para todos.
+
+    ●​ Inspección: Evaluación frecuente de los artefactos y del progreso hacia la meta
+         para detectar desviaciones indeseadas.
+              ○​ Reflejo: La Daily Scrum (inspecciona el progreso diario), la Sprint Review
+                   (inspecciona el producto) y la Sprint Retrospective (inspecciona el
+                   proceso/equipo).
+
+    ●​ Adaptación: Si un aspecto del proceso o producto se desvía de los límites
+         aceptables, el proceso o los materiales deben ajustarse de inmediato.
+              ○​ Reflejo: La Sprint Planning (adapta el plan del Sprint), el ajuste dinámico del
+                   Sprint Backlog durante el Sprint y los compromisos de mejora asumidos en la
+                   Retrospectiva.
+
+🔹 Roles, Ceremonias y Artefactos: (Constituyen los componentes
+
+fundamentales del marco Scrum).
+
+Roles
+
+    1.​ Product Owner (PO): Maximiza el valor del producto. Es el único dueño del Product
+         Backlog, prioriza los ítems y representa la voz del cliente/negocio.
+
+    2.​ Scrum Master (SM): Lanza y promueve Scrum. Facilita las ceremonias, remueve
+         impedimentos y ayuda al equipo a seguir la teoría y las prácticas de Scrum.
+
+    3.​ Developers (Desarrolladores): El equipo multifuncional y autoorganizado
+         responsable de crear un Incremento "Done" en cada Sprint.
+
+Eventos / Ceremonias y Timeboxing
+
+El Timebox es un contenedor con un límite fijo de tiempo que no se puede extender. Si el
+tiempo expira, la reunión/evento finaliza, promoviendo la concentración y la eficiencia.
+(Duraciones referidas a un Sprint estándar de 1 mes):
+
+    ●​ Sprint: El contenedor principal de todos los eventos (de 1 a 4 semanas, siendo 2
+         semanas lo más común en la industria).
+
+    ●​ Sprint Planning: Define qué se hará y cómo. Timebox: Máximo 8 horas.
+    ●​ Daily Scrum: Inspección rápida diaria del equipo de desarrollo. Timebox: 15 minutos
+
+         rígidos.
+    ●​ Sprint Review: Inspección del Incremento terminado junto a los stakeholders.
+
+         Timebox: Máximo 4 horas.
+    ●​ Sprint Retrospective: Inspección interna del equipo sobre personas, relaciones,
+
+         procesos y herramientas. Timebox: Máximo 3 horas.
+
+Artefactos y sus Compromisos
+
+    ●​ Product Backlog: Lista ordenada y emergente de todo lo que se necesita en el
+         producto. (Compromiso: Product Goal / Meta del Producto).
+
+                                                                                                                        38
+
+=== [p. 39] ===
+    ●​ Sprint Backlog: Conjunto de ítems del Product Backlog seleccionados para el
+         Sprint + el plan para entregarlos. (Compromiso: Sprint Goal / Meta del Sprint).
+
+    ●​ Incremento: La suma de todos los ítems del Product Backlog completados durante
+         el Sprint más el valor de los incrementos anteriores. (Compromiso: Definition of
+         Done / Definición de Terminado).
+
+🔹 Definition of Ready (DoR) vs. Definition of Done (DoD)
+
+    ●​ Definition of Ready (DoR - Definición de Listo):​
+         Criterio de entrada. Es un acuerdo que establece qué condiciones debe cumplir una
+         Historia de Usuario para poder ser tomada en la Sprint Planning e ingresar al Sprint
+         (ej. debe estar estimada, entendida, con criterios de aceptación claros y sin
+         bloqueos).
+
+    ●​ Definition of Done (DoD - Definición de Terminado):​
+         Criterio de salida (compromiso oficial del Incremento). Es una lista explícita de
+         requisitos de calidad técnica y funcional que debe cumplir un ítem para considerarse
+         completado e integrarse al Incremento (ej. código revisado, pruebas unitarias
+         pasadas, desplegado en staging y documentación actualizada).
+
+📝 2. Requerimientos Ágiles / User Stories
+
+🔹 Definición y las "3 C" de una User Story
+
+Una Historia de Usuario (User Story) es una descripción de alto nivel de una funcionalidad
+contada desde la perspectiva del usuario final.
+
+Estructura de las 3 C (Ron Jeffries):
+
+    1.​ Card (Tarjeta): La representación física o digital de la historia (el token). Utiliza la
+         plantilla: {Como <Rol>, Quiero <Acción/Necesidad>, Para <Beneficio/Valor>
+
+    2.​ Conversation (Conversación): El diálogo continuo entre los Desarrolladores y el
+         Product Owner para profundizar los detalles y la lógica de la historia antes y durante
+         el Sprint.
+
+    3.​ Confirmation (Confirmación): Los Criterios de Aceptación que definen cuándo la
+         historia se considera completada con éxito.
+
+🔹 Criterios de Aceptación vs. Pruebas de Aceptación
+
+    ●​ Criterios de Aceptación: Condiciones del negocio declaradas en lenguaje de
+         dominio que la funcionalidad debe cumplir para satisfacer al usuario (el qué debe
+         cumplir).
+
+    ●​ Pruebas de Aceptación: Casos de prueba concretos y/o scripts (manuales o
+         automatizados, por ejemplo en BDD estilo Given-When-Then) diseñados para
+         validar operativamente que los criterios de aceptación se ejecutan de manera
+         correcta en el software.
+
+🔹 Modelo INVEST para evaluar Historias de Usuario
+
+Criterio de calidad para verificar si una Historia de Usuario está bien redactada:
+
+    ●​ Independiente: Evitar dependencias con otras historias para poder reordenarla
+         libremente.
+
+    ●​ Negociable: No es un contrato rígido; los detalles se acuerdan en la conversación.
+
+                                                                                                                        39
+
+=== [p. 40] ===
+    ●​ Valiosa: Debe aportar un valor claro e inteligible para el usuario o negocio.
+    ●​ Estimable: El equipo debe entenderla lo suficiente como para poder asignarle un
+
+         tamaño/esfuerzo.
+    ●​ Small (Pequeña): Su tamaño debe permitir completarla holgadamente dentro de un
+
+         único Sprint.
+    ●​ Testeable: Debe tener criterios de aceptación claros que permitan verificar su
+
+         funcionamiento.
+
+🔹 Desglose Jerárquico: Épicas, Temas, Historias y Spikes
+
+Tema / Iniciativa: Se trata de una meta de negocio a nivel macro y estratégico que nuclea
+diversas épicas (ej. "Desembarco en el mercado de Latam").
+Épica: Es una historia de usuario cuya envergadura y nivel de dificultad exceden la
+capacidad de un Sprint individual. Requiere ser fraccionada en unidades de trabajo
+menores.
+Historia de Usuario (US): Representa la célula mínima de desarrollo que aporta un
+beneficio de valor tangible durante una iteración.
+Spike (Investigación Técnica/Funcional): Actividad puntual de análisis, creación de
+prototipos o pruebas con un Timebox definido. Su fin no es proveer código productivo, sino
+mitigar la incertidumbre o los baches de conocimiento técnico para habilitar estimaciones
+certeras a futuro.
+
+                                                                                                                        40
+
+=== [p. 41] ===
+🏗️ 1. Fundamentos: Procesos, Ciclo de Vida y las 3 P
+
+🔹 Diferencia entre Proceso de Software y Ciclo de Vida
+
+    ●​ Proceso de Software (Teoría / El "Qué"): Define teóricamente la secuencia de
+         tareas, métodos, herramientas y roles necesarios para obtener el producto. Funciona
+         como un "diccionario" de actividades.
+
+    ●​ Ciclo de Vida (Organización Temporal / El "Cómo"): Determina la estructura en
+         etapas/fases temporales de cómo se van a ejecutar esas tareas en el tiempo,
+         cuántas veces y en qué orden.
+
+🔹 Las 3 P: Proceso, Producto y Proyecto
+
+    ●​ 1. Proceso (Teoría):​
+         Describe teóricamente lo que se debería hacer organizadamente por grupos de
+         trabajo. Define los roles teóricos (ej. Arquitecto, Líder de Proyecto, Ingeniero de
+         Casos de Uso).
+
+    ●​ 2. Proyecto (Unidad de Gestión / Instancia):​
+         Es el medio de organización temporal que administra recursos y asigna personas
+         reales a los roles del proceso.​
+         Concepto clave de examen: "El proceso se instancia en el proyecto". El proyecto le
+         da vida al proceso asignándole fecha, hora y persona concreta a cada tarea.
+
+    ●​ 3. Producto (Artefactos / Entregables / Software):​
+         Es el resultado tangible/intangible obtenido al ejecutar las tareas del proyecto.
+              ○​ Ampliación del concepto de Software: No es solo el código ejecutable. Es
+                   conocimiento empaquetado a distintos niveles de abstracción. Incluye
+                   requerimientos (ERS), diagramas, casos de uso, modelos de base de datos,
+                   código fuente, manuales y pruebas.
+              ○​ En Gestión de la Configuración (SCM), cada artefacto del producto se
+                   denomina Ítem de Configuración.
+
+🔄 2. Procesos Empíricos vs. Procesos Definidos
+
+🔹 Diferencias Estructurales
+
+    ●​ Procesos Definidos (Tradicionales / Predictivos):
+              ○​ Estrategia: Asumen que el alcance se puede determinar por completo al
+                   principio.
+              ○​ Mecanismo: Basados en la Planificación y el Seguimiento/Control.
+              ○​ Estimación Secuencial Causal:​
+                   Tamaño → Esfuerzo (Horas-Persona) --> Calendario → Costo​
+                   (Si falla el tamaño inicial, arrastra un desvío en cascada hacia el costo final).
+              ○​ Roles rígidos: Existe un Líder de Proyecto con estilo conductista que asigna
+                   trabajo, estimaciones y tiempos al equipo.
+
+    ●​ Procesos Empíricos (Ágiles / Adaptativos):
+              ○​ Estrategia: Aceptan la incertidumbre inicial y la falta de información al
+                   comienzo.
+              ○​ Mecanismo: Se alimentan de la experiencia continua, la Inspección y la
+                   Adaptación.
+              ○​ Manejo del Cambio: No buscan fijar compromisos rígidos de
+                   tiempo/costo/alcance al inicio, sino adaptarse a medida que se aprende.
+
+                                                                                                                        41
+
+=== [p. 42] ===
+🔹 Iteraciones e Incrementos en Modelos Definidos vs. Empíricos
+
+    ●​ En Modelos Definidos (ej. Proceso Unificado - PUD):
+              ○​ Es flexible con el ciclo de vida: podés usar PUD con un ciclo de vida iterativo
+                   e incremental o combinarlo con un ciclo de vida en cascada/secuencial.
+
+    ●​ En Modelos Empíricos (ej. Scrum / Gestión Ágil):
+              ○​ Restricción absoluta: Existe un solo ciclo de vida posible y es el Iterativo
+                   e Incremental.
+
+⛔ ¿Se puede tener un ciclo en cascada dentro de un
+
+Sprint?
+
+🚫 Respuesta de Cátedra (Énfasis Directo):
+
+        NO, es un error conceptual absoluto. La combinación de Gestión Ágil con
+        ciclo de vida en Cascada NO EXISTE.
+
+💡 Fundamentación Teórica del Audio:
+
+    1.​ Naturaleza del Proceso Empírico: La gestión ágil se nutre exclusivamente del
+         aprendizaje y la experiencia continua. En un modelo en cascada, la
+         retroalimentación y la experiencia llegan demasiado tarde (al final de la secuencia),
+         destruyendo el mecanismo del proceso empírico.
+
+    2.​ Incompatibilidad Estructural: No podés planificar en fases rígidas secuenciales
+         (Análisis → Desarrollo → Testing) dentro de una iteración. El Sprint requiere que las
+         actividades de análisis, desarrollo e integración ocurran de forma simultánea e
+         iterativa.
+
+                                                                                                                        42
+
+=== [p. 43] ===
+💎 Los 4 Valores Ágiles
+
+    ●​ 1. Personas e Interacciones por sobre procesos y herramientas.
+    ●​ 2. Software funcionando por sobre documentación exhaustiva.
+    ●​ 3. Colaboración con el cliente por sobre negociación contractual.
+    ●​ 4. Respuesta ante el cambio por sobre seguimiento de un plan.
+
+🏛️ Los 3 Pilares Empíricos (T-I-A)
+
+T — Transparencia: Todo el proceso y artefactos deben ser visibles para todos.
+
+I — Inspección: Evaluar frecuentemente el progreso y los artefactos para detectar
+desviaciones.
+
+A — Adaptación: Ajustar de inmediato el proceso o plan si se detectan desviaciones fuera
+de límite.
+
+    1. Satisfacción y Entrega Frecuente
+
+ 📜 ●​ 1. Satisfacer al cliente:
+              ○​ Principio 1: "Nuestra mayor prioridad es satisfacer al cliente
+                   mediante la entrega temprana y continua de software con valor."
+
+ 📜 ●​ 2. Entrega frecuente:
+              ○​ Principio 3: "Entregar software funcional frecuentemente, entre dos
+                   semanas y dos meses, con preferencia al periodo de tiempo más corto
+                   posible."
+
+ 📜 ●​ 3. Medida de progreso:
+              ○​ Principio 7: "El software funcionando es la medida principal de
+                   progreso."
+
+    2. Aceptación del Cambio
+
+ 📜 ●​ 4. Bienvenidos los cambios:
+              ○​ Principio 2: "Aceptamos que los requisitos cambien, incluso en
+                   etapas tardías del desarrollo. Los procesos Ágiles aprovechan el
+                   cambio para proporcionar ventaja competitiva al cliente."
+
+    3. Personas y Colaboración
+
+ 📜 ●​ 5. Negocio y Desarrolladores:
+              ○​ Principio 4: "Los responsables de negocio y los desarrolladores
+                   deben trabajar juntos de forma cotidiana a lo largo del proyecto."
+
+ 📜 ●​ 6. Proyectos sobre personas motivadas:
+              ○​ Principio 5: "Construcción de proyectos en torno a individuos
+                   motivados. Hay que darles el entorno y el apoyo que necesitan y
+                   confiarles la ejecución del trabajo."
+
+ 📜 ●​ 7. Conversación cara a cara:
+              ○​ Principio 6: "El método más eficiente y efectivo de comunicar
+                   información al equipo de desarrollo y entre sus miembros es la
+                   conversación cara a cara."
+
+    4. Excelencia Técnica y Simplicidad
+
+                                                                                                                        43
+
+=== [p. 44] ===
+📜 ●​ 8. Ritmo sostenible:
+         ○​ Principio 8: "Los procesos Ágiles promueven el desarrollo
+              sostenible. Los promotores, desarrolladores y usuarios debemos ser
+              capaces de mantener un ritmo constante de forma indefinida."
+
+📜 ●​ 9. Excelencia técnica:
+         ○​ Principio 9: "La atención continua a la excelencia técnica y al buen
+              diseño mejora la Agilidad."
+
+📜 ●​ 10. Simplicidad:
+         ○​ Principio 10: "La simplicidad, o el arte de maximizar la cantidad de
+              trabajo no realizado, es esencial."
+
+5. Autoorganización y Mejora
+
+📜 ●​ 11. Equipos autoorganizados:
+         ○​ Principio 11: "Las mejores arquitecturas, requisitos y diseños
+              emergen de equipos autoorganizados."
+
+📜 ●​ 12. Reflexión y ajuste (Kaizen):
+         ○​ Principio 12: "A intervalos regulares el equipo reflexiona sobre cómo
+              ser más eficaz para a continuación ajustar y perfeccionar su
+              comportamiento en consecuencia."
+
+                                                                                                                   44
+
+=== [p. 45] ===
+🟢 Planificación de producto en lean-agile
+             1. Introducción: Cambio de Paradigma (Producto vs. Proyecto)
+        «Buenos días. Para abordar la Planificación de Producto en Ambientes
+        Lean-Ágiles, lo primero que debemos destacar es el cambio de paradigma
+        fundamental respecto de la gestión tradicional: pasar de la visión de Proyecto
+        a la visión de Producto.
+
+        Un proyecto es una unidad de gestión temporal con inicio y fin. El Producto de
+        Software, en cambio, trasciende los proyectos: nace de una idea y evoluciona
+        en el tiempo a través de múltiples iteraciones y releases hasta que se saca de
+        línea (lo cual puede llevar décadas, como ocurre con Word o Excel).
+
+        Planificar un producto en un entorno Lean-Ágil significa entender que el
+        software es complejo e incierto, por lo que no buscamos especificar el 100%
+        al inicio, sino planificar de forma iterativa e incremental orientándonos al valor
+        de negocio».
+
+   🟢 2. Justificación de Negocio: La Pirámide de Valor y el 80/20
+
+        «Esta planificación incremental responde a una realidad empírica de la
+        industria: la regla del 80/20 (Principio de Pareto). Sabemos que entre el 80%
+        y el 90% del valor percibido por el usuario proviene de solo el 10% al 20% de
+        las funcionalidades de un software. El resto muchas veces surge de pedidos
+        desmedidos o del antipatrón técnico del "ya que estamos", generando
+        desperdicio.
+
+        Por eso, el objetivo de la planificación es que el producto no se quede
+        únicamente en la base de la Pirámide de Valor (ser Funcional o Confiable), ni
+        solo en la usabilidad, sino que cruce la grieta hacia lo Conveniente y
+        Significativo: productos que transformen la forma de trabajar del usuario
+        (como ocurrió en su momento con WhatsApp o Waze)».
+
+   🟢 3. Estrategia de Evolución: Trilogía MVP, MMF y MMP (Lean
+
+        Startup)
+
+        «Para lograr esto sin gastar tiempo y dinero a ciegas, nos basamos en la
+        filosofía de Lean Startup (Eric Ries) y aplicamos el ciclo de Construir →Medir
+        → Aprender a través de tres niveles de madurez:
+
+             1.​ MVP (Producto Mínimo Viable): Es la versión más simple y rápida
+                  orientada exclusivamente a VALIDAR UNA HIPÓTESIS de valor y
+                  obtener feedback. Punto clave: No está hecho para ganar dinero ni
+                  necesita ser código ejecutable; puede ser un prototipo, un alambre o un
+                  video explicativo (como el famoso caso de Dropbox).
+
+             2.​ MMF (Minimum Marketable Feature): Es la unidad o rebanada mínima
+                  funcional que entrega un valor percibido de forma independiente al
+                  usuario.
+
+                                                                                                                        45
+
+=== [p. 46] ===
+        3.​ MMP (Minimal Marketable Product): Es el conjunto mínimo de MMFs
+             maduras, estables e integradas listas para comercializarse.
+             Representa formalmente el Release 1 del producto.
+
+   En este proceso validamos dos hipótesis fundamentales respaldadas por
+   Saltos de Fe: la Hipótesis de Valor (medida a través de la tasa de retención
+   de usuarios) y la Hipótesis de Crecimiento (medida mediante la tasa de
+   adquisición u orgánica), aprovechando la condición de Audacia Cero que
+   tienen las startups al inicio».
+
+ 🟢 4. Desglose Operativo y Granularidad del Backlog
+
+   «Llevando esto a la práctica en el Product Backlog, la planificación requiere
+   gestionar distintos niveles de granularidad:
+
+        ●​ En la cima estratégica tenemos los Temas o Iniciativas y las Épicas
+             (grandes bloques de funcionalidad que no caben en un Sprint).
+
+        ●​ Para llevarlas a cabo, aplicamos la Dinámica del Dinosaurio
+             Carpaccio: "fileteamos" o rebanamos las épicas gigantes en láminas
+             muy delgadas de software vertical (slices) que atraviesan todas las
+             capas (interfaz, lógica y base de datos).
+
+        ●​ Estas rebanadas se convierten en User Stories (Historias de Usuario),
+             que son la unidad básica de trabajo que cumple con el modelo INVEST
+             y la regla de las 3C (Card, Conversation, Confirmation).
+
+        ●​ Si nos encontramos con un ítem con alta incertidumbre técnica o de
+             negocio que no se puede estimar, planificamos un Spike (tarea de
+             investigación acotada en tiempo o timebox) para adquirir el
+             conocimiento necesario antes de desarrollar».
+
+ 🟢 5. Cierre: Release Planning e Iteraciones
+
+   «Finalmente, la Planificación del Release (Release Planning) conecta el
+   trabajo diario del equipo con los objetivos de negocio. Un Release comercial no
+   se logra en un único Sprint, sino a través de la acumulación del trabajo
+   completado en múltiples Sprints e iteraciones.
+
+   En conclusión, la planificación de producto Lean-Ágil no es un documento
+   estático escrito al inicio, sino una estrategia viva de aprendizaje continuo que
+   adapta el Product Backlog Sprint a Sprint para entregar el máximo valor en el
+   menor tiempo posible».
+
+ 💡 Repreguntas típicas que te puede hacer el profesor al terminar:
+
+1.​ "¿Cuál es la diferencia exacta entre un MVP y un MMP?"
+         ○​ Respuesta rápida: El MVP busca validar e investigar una hipótesis con el
+              menor costo (NO se vende); el MMP busca comercializar y ganar dinero con
+              un conjunto de características ya validadas y estables (es el Release 1).
+
+2.​ "¿Qué pasa si en el MVP la hipótesis resulta ser falsa?"
+
+                                                                                                                   46
+
+=== [p. 47] ===
+         ○​ Respuesta rápida: Se aplica el concepto de Pivotar: ajustar la hipótesis o
+              cambiar el rumbo del producto con un costo/pérdida mínimo, gracias a no
+              haber construido el sistema completo desde el principio.
+
+3.​ "¿Quién es el máximo responsable de priorizar el Product Backlog en esta
+    planificación?"
+         ○​ Respuesta rápida: El Product Owner (PO), quien debe velar por el valor de
+              negocio y evitar que el backlog sea liderado por criterios puramente técnicos.
+
+                                                                                                                   47

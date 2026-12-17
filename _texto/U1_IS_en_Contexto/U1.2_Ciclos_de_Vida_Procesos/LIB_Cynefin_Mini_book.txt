@@ -1,0 +1,2 @@
+# FUENTE: U1_IS_en_Contexto/U1.2_Ciclos_de_Vida_Procesos/LIB_Cynefin_Mini_book.pdf
+# ESCANEADO SIN CAPA DE TEXTO (53 págs.). No transcripto. Leer visualmente (extraer imágenes con _index/_build/tools/pdfimg.js).

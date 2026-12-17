@@ -1,0 +1,59 @@
+Mi tema fue componentes de un proyectos de software.
+Arranque con las definiciones de porcesos
+Despues la realcionde las cuatro P 
+Desp, definicion de proyecto, carcteristicas y todo el plan de proyecto cada uno de sus puntos (Me pidio que profundizara en metricas)
+Cuando termine me pregunto si en Agile existe lo del Plan y que haga alguna diferencia con tradicional de eso
+Despues me llevo a Kanban que lo explique como funciona, las políticas de calidad y algo mas que no me acuerdo
+Y por ultimo definicion de US, DoD, Dor y el modelo INVEST y que defina cada una de las letras
+Me tomo Coti
+
+
+Mi tema fue pensamiento agil y lean en el desarrollo de software. De ahi me preguntaron directamente los principios de lean dije los desperdicios 7 +1  me cortaron.
+Kanban, dije q era, de que se trataba, hable del tablero, las tareas, del concepto Pull, no Push y me cortaron
+De US, empecé con los de las 3C, explique card, estaba explicando la conversación y me cotaron
+Por ultimo diferencia entre metrica y estimacion, explique eso y empecé a hablar de como se estimaba en agil, me preguntaron q se usaba para estimar en agil (Puntos de historia) hable un poco d eso y me cortaron
+Me tomaron Covaro y Salva
+Exitos!
+
+
+Mi tema fue testing de software, expliqué definición, error vs defecto, severidad y prioridad, niveles de prueba, casos de prueba y me cortaron después de explicarles testing de caja negra. Después me preguntaron que son las revisiones técnicas y que son las auditorías. Empecé con la definición de las revisiones, tipos y proceso. Luego expliqué auditorías, definicion y tipos. Por último me preguntaron sobre SCM, expliqué definición, ítem de configuración y me preguntaron que es una configuración y que es una línea base. Me tomaron Constanza y Valeria
+
+
+Mi tema fue aseguramiento de calidad de proceso y de producto, empecé a hablar dije la definicion de calidad, los principios defini auditorias, dije las que hay (física, funcional, y de proceso. comente de cada una, verificación validación, contra que se hace) hable de los roles de auditoria, el proceso de auditoria, el resultado (los hallazgos) y el seguimiento. Despues hable de revisiones técnicas, definicion, tipos, proceso. Me preguntaron por cmmi, explique todo, continuo por niveles, que es un modelo de evaluacion de proceso.
+Despues de segundo tema me preguntaron sobre testing, defini, hable de error vs defecto, severidad y prioridad, me preguntaron diferencias entre testing ágil y tradicional y los cuadrantes.
+Despues pasamos a scm defini, defini integridad, defini ítem de configuración. nombre los conceptos (rama, variante, versión, línea base) ne frenaron, me preguntaron por rama y línea base. Y al final me preguntaron las actividades.
+
+
+mi tema era revisiones técnicas, me preguntó objetivo y diferencias con testing, testing tradicional vs ágil, cuadrante de testing ágil, si testing se hiciera en scrum en qué evento sería (sprint review), eventos de scrum y yo le fui diciendo las duraciones, me preguntó por qué hacía énfasis en las duraciones y le expliqué el concepto de timebox
+
+
+Mi tema fue Prácticas Continuas. Clave prepararlo bien y con la bibliografía. Me tomó Meles y le gustó que en varios momentos mencione la bibliografía con nombres de autores y distintas perspectivas de las Prácticas. No me hizo preguntas del tema. Me hizo relacionar el tema con los niveles de testing. 
+Después pasamos a CMMI, definirlo, qué es, para qué sirve, diferencia de etapas y continua, etc.
+Y de ahí el ayudante me llevó al tema de Nexus y LeSS. Diferencias entre los dos y Scrum, por qué se escala Scrum, qué cambia de una a otra. Después un poco de estimaciones y métricas y listo.
+
+
+componentes de un proytecto de sw (tema principal)
+explique todos los componentes, deje para el final plan de proyecto, y cuando entre al plan de proyecto explique las 2 primeras partes y cuando quise empezar con estimación me cortaron
+me pregunto por scrum, que es, cuales son las ceremonias, después sobre nexus, que agrega nexus a scrum, si hay roles nuevos, y si hay ceremonias nuevas
+y después me pidieron que explique las prácticas continuas, (contious integration, continous delivery y continous deployment y a que disciplina pertencen)
+
+
+
+Procesos empiricos vs definidos
+Diff con ciclo de vida
+Relacion proceso producto proyecto
+Componentes del plan de proyecto
+Que son metricas
+Dominios de metricas
+Que es velocidad y contra q se mide (capacidad)
+
+
+Buenas! Rendi ayer, mi tema era Estimaciones de Software, dije que eran, explique tradicional y ágil cuando quise explicar métricas me cortaron. El 2do tema me preguntaron "¿qué tiene un plan de proyecto?" (Me faltaba decir monitoreo y control e hicieron mucho énfasis en eso). Después me preguntaron que es un ciclo de vida, diferencia con proceso y que diferencia habia entre el PUD y Scrum si ambos son de ciclo de vida iterativo e incremental (dije que uno era definido y el otro empírico y me dijeron que faltaba algo respecto a las actividades). Después me preguntaron las métricas contra que se miden (contra estimaciones) y unas preguntas mas contra que se mide pero no me acuerdo (uno creo que era el plan de proyecto). 3er tema me preguntaron Nexus (varios que salian escuche que les tomaron nexus). Me tomó una profe jovencita y muyyy mala onda, queria respuestas super puntuales (no era Mica crespo)
+
+
+Buenas dejo lo que me tomaron el turno pasado.
+Mi tema era metricas de software. Empecé hablando de conceptos y definiciones, para que sirven, que se tiene en cuenta a la hora de medir (costo de la medicion, precision, no medir a las personas), los dominios de las metricas (Aca me pidieron un ejemplo de metrica de cada dominio). Me pararon y me preguntaron directamente por metricas agiles, dije la de velocidad y me cortaron para pasar al segundo tema.
+Me preguntaron por las actividades principales de scm, les dije la de identificacion de ic y me cortaron.
+Ultimo tema me preguntaron para que sirven las practicas continuas, les dije las 3 y terminé el examen
+
+me tomo covaro, mi tema era testing ágil: antes q empiece me dijo háblame de las diferencias de testing ágil y tradicional, hablé un poco de eso y me cortó y me dijo que es gestión de configuración, que etapa del scm no es compatible con enfoque ágil, diferencia métrica y estimación, diferencia estimaciones ágiles y tradicionales. y que tenia el informe de estado de scm tmb

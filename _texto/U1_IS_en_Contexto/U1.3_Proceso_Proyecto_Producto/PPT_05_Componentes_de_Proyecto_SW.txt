@@ -1,0 +1,619 @@
+# FUENTE: U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de Software
+Docentes: Judith Meles – Laura Covaro
+
+               COMPONENTES DE PROYECTO DE
+                   DESARROLLO DE SOFTWARE
+
+                                                                                                                                                                                                                                                                                                   1
+
+                                                    Judith Meles
+
+=== [p. 2] ===
+El proceso de Software
+
+▪ Conjunto estructurado de actividades para desarrollar un sistema de software
+
+▪ Estas actividades varían dependiendo de la organización y el tipo de sistema que debe desarrollarse.
+
+2 ▪ Debe ser explícitamente modelado si va a ser administrado.                  2
+
+=== [p. 3] ===
+DEFINICIÓN DE UN PROCESO DE
+                SOFTWARE
+
+Proceso: La secuencia de pasos                        B  D
+ejecutados para un propósito dado (IEEE)  A               Procedimientos y métodos
+
+Proceso de Software: Un conjunto de                   C
+actividades, métodos, prácticas, y
+transformaciones que la gente usa para
+desarrollar o mantener software y sus
+productos asociados (Sw-CMM)
+
+ Personas con                             PROCESO
+  habilidades,
+                                                         Herramientas y
+entrenamiento y                                              Equipos
+   motivación
+
+                                                                                    3
+
+=== [p. 4] ===
+                               EMPÍRICO
+
+   En la Universidad de
+   California, en Irvine,
+   simplemente sembraron
+   pasto y esperaron 1año,
+   luego de eso se fijaron
+   donde la gente había hecho
+   “caminito”, entonces ahí
+   construyeron las sendas
+   peatonales
+
+4                                        4
+
+=== [p. 5] ===
+          DEFINIDO (INSPIRADOS EN LAS LÍNEAS DE PRODUCCIÓN)
+
+5
+
+             • Asume que podemos repetir el
+                mismo proceso una y otra vez,
+                indefinidamente, y obtener los
+                mismos resultados.
+
+             • La administración y control
+                provienen de la predictibilidad del
+                proceso definido.
+
+  5
+
+=== [p. 6] ===
+PROCESOS DEFINIDOS
+
+                                   Un Proceso Definido
+
+                      Entradas                           Salidas
+                    identificadas                       esperadas
+
+=== [p. 7] ===
+PROCESOS EMPÍRICOS
+
+                    ▪ Asume procesos complicados
+                        con variables cambiantes.
+                        Cuando se repite el proceso, se
+                        pueden llegar a obtener
+                        resultados diferentes.
+
+                    ▪ La administración y control se
+                        realiza través de inspecciones
+                        frecuentes y adaptaciones
+
+                    ▪ Son procesos que trabajan bien
+                        con procesos creativos y
+                        complejos.
+
+=== [p. 8] ===
+PATRÓN DE CONOCIMIENTO EN PROCESOS EMPÍRICOS
+
+               Asumir  Construir
+Adaptar
+
+Revisar                Retroalimenta
+                              r
+
+=== [p. 9] ===
+CICLOS DE VIDA
+
+La serie de pasos a través de los cuales el producto o proyecto progresa.
+
+Los productos tienen su ciclo de vida.
+
+Los proyectos también.                                                     9
+
+=== [p. 10] ===
+RELACIÓN: CICLO DE VIDA DEL PROYECTO Y DEL PRODUCTO
+
+Ciclo de Vida                           Actualización     Producto Operaciones                                                               Retiro
+del Producto
+                                              Intermedia  Final
+                 Plan de
+                Negocio                                                                                                                  10
+
+                                  Idea
+
+             Ciclo de Vida Inicial
+             del Proyecto
+
+=== [p. 11] ===
+    CICLOS DE VIDA DE PROYECTOS DE SOFTWARE
+
+    ▪ Un ciclo de vida de un proyecto software es un
+      representación de un proceso. Grafica una
+      descripción del proceso desde una perspectiva
+      particular
+
+    ▪ Los modelos especifican
+
+    ▪ Las fases de proceso.
+
+    ▪ Ejemplo: requerimientos, especificación, diseño…
+
+    ▪ El orden en el cual se llevan a cabo              11
+
+11
+
+=== [p. 12] ===
+                    CLASIFICACIÓN DE LOS CICLOS DE VIDA
+
+                                             ▪ Hay tres tipos básicos de
+                                               Ciclos de Vida para un
+                                               proyecto de desarrollo de
+                                               software
+                                               ▪ Secuencial
+                                               ▪ Iterativo
+                                               ▪ Recursivo
+
+12 12
+
+=== [p. 13] ===
+    ¿Qué ciclos de vida conocen?
+
+    ¿Qué relación hay entre
+    procesos de desarrollo y ciclos
+    de vida?
+
+13                                   13
+
+=== [p. 14] ===
+    ¿De ciclos de vida, hay más?
+
+    Si! Capítulo 7 de Desarrollos de
+    proyectos informáticos (Rapid
+    Development) de Mcconell
+
+14                                    14
+
+=== [p. 15] ===
+        PROCESO
+
+Se adapta
+
+PERSONAS                             PROYECTO  Automatizado con
+
+                       se incorpora                 HERRAMIENTAS
+
+Obtiene como resultado
+
+    PRODUCTO
+
+=== [p. 16] ===
+¿QUÉ ES UN PROYECTO?
+
+=== [p. 17] ===
+  CARACTERÍSTICAS: ORIENTACIÓN A OBJETIVOS
+
+  Los proyectos están dirigidos a obtener resultados y ello se refleja a través de objetivos.
+  Los objetivos guían al proyecto
+  Los objetivos no deben ser ambiguos
+  Un objetivo claro no alcanza…debe ser también alcanzable.
+
+17
+
+=== [p. 18] ===
+  CARACTERÍSTICAS: DURACIÓN LIMITADA
+
+              Los proyectos son temporarios, cuando se alcanza el/los objetivo/s, el proyecto termina.
+              Una línea de producción no es un proyecto.
+
+18
+
+=== [p. 19] ===
+  CARACTERÍSTICAS:TAREAS INTERRELACIONADAS BASADAS EN
+  ESFUERZOS Y RECURSOS
+
+      Complejidad sistémica de los problemas.
+
+19
+
+=== [p. 20] ===
+  CARACTERÍSTICAS: SON ÚNICOS
+
+     Todos los proyectos por similares que sean tienen características que los hacen únicos.
+     “No soy tan popular para ser diferente”
+
+                   Homero Simpson
+
+20
+
+=== [p. 21] ===
+“PLANNING IS EVERYTHING. PLANS ARE NOTHING.”
+—FIELD MARSHAL HELMUTH GRAF VON MOLTKE
+
+=== [p. 22] ===
+¿QUÉ ES LA ADMINISTRACIÓN DE PROYECTOS?
+
+        “….tener el trabajo hecho….” en tiempo, con el presupuesto acordado y habiendo satisfecho
+          las especificaciones o requerimientos.
+
+        Mas académicamente… administración de proyectos es la aplicación de conocimientos,
+          habilidades, herramientas y técnicas a las actividades del proyecto para satisfacer los
+          requerimientos del proyecto.
+
+        Administrar un proyecto incluye:
+
+             Identificar los requerimientos
+             Establecer objetivos claros y alcanzables
+             Adaptar las especificaciones, planes y el enfoque a los diferentes intereses de los involucrados
+
+                (stakeholders).
+22
+
+=== [p. 23] ===
+    “LA RESTRICCIÓN TRIPLE” (THE TRIPLE CONSTRAIN)
+
+         Objetivos de proyecto: que está el proyecto tratando de alcanzar?
+         Tiempo: cuánto tiempo debería llevar completarlo?
+         Costos: cuánto debería costar?
+
+               El balance de estos tres factores afecta directamente la calidad del proyecto
+
+                     “proyectos de alta calidad entregan el producto requerido, el servicio o resultado,
+                        satisfaciendo los objetivos en el tiempo estipulado y con el presupuesto planificado.”
+
+        Es responsabilidad del Líder de proyecto balancear estos tres objetivos
+           (que a menudo compiten entre ellos)
+
+23
+
+=== [p. 24] ===
+    LA RESTRICCIÓN TRIPLE
+
+    Alcance                Performance
+                            Requerida
+
+                           CALIDAD
+
+                                                           COSTO
+
+                                               Restricción de
+                                                Presupuesto
+
+    Fecha                  Relación Optima de
+    Comprometida              Tiempo-Costo
+
+24
+
+=== [p. 25] ===
+   TRIPLE
+   RESTRICCIÓN
+
+    Pensemos ejemplos de
+      proyectos de desarrollo
+      de software que tengan
+      cambios y que variable
+      o variables de la triple
+      restricción se verán
+      afectas
+
+25
+
+=== [p. 26] ===
+             El Desarrollo de Software
+
+Producto Software: Cada nueva versión es desarrollada
+        incrementalmente en una serie de pasos
+
+=== [p. 27] ===
+ROL DEL LÍDER DE PROYECTO / EQUIPO
+
+                 Cliente    Líder de Proyecto  Niveles Altos de
+                                               Administración
+           Subcontratistas       Equipo de
+            Organizaciones        Proyecto         Gerentes
+                                                 Funcionales
+             Regulatorias
+
+27
+
+=== [p. 28] ===
+                                  EQUIPO DE PROYECTO
+
+¿Qué es un equipo de Proyecto?
+
+ Un grupo de personas comprometidas en alcanzar un conjunto de objetivos
+ de los cuales se sienten mutuamente responsables.
+
+Características de un equipo de proyecto
+
+ • Diversos conocimientos y habilidades
+ • Posibilidad de trabajar juntos efectivamente /
+
+    desarrollar sinergia
+ • Usualmente es un grupo pequeño
+ • Tienen sentido de responsabilidad como una unidad
+
+  28
+
+=== [p. 29] ===
+¿QUÉ ES EL PLAN DE PROYECTO?
+
+Un plan es a un
+proyecto lo que
+
+  una hoja de
+ ruta a un viaje
+
+                                                                                                                                                                                                                                                                                            29
+
+=== [p. 30] ===
+  ¿QUÉ ES UN PLAN DE PROYECTO?
+
+   El plan de proyecto documenta:
+      ¿Qué es lo que hacemos?
+      ¿Cuándo lo hacemos?
+      ¿Cómo lo hacemos?
+      ¿Quién lo va a hacer?
+
+30
+
+=== [p. 31] ===
+               ¿QUÉ IMPLICA LA PLANIFICACIÓN DE
+                     PROYECTOS DE SOFTWARE?
+
+           Definición del Alcance del Proyecto
+           Definición de Proceso y Ciclo de Vida
+           Estimación
+           Gestión de Riesgos
+           Asignación de Recursos
+           Programación de Proyectos
+           Definición de Controles
+           Definición de Métricas
+
+31
+
+=== [p. 32] ===
+ DEFINICIÓN DEL ALCANCE
+
+   Alcance del Producto:
+       Son todas las características que pueden incluirse en un producto o servicio.
+
+   Alcance del Proyecto:
+       Es todo el trabajo y solo el trabajo que debe hacerse para entregar el producto o
+          servicio con todas las características y funciones especificadas.
+
+32
+
+=== [p. 33] ===
+   ALCANCE: ¿CÓMO SE MIDE?
+
+       El cumplimiento del Alcance del Proyecto:
+          Se mide contra el Plan de Proyecto (o Plan de Desarrollo de
+            Software).
+
+       El cumplimiento del Alcance del Producto:
+          Se mide contra la Especificación de Requerimientos.
+
+33
+
+=== [p. 34] ===
+                DEFINIR UN CICLO DE VIDA
+
+Requerimientos
+
+                Diseño
+
+                                Implementación
+
+                                                Prueba
+
+                                                          Operación y  Workflows
+                                                        Mantenimiento  centrales
+
+                                                                       Requerimientos
+                                                                       Análisis
+
+                                                                       Diseño
+
+                                                                       Implementación
+                                                                       Prueba
+
+34
+
+=== [p. 35] ===
+ESTIMACIONES DE SOFTWARE
+       Tamaño
+       Esfuerzo
+       Calendario
+       Costo
+       Recursos Críticos
+
+     35
+
+=== [p. 36] ===
+   RIESGO….
+
+  Problema esperando para suceder
+  Evento que podría comprometer el éxito del
+
+    proyecto
+
+36
+
+=== [p. 37] ===
+GESTIÓN DE RIESGOS
+
+    Identificar         Especificación    Analizar       Planificar
+                          de riesgos
+        Base de                            Lista de
+    ConocimBaiesentdoe       Aprendizaje   Riesgos
+
+            deConoc.                       Seg. y
+        RiesRgoiessgos                    Control
+
+    Identificar y gestionar Riesgos a través
+
+37                      de todas las fases del proyecto
+
+=== [p. 38] ===
+                                       RIESGOS
+
+                                                                                          RIESGOS TÍPICOS EN
+                                                                                          UN PROYECTO DE
+                                                                                          SOFTWARE
+
+38
+
+=== [p. 39] ===
+ Métricas de software
+
+     El dominio de las métricas del software se divide en:
+
+         Métricas de proceso.
+         Métricas de proyecto.
+         Métricas de producto.
+
+     Las métricas del proyecto se consolidan para crear métricas
+     de proceso que sean públicas para toda la organización del software. 39
+
+39
+
+=== [p. 40] ===
+ Métricas básicas  Tamaño del producto
+ para un                  Esfuerzo
+ proyecto de
+ software          Tiempo (Calendario)
+                          Defectos
+40
+
+=== [p. 41] ===
+    EL SUEÑO DEL PIBE…
+
+    • Desarrollador                                             • Equipo de Desarrollo
+
+    1.  Esfuerzo                                                1.   Tamaño del producto
+
+    2.  Esfuerzo y duración estimada y actual de una tarea.     2.   Duración estimada y actual entre los
+
+    3.  % de cobertura por el unit test                              hitos más importantes.
+
+    4.  Numero y tipo de defectos encontrados en el unit test.  3.   Niveles de staffing actuales y estimados.
+
+                                                                4.   Nro. de tareas planificadas y completadas.
+
+    5.  Numero y tipo de defectos encontrados en revisión por        Distribución del esfuerzo
+
+        pares.                                                  5.
+
+                                                                6.   Status de requerimientos.
+
+    • Organización                                              7.   Volatilidad de requerimientos.
+
+    1.  Tiempo Calendario                                       8.   Nro. de defectos encontrados en la
+
+    2.  Performance actual y planificada de esfuerzo.                integración y prueba de sistemas.
+
+    3.  Performance actual y planificada de presupuesto         9.   Nro. de defectos encontrados en peer reviews.
+
+    4.  Precisión de estimaciones en Schedule y esfuerzo        10.  Status de distribución de defectos.
+
+41      Defectos en Release                                     11.  % de test ejecutados
+
+    5.
+
+=== [p. 42] ===
+  MANTÉNGALO SIMPLE…
+
+        Si estás a millas de distancia de tu destino… no tiene sentido medir en milímetros.
+
+          Preguntas:
+
+         ¿Nos da más información que la que tenemos ahora?
+         ¿Es esta información de beneficio práctico?
+         ¿Nos dice lo que queremos saber?
+
+42
+
+=== [p. 43] ===
+ALGO MÁS SOBRE LAS MÉTRICAS…
+
+ Necesidades   Balancear               Calidad
+ Expectativas                         Alcance
+                          Restricciones
+Necesidades
+Expectativas
+
+                          Proceso
+
+=== [p. 44] ===
+MONITOREO Y CONTROL
+
+=== [p. 45] ===
+Como se atrasa un proyecto
+
+                                                                                                                                                                                       45
+
+=== [p. 46] ===
+De a un día por vez
+
+                               Fred Brooks
+                               Mythical man months
+
+                                                                                                                                                                                                         46
+
+=== [p. 47] ===
+COMPARAR LO PLANIFICADO Y LO REAL
+
+                                     Hoy
+
+                                                                                                                                                                                                                                                                                            47
+
+=== [p. 48] ===
+TRES FACTORES TOP PARA EL ÉXITO DE UN PROYECTO
+
+ •Monitoreo & Feedback
+ •Tener una misión/objetivo claro
+ •Comunicación
+
+                                                                                                                                                                                                                                                                                            48
+
+=== [p. 49] ===
+                     CAUSAS DE FRACASOS EN PROYECTOS
+
+     Fallas al definir el problema
+     Planificar basado en datos insuficientes
+     La planificación la hizo el grupo de
+
+       planificaciones
+     No hay seguimiento del plan de proyecto
+     Plan de proyecto pobre en detalles
+     Planificación de recursos inadecuada
+     Las estimaciones se basaron en “supuestos” sin
+
+       consultar datos históricos
+     Nadie estaba a cargo
+
+49
+
+=== [p. 50] ===
+¿PARA QUÉ SE UTILIZAN LAS
+ESTIMACIONES, LAS
+MÉTRICAS Y LOS RIESGOS?
+
+¿EN QUÉ MOMENTOS DEL
+PROYECTO SE UTILIZAN?
+
+¿CÓMO SE CORRIGEN
+DESVIACIONES EN UN
+PROYECTO?
+
+=== [p. 51] ===
+     PREGUNTAS?
+
+51

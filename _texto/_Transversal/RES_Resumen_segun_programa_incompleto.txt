@@ -1,0 +1,839 @@
+# FUENTE: _Transversal/RES_Resumen_segun_programa_incompleto.docx
+
+Índice
+ TOC \o "1-5" \h \z \u Unidad Nº: 1 – Ingeniería de Software en Contexto  PAGEREF _Toc234253968 \h 1
+La disciplina de Ingeniería del Software. ¿Qué comprende la ingeniería de software?  PAGEREF _Toc234253969 \h 1
+Software (Producto)  PAGEREF _Toc234253970 \h 1
+¿Por qué no es comparable con manufactura?  PAGEREF _Toc234253971 \h 1
+Proceso de desarrollo  PAGEREF _Toc234253972 \h 1
+Proyecto de software  PAGEREF _Toc234253973 \h 1
+Ingeniería de Software  PAGEREF _Toc234253974 \h 1
+Estado Actual y Antecedentes. La Crisis del Software.  PAGEREF _Toc234253975 \h 1
+Origen  PAGEREF _Toc234253976 \h 1
+Causas  PAGEREF _Toc234253977 \h 2
+No Silver Bullet  PAGEREF _Toc234253978 \h 2
+Dificultades esenciales  PAGEREF _Toc234253979 \h 2
+Dificultades accidentales  PAGEREF _Toc234253980 \h 2
+Disciplinas que conforman la Ingeniería de Software.  PAGEREF _Toc234253981 \h 2
+Disciplinas técnicas  PAGEREF _Toc234253982 \h 2
+Disciplinas de gestión  PAGEREF _Toc234253983 \h 2
+Disciplinas de soporte  PAGEREF _Toc234253984 \h 2
+Ejemplos de grandes proyectos de software fallidos y exitosos.  PAGEREF _Toc234253985 \h 2
+Proyectos exitosos  PAGEREF _Toc234253986 \h 2
+Proyectos fallidos  PAGEREF _Toc234253987 \h 2
+Ciclos de vida y su influencia en la Administración de Proyectos de Software.  PAGEREF _Toc234253988 \h 3
+Ciclo de vida  PAGEREF _Toc234253989 \h 3
+Relación entre el ciclo de vida de producto-proyecto-proceso  PAGEREF _Toc234253990 \h 3
+Tipos de ciclo de vida  PAGEREF _Toc234253991 \h 3
+Secuencial  PAGEREF _Toc234253992 \h 3
+Iterativo/Incremental  PAGEREF _Toc234253993 \h 3
+Recursivo  PAGEREF _Toc234253994 \h 3
+Procesos de Desarrollo Empíricos vs. Definidos  PAGEREF _Toc234253995 \h 4
+Factores determinantes del proceso  PAGEREF _Toc234253996 \h 4
+Procesos definidos vs. empíricos  PAGEREF _Toc234253997 \h 4
+Ciclos de vida (Modelos de Proceso) y Procesos de Desarrollo de Software  PAGEREF _Toc234253998 \h 5
+Modelo en cascada  PAGEREF _Toc234253999 \h 5
+Ventaja  PAGEREF _Toc234254000 \h 5
+Desventaja  PAGEREF _Toc234254001 \h 5
+Desarrollo Incremental  PAGEREF _Toc234254002 \h 5
+Ventaja  PAGEREF _Toc234254003 \h 5
+Desventaja  PAGEREF _Toc234254004 \h 5
+Modelo en Espiral (Boehm)  PAGEREF _Toc234254005 \h 5
+Proceso Unificado Racional  PAGEREF _Toc234254006 \h 6
+Criterios para elección de ciclos de vida para proyectos de desarrollo de software.  PAGEREF _Toc234254007 \h 6
+Características de un Proyecto de Software  PAGEREF _Toc234254008 \h 6
+ Únicos e irrepetibles  PAGEREF _Toc234254009 \h 6
+ Orientado a objetivos  PAGEREF _Toc234254010 \h 6
+ Duración limitada  PAGEREF _Toc234254011 \h 6
+ Conjunto de tareas interrelacionadas  PAGEREF _Toc234254012 \h 6
+Administración de proyectos  PAGEREF _Toc234254013 \h 6
+Funciones principales  PAGEREF _Toc234254014 \h 6
+Objetivos de la administración  PAGEREF _Toc234254015 \h 6
+Complejidades de la administración de proyectos de software  PAGEREF _Toc234254016 \h 7
+Triple restricción  PAGEREF _Toc234254017 \h 7
+Alcance  PAGEREF _Toc234254018 \h 7
+Tiempo  PAGEREF _Toc234254019 \h 7
+Costo  PAGEREF _Toc234254020 \h 7
+Triple restricción en enfoque Tradicional  PAGEREF _Toc234254021 \h 7
+Triple restricción en enfoque ágil  PAGEREF _Toc234254022 \h 7
+Líder de proyecto  PAGEREF _Toc234254023 \h 8
+Responsabilidades  PAGEREF _Toc234254024 \h 8
+Equipo de proyecto  PAGEREF _Toc234254025 \h 8
+Características  PAGEREF _Toc234254026 \h 8
+Stakeholders  PAGEREF _Toc234254027 \h 8
+Plan de proyecto  PAGEREF _Toc234254028 \h 8
+Componentes principales  PAGEREF _Toc234254029 \h 8
+1. Definición del alcance  PAGEREF _Toc234254030 \h 8
+2. Definición del proceso y ciclo de vida  PAGEREF _Toc234254031 \h 8
+3. Estimación  PAGEREF _Toc234254032 \h 8
+4. Gestión de riesgos  PAGEREF _Toc234254033 \h 8
+5. Asignación de responsabilidades  PAGEREF _Toc234254034 \h 9
+6. Programación del proyecto  PAGEREF _Toc234254035 \h 9
+7. Definición de métricas  PAGEREF _Toc234254036 \h 9
+8. Definición de controles  PAGEREF _Toc234254037 \h 9
+Principales causas de fracaso de proyectos  PAGEREF _Toc234254038 \h 9
+Vinculo proceso-proyecto-producto en la gestión de un proyecto de desarrollo de software.  PAGEREF _Toc234254039 \h 9
+Proceso  PAGEREF _Toc234254040 \h 9
+Definición del producto y del proyecto  PAGEREF _Toc234254041 \h 10
+Adaptación del proceso al proyecto  PAGEREF _Toc234254042 \h 10
+Marco conceptual del proceso  PAGEREF _Toc234254043 \h 10
+Importancia del equipo de trabajo  PAGEREF _Toc234254044 \h 10
+Uso de herramientas  PAGEREF _Toc234254045 \h 10
+Unidad Nº: 2 – Gestión Lean-Ágil de Productos de Software  PAGEREF _Toc234254046 \h 10
+Gestión de Proyectos basados en procesos definidos. Planificación para el desarrollo y el mantenimiento de productos de software. Métricas y Estimaciones de Software  PAGEREF _Toc234254047 \h 10
+Manifiesto Ágil  PAGEREF _Toc234254048 \h 10
+Valores fundamentales  PAGEREF _Toc234254049 \h 10
+1. Individuos e interacciones sobre procesos y herramientas  PAGEREF _Toc234254050 \h 11
+2. Software funcionando sobre documentación extensiva  PAGEREF _Toc234254051 \h 11
+3. Colaboración con el cliente sobre negociación contractual  PAGEREF _Toc234254052 \h 11
+4. Respuesta al cambio sobre seguir un plan  PAGEREF _Toc234254053 \h 11
+Principios ágiles  PAGEREF _Toc234254054 \h 11
+1. Satisfacer al cliente mediante entregas tempranas y continuas  PAGEREF _Toc234254055 \h 11
+2. Aceptar cambios en los requisitos  PAGEREF _Toc234254056 \h 11
+3. Entregar software funcional frecuentemente  PAGEREF _Toc234254057 \h 11
+4. Colaboración entre negocio y desarrollo  PAGEREF _Toc234254058 \h 11
+5. Equipos motivados  PAGEREF _Toc234254059 \h 11
+6. Comunicación directa  PAGEREF _Toc234254060 \h 11
+7. El software funcionando es la principal medida de progreso  PAGEREF _Toc234254061 \h 11
+8. Desarrollo sostenible  PAGEREF _Toc234254062 \h 11
+9. Excelencia técnica y buen diseño  PAGEREF _Toc234254063 \h 12
+10. Simplicidad  PAGEREF _Toc234254064 \h 12
+11. Equipos autoorganizados  PAGEREF _Toc234254065 \h 12
+12. Mejora continua  PAGEREF _Toc234254066 \h 12
+Filosofía Ágil  PAGEREF _Toc234254067 \h 12
+Pilares del empirismo  PAGEREF _Toc234254068 \h 12
+Transparencia  PAGEREF _Toc234254069 \h 12
+Inspección  PAGEREF _Toc234254070 \h 12
+Adaptación  PAGEREF _Toc234254071 \h 12
+¿Cuándo son aplicables las metodologías ágiles?  PAGEREF _Toc234254072 \h 12
+Beneficios de ágil  PAGEREF _Toc234254073 \h 12
+Triángulo ágil  PAGEREF _Toc234254074 \h 12
+Filosofía Lean  PAGEREF _Toc234254075 \h 13
+Principios Lean  PAGEREF _Toc234254076 \h 13
+1. Eliminar desperdicios  PAGEREF _Toc234254077 \h 13
+2. Amplificar el aprendizaje  PAGEREF _Toc234254078 \h 13
+3. Embeber la integridad conceptual  PAGEREF _Toc234254079 \h 13
+4. Diferir compromisos hasta el último momento responsable  PAGEREF _Toc234254080 \h 13
+5. Dar poder al equipo  PAGEREF _Toc234254081 \h 13
+6. Ver el todo  PAGEREF _Toc234254082 \h 13
+7. Entregar lo antes posible  PAGEREF _Toc234254083 \h 13
+Relación Lean-Agile  PAGEREF _Toc234254084 \h 13
+Diferencias entre Lean y Agile  PAGEREF _Toc234254085 \h 14
+Requerimientos en ambientes lean ágil  PAGEREF _Toc234254086 \h 14
+Requerimientos en ambientes ágiles - User Stories  PAGEREF _Toc234254087 \h 14
+Ingeniería de requerimientos en Agile  PAGEREF _Toc234254088 \h 14
+Fundamentos de los requerimientos ágiles  PAGEREF _Toc234254089 \h 14
+ Construir el producto correcto  PAGEREF _Toc234254090 \h 14
+ Definir solo lo necesario  PAGEREF _Toc234254091 \h 15
+ Utilizar User Stories  PAGEREF _Toc234254092 \h 15
+ Importancia de la comunicación  PAGEREF _Toc234254093 \h 15
+Estimaciones en ambientes ágiles  PAGEREF _Toc234254094 \h 15
+Frameworks SCRUM a nivel equipo y escala - Métricas Ágiles  PAGEREF _Toc234254095 \h 16
+Framework Kanban en el contexto del desarrollo de software – Métricas Lean  PAGEREF _Toc234254096 \h 16
+Gestión de Productos de Software – Planificación de Productos – Herramientas para  PAGEREF _Toc234254097 \h 16
+Definición de Productos de Software  PAGEREF _Toc234254098 \h 16
+Lean UX  PAGEREF _Toc234254099 \h 16
+Design Thinking  PAGEREF _Toc234254100 \h 16
+Unidad Nº: 3 – Gestión del Software como Producto  PAGEREF _Toc234254101 \h 16
+Conceptos que conforman la disciplina Gestión de Configuración de Software.  PAGEREF _Toc234254102 \h 16
+Planificación de la Gestión de Configuración de Software.  PAGEREF _Toc234254103 \h 16
+Actividades relacionadas con la Gestión de Configuración.  PAGEREF _Toc234254104 \h 16
+El rol de las líneas base y su administración.  PAGEREF _Toc234254105 \h 16
+Elementos de configuración del Software.  PAGEREF _Toc234254106 \h 16
+Identificación de ítems de configuración en la Configuración de un software.  PAGEREF _Toc234254107 \h 16
+Gestión de Configuración en ambientes ágiles  PAGEREF _Toc234254108 \h 16
+Prácticas continuas (Continuous Integration /Continuous Delivery/ Continuous  PAGEREF _Toc234254109 \h 16
+deployment)  PAGEREF _Toc234254110 \h 16
+Despliegue de producto. Estrategias para el despliegue de productos.  PAGEREF _Toc234254111 \h 16
+Unidad Nº: 4 – Aseguramiento de Calidad de Proceso y de Producto  PAGEREF _Toc234254112 \h 16
+Conceptos generales sobre calidad.  PAGEREF _Toc234254113 \h 16
+Importancia de trabajar para y con Calidad. Ventajas y Desventajas.  PAGEREF _Toc234254114 \h 16
+Actividades relacionadas con el Aseguramiento de la Calidad del Software.  PAGEREF _Toc234254115 \h 16
+Principales Modelos de Calidad existentes (CMMI – SPICE – ISO).  PAGEREF _Toc234254116 \h 16
+Auditorias al Software: Auditorías de Proyecto y Auditorías al Grupo de Calidad.  PAGEREF _Toc234254117 \h 16
+Proceso de Auditorías  PAGEREF _Toc234254118 \h 16
+Calidad de Producto: Planificación de pruebas para el software- Niveles y tipos de pruebas para el software. Técnicas y herramientas para probar software.  PAGEREF _Toc234254119 \h 16
+Técnicas y Herramientas para la realización de revisiones técnicas del software.  PAGEREF _Toc234254120 \h 17
+Testing en ambientes Ágiles.  PAGEREF _Toc234254121 \h 17
+
+
+Unidad Nº: 1 – Ingeniería de Software en Contexto
+La disciplina de Ingeniería del Software. ¿Qué comprende la ingeniería de software?
+Software (Producto)
+Conjunto de programas en junto con toda la documentación requerida para definir, desarrollar y mantener los programas ejecutables que se entregan al cliente.
+Información o conocimiento que se presenta en distintos niveles de abstracción, desde los requerimientos del sistema (abstracto), hasta el código que ejecuta el mismo (detallado).
+¿Por qué no es comparable con manufactura?
+
+El software es menos predecible.
+No hay producción en masa, casi ningún producto de software es igual a otro.
+No todas las fallas son errores.
+El software no se gasta.
+No está gobernado por las leyes de la física.
+
+Proceso de desarrollo
+Un proceso de desarrollo de software es el conjunto de actividades, métodos, prácticas y herramientas utilizadas para desarrollar, mantener y evolucionar un sistema de software. El orden de estas actividades depende del ciclo de vida elegido.
+Proyecto de software
+Un proyecto de software es un esfuerzo temporal destinado a desarrollar un producto, servicio o resultado único mediante la coordinación de personas, recursos y distintas especialidades.
+Su objetivo es adaptar el proceso de desarrollo al contexto específico del proyecto, definiendo las actividades, tareas, roles, recursos y mecanismos necesarios para gestionar riesgos, controlar cambios y asegurar la calidad del software.
+Ingeniería de Software
+Disciplina que se encarga de todos los aspectos de la producción del software, desde la primera etapa de especificación del sistema hasta el mantenimiento del sistema después de que se pone en operación.
+Con mayor frecuencia se requiere producir sistemas confiables de manera rápida a un menor costo.
+Resulta más barato a largo plazo utilizar métodos y técnicas de ingeniería de software. La mayoría de los costos consisten en cambiar el software después de ponerlo en operación.
+Se apoya en varias realidades:
+Se debe entender el problema y las necesidades del cliente antes de proponer una solución.
+Realizar un correcto diseño del software, trae como beneficios la calidad de software y facilidad de mantenimiento.
+Estado Actual y Antecedentes. La Crisis del Software.
+Origen
+La ingeniería de software nace tras las crisis del software, en la cual existe un conjunto de dificultades o errores ocurridos en la planificación, estimación de los costos, productividad y calidad de un software, debido, principalmente, a la baja eficacia que presentan una gran cantidad de empresas al momento de desarrollarlo.
+Causas
+Desfase entre hardware y software: El rápido avance del hardware permitió desarrollar sistemas más complejos, pero las metodologías y procesos de desarrollo de software no evolucionaron al mismo ritmo debido a la naturaleza abstracta e intangible del software.
+Crecimiento de la complejidad y la demanda: El aumento de la demanda de sistemas complejos, junto con la subestimación de su dificultad de desarrollo, generó problemas de costos, tiempos y calidad.
+Cambios constantes en los requisitos: La necesidad de adaptar el software a los cambios del negocio y de los usuarios incrementó la dificultad de su desarrollo y mantenimiento.
+Falta de una disciplina de ingeniería de software: La ausencia de metodologías, estándares y procesos formales para gestionar el ciclo de vida del software contribuyó a la aparición de proyectos con resultados deficientes.
+Prácticas de desarrollo insuficientes: La limitada adopción de técnicas de ingeniería de software produjo sistemas más costosos, menos confiables y con menor calidad, además de fomentar bajas expectativas respecto al valor que el software debía aportar.
+No Silver Bullet
+No existe una tecnología o metodología capaz de resolver por sí sola la crisis del software. Las herramientas pueden disminuir las dificultades accidentales, pero las dificultades esenciales son inherentes al desarrollo de software y solo pueden gestionarse mediante buenos procesos, equipos capacitados y prácticas de ingeniería adecuadas. Son los problemas propios de la naturaleza del software y no pueden eliminarse mediante herramientas o tecnologías.
+Dificultades esenciales
+Son los problemas propios de la naturaleza del software y no pueden eliminarse mediante herramientas o tecnologías.
+Complejidad
+Es una propiedad inherente del software debido a su naturaleza abstracta.
+La complejidad aumenta de forma exponencial a medida que crece el sistema.
+Genera dificultades de comunicación, errores, retrasos y aumento de costos.
+Conformidad
+El software debe ajustarse a los requisitos y necesidades del cliente.
+Los cambios en el entorno o en los procesos del negocio obligan a adaptar continuamente el sistema.
+Mutabilidad
+El software evoluciona constantemente para incorporar mejoras, corregir errores o responder a nuevos requerimientos.
+A diferencia de los productos físicos, normalmente se modifica en lugar de reemplazarse.
+Invisivilidad
+El software es intangible y no puede representarse físicamente.
+Esto dificulta comprender su estructura y diseño, por lo que se utilizan modelos y diagramas para representarlo.
+Dificultades accidentales
+Son problemas asociados a las herramientas, tecnologías o métodos de desarrollo, que pueden reducirse mediante avances tecnológicos:
+
+Lenguajes de programación de alto nivel.
+Sistemas de tiempo compartido.
+Entornos de desarrollo integrados (IDE).
+Frameworks y bibliotecas de software.
+
+Estas tecnologías facilitan el desarrollo, pero no eliminan la complejidad inherente del software. Diversas tecnologías han mejorado el proceso de desarrollo, aunque ninguna elimina las dificultades esenciales: 
+Programación orientada a objetos: aumenta la abstracción y facilita el diseño.
+Inteligencia artificial: automatiza tareas, pero sigue dependiendo del conocimiento humano.
+Sistemas expertos: ofrecen recomendaciones y apoyo al desarrollo.
+Programación automática y gráfica: simplifican la programación mediante niveles superiores de abstracción.
+Verificación de programas: comprueba la corrección del software, pero no garantiza que satisfaga todas las necesidades del cliente.
+Herramientas e IDE: reducen errores sintácticos y semánticos.
+Hardware más potente: mejora el rendimiento del desarrollo, pero no resuelve la complejidad del software.
+Disciplinas que conforman la Ingeniería de Software.
+Disciplinas técnicas
+Actividades que aportan al desarrollo de software como producto:
+Toma de requerimientos
+Análisis de requerimiento
+Diseño de software
+Implementación
+Prueba o Testing
+Despliegue
+Documentación de software
+Capacitaciones a usuarios
+
+Disciplinas de gestión
+Actividades de planificación, monitoreo y control del proyecto de desarrollo de software. Se utilizan, por ejemplo, metodologías Lean-Agile de gestión de proyectos.
+Disciplinas de soporte
+Disciplinas transversales a los procesos de software, que permiten verificar la integridad y calidad de un producto de software: 
+Gestión de la configuración del Software (SCM)
+Toma de métricas
+Aseguramiento de la calidad (QA)
+
+Ejemplos de grandes proyectos de software fallidos y exitosos.
+Proyectos exitosos
+GNU/Linux: Se consolidó como uno de los sistemas operativos más utilizados en servidores, supercomputadoras y dispositivos móviles gracias a su estabilidad, flexibilidad y carácter de código abierto.
+Mozilla Firefox: Impulsó la competencia en el mercado de los navegadores al ofrecer mayor seguridad, rapidez y cumplimiento de estándares web, contribuyendo a la evolución de Internet.
+Apache HTTP Server: Se convirtió en el servidor web más utilizado durante años debido a su confiabilidad, rendimiento y capacidad de adaptación, siendo un pilar del crecimiento de la Web.
+Proyectos fallidos
+Steam Machine: Buscó posicionar a Linux en el mercado de videojuegos, pero fracasó por su alto costo, retrasos y escasa adopción por parte de los usuarios.
+Ubuntu Unity: Aunque fue innovador, perdió continuidad debido a cambios estratégicos de Canonical y fue reemplazado por GNOME.
+Diaspora: Pretendía ser una alternativa descentralizada a las redes sociales tradicionales, pero no consiguió una adopción masiva ni un desarrollo sostenido.
+Ciclos de vida y su influencia en la Administración de Proyectos de Software.
+Ciclo de vida
+Marco de referencia que define las fases o etapas que ocurren durante el desarrollo o la evolución de un sistema, estableciendo sus actividades principales, la forma en que se interrelacionan y estableciendo los criterios para avanzar de una etapa a otra.
+Relación entre el ciclo de vida de producto-proyecto-proceso
+
+Producto
+Proyecto
+Proceso
+Definición
+Comprende toda la existencia del software, desde su creación hasta su retiro.
+Abarca el desarrollo o modificación del software mediante un proyecto específico.
+Define las actividades y el método utilizado para desarrollar el software.
+Objetivo
+Mantener y evolucionar el producto durante su vida útil.
+Entregar un producto o una versión dentro del alcance, tiempo y costo establecidos.
+Establecer cómo se realiza el desarrollo de software de forma organizada.
+Duración
+Es la más extensa; finaliza cuando el producto deja de utilizarse.
+Es temporal; inicia y termina con el proyecto.
+Dura mientras se ejecuta el desarrollo del proyecto.
+Características
+Incluye desarrollo, mantenimiento, actualizaciones y retiro.
+Tiene objetivos, recursos y plazos definidos.
+Define fases, actividades y criterios para avanzar entre ellas.
+Tipos de ciclo de vida
+La elección del ciclo de vida determina la forma en que se planifica, organiza y controla un proyecto de software. Por ello, la administración del proyecto debe ajustarse al modelo de ciclo de vida seleccionado.
+Secuencial
+Iterativo/Incremental
+Recursivo
+Características
+Las fases se ejecutan de forma lineal y ordenada; una no comienza hasta finalizar la anterior.
+Los requisitos deben definirse completamente desde el inicio y permanecen estables.
+El avance se valida mediante revisiones al finalizar cada fase.
+Se basa en una amplia documentación para controlar el desarrollo.
+El software se desarrolla mediante iteraciones o incrementos sucesivos.
+Cada incremento entrega una versión funcional con nuevas características.
+Integra las actividades de análisis, desarrollo y pruebas en cada iteración.
+Facilita la adaptación a cambios y la entrega continua de valor
+El desarrollo se realiza mediante ciclos repetitivos enfocados en la gestión de riesgos.
+Cada iteración incluye: definición de objetivos, análisis de riesgos, desarrollo, pruebas y planificación de la siguiente iteración.
+Utiliza prototipos que evolucionan progresivamente.
+Requiere una participación activa del cliente.
+¿Cuándo utilizarlo?
+Proyectos con requisitos claros y poco cambiantes.
+Sistemas con tecnologías conocidas y procesos bien definidos.
+Cuando se requiere una planificación detallada desde el inicio.
+Proyectos con requisitos cambiantes o poco definidos.
+Cuando se necesita obtener retroalimentación frecuente del cliente.
+Proyectos que requieren entregar valor de forma temprana.
+Proyectos grandes, complejos o con alto nivel de incertidumbre.
+Sistemas donde la gestión de riesgos es un factor crítico.
+Proyectos que demandan validaciones continuas.
+Desventajas
+Dificulta la incorporación de cambios en los requisitos.
+El cliente recibe el producto funcional al final del proyecto.
+Corregir errores implica altos costos de retrabajo.
+Genera una fuerte dependencia entre equipos y una elevada carga documental.
+El proceso puede ser menos visible y más difícil de controlar.
+Documentar cada incremento puede aumentar el esfuerzo.
+La arquitectura del software puede deteriorarse si no se gestiona adecuadamente.
+Presenta mayores costos de tiempo y recursos.
+Puede generar problemas de mantenimiento y documentación.
+El producto completo se obtiene al finalizar el proceso
+Procesos de Desarrollo Empíricos vs. Definidos
+Factores determinantes del proceso
+Procedimientos y métodos
+Definen las actividades, tareas y procedimientos a seguir.
+Deben estar documentados para garantizar transparencia y consistencia.
+Se adaptan al contexto y al tipo de proyecto.
+Personas
+Constituyen el factor más importante del proceso.
+Deben estar capacitadas, motivadas y contar con las habilidades necesarias.
+La calidad del software depende en gran medida del desempeño del equipo.
+Herramientas y equipos
+Facilitan la ejecución y automatización de las actividades.
+Incrementan la eficiencia y reducen el esfuerzo en tareas repetitivas.
+Permiten que el equipo se concentre en actividades de mayor valor.
+Los procesos de software son complejos, por lo que no hay un proceso ideal; además, la mayoría de las organizaciones han diseñado sus propios procesos de desarrollo de software. En general, los procesos definidos son más apropiados para sistemas críticos que requieren alta predictibilidad, mientras que los procesos empíricos o ágiles son más efectivos en proyectos con requisitos cambiantes y necesidad de mayor flexibilidad.
+Procesos definidos vs. empíricos
+
+Definidos
+(Tradicionales)
+Empíricos
+(Ágiles)
+Enfoque
+Basados en procedimientos previamente definidos y documentados. Buscan obtener resultados repetibles y predecibles.
+Basados en la experiencia, inspección y adaptación continua. Los resultados dependen del contexto y la experiencia del equipo.
+Control
+Se realiza mediante planificación, seguimiento y documentación.
+Se realiza mediante inspecciones frecuentes y adaptación continua.
+Flexibilidad
+Baja; los cambios son difíciles de incorporar.
+Alta; se adaptan fácilmente a cambios en los requisitos.
+Documentación
+Amplia y formal
+Sólo la necesaria para apoyar el desarrollo
+Ciclos de vida compatibles
+Puede utilizar cualquier ciclo de vida.
+Modelos iterativos e incrementales.
+Aplicación
+Sistemas críticos o con requerimientos estables.
+Sistemas con alta incertidumbre o requerimientos cambiantes.
+Ventajas
+Mayor control, planificación y estimación de costos, tiempos y riesgos.
+Mayor capacidad de adaptación, retroalimentación continua y mejora del producto.
+Desventajas
+Poco flexible y puede priorizar el proceso sobre el producto.
+Menor predictibilidad y dependencia de la experiencia del equipo.
+Ciclos de vida (Modelos de Proceso) y Procesos de Desarrollo de Software
+Modelo en cascada
+Es un enfoque lineal y secuencial dirigido por un plan. El proyecto se divide en fases ordenadas (análisis de requerimientos, diseño del sistema, implementación, integración y pruebas, y mantenimiento). Cada fase debe completarse por completo y aprobarse documentalmente antes de poder avanzar a la siguiente
+
+Ventaja
+Hace que el desarrollo sea muy visible y fácil de monitorear por los administradores de proyectos, ya que se avanza contra planes y entregas de documentos predefinidos.
+Desventaja
+Su partición es sumamente inflexible. Es muy difícil y costoso responder a cambios o requerimientos inestables una vez iniciado el desarrollo.
+
+Desarrollo Incremental
+En este modelo, las actividades de especificación, desarrollo y validación no están separadas, sino entrelazadas y concurrentes. El software no se construye de un solo golpe; se entrega al cliente de manera rápida en una serie de versiones sucesivas (incrementos), donde cada versión añade funcionalidad nueva a la anterior.
+
+Ventaja
+Reduce drásticamente el costo de adaptar requerimientos cambiantes y facilita una retroalimentación constante del cliente, quien además obtiene valor real de forma muy temprana.
+Desventaja
+El proceso es menos visible para los administradores de proyectos (ya que no se produce documentación formal en cada paso) y la estructura del código tiende a degradarse y duplicarse a medida que se suman más incrementos.
+
+Modelo en Espiral (Boehm)
+Es un enfoque iterativo impulsado y gobernado explícitamente por el análisis de riesgos. En lugar de ser una secuencia rígida, el proceso se representa como una espiral donde cada vuelta representa una fase completa. Cada ciclo se divide estrictamente en cuatro sectores (mecanismos de control):
+Establecimiento de objetivos: Se definen los objetivos específicos de la fase, restricciones y riesgos asociados.
+Valoración y reducción del riesgo: Se realiza un análisis minucioso y se construyen prototipos para mitigar lo que podría salir mal.
+Desarrollo y validación: Se elige y ejecuta un modelo de desarrollo específico basándose en el riesgo dominante (por ejemplo, si el riesgo es de interfaz, se hace prototipado; si es de seguridad, se usan transformaciones formales).
+Planeación: Se revisa el progreso y se trazan los planes para la siguiente vuelta de la espiral.
+Diferencia clave: El reconocimiento y la gestión constante del riesgo del proyecto para evitar retrasos y excesos de costo.
+Proceso Unificado Racional
+Es un modelo híbrido y moderno diseñado en paralelo con el Lenguaje de Modelado Unificado (UML). Su gran innovación técnica es que separa la dimensión del tiempo (fases dinámicas) de las actividades técnicas (flujos de trabajo estáticos):
+Perspectiva Dinámica (Fases del Negocio): El proyecto avanza por cuatro fases dinámicas con metas específicas de negocio: Concepción (establecer el caso de negocio), Elaboración (definir la arquitectura y riesgos), Construcción (programación, diseño y pruebas) y Transición (entrega e instalación del software en el entorno real del usuario).
+Perspectiva Estática (Flujos de Trabajo): Son las actividades técnicas (modelado de negocio, requerimientos, análisis y diseño, implementación, pruebas y despliegue). A diferencia del modelo en cascada, todos los flujos de trabajo pueden estar activos de manera iterativa a lo largo de las cuatro fases dinámicas.
+Criterios para elección de ciclos de vida para proyectos de desarrollo de software.
+Características de un Proyecto de Software
+Únicos e irrepetibles
+Cada proyecto produce un resultado irrepetible, ya que posee características propias, como objetivos, cronograma, presupuesto y recursos.
+Orientado a objetivos
+Los objetivos deben ser claros, medibles y alcanzables, de manera que guíen el desarrollo y permitan evaluar el progreso del proyecto.
+Duración limitada
+Todo proyecto tiene un inicio y un fin definidos. Finaliza cuando se alcanzan los objetivos establecidos, liberando los recursos y el equipo asignado.
+Conjunto de tareas interrelacionadas
+El proyecto se organiza mediante actividades dependientes entre sí, asignando recursos, personas y esfuerzos para gestionar la complejidad del desarrollo del software.
+Administración de proyectos
+La administración de proyectos de software consiste en planificar, organizar y coordinar personas y recursos para desarrollar un producto o servicio dentro del tiempo, costo y alcance acordados, garantizando la calidad del resultado. Sus actividades principales son la planificación y el monitoreo y control del proyecto.
+Funciones principales
+Identificar los requerimientos del proyecto.
+Establecer objetivos claros, medibles y alcanzables.
+Adaptar la planificación y el enfoque a las necesidades de los interesados (stakeholders).
+Gestionar riesgos, cambios y calidad durante el desarrollo.
+Objetivos de la administración
+Entregar el software en el tiempo previsto.
+Mantener los costos dentro del presupuesto.
+Cumplir con las expectativas y requisitos del cliente.
+Favorecer un equipo de desarrollo eficiente y bien organizado.
+Complejidades de la administración de proyectos de software
+Producto intangible: dificulta medir objetivamente el avance del proyecto.
+Proyectos únicos: cada proyecto presenta características, riesgos y tecnologías diferentes, limitando la reutilización de experiencias.
+Procesos variables: no existe un proceso de desarrollo universal; cada organización adapta sus prácticas según el contexto.
+Triple restricción
+La triple restricción establece que el éxito de un proyecto depende del equilibrio entre alcance, tiempo y costo, manteniendo siempre la calidad del producto. Modificar una de estas variables implica ajustar al menos una de las otras.
+Alcance
+Define las funcionalidades y requisitos que tendrá el producto.
+En metodologías tradicionales suele fijarse al inicio; en metodologías ágiles evoluciona mediante retroalimentación continua.
+Tiempo
+Corresponde al plazo comprometido para finalizar y entregar el proyecto.
+En metodologías ágiles normalmente se mantiene fijo.
+Costo
+Comprende todos los recursos necesarios para el desarrollo, como personal, infraestructura, equipamiento y herramientas.
+La calidad no debe negociarse; el líder del proyecto debe equilibrar alcance, tiempo y costo para cumplir los objetivos sin comprometer el producto final.
+Triple restricción en enfoque Tradicional
+El alcance del proyecto se define y fija al inicio. A partir de él se estiman el tiempo y el costo necesarios para completar el desarrollo. Debido a esta dependencia, cualquier cambio en los requerimientos implica modificar las estimaciones, lo que incrementa el costo, el tiempo y el esfuerzo del proyecto. Son dirigidos por un plan.
+Triple restricción en enfoque ágil
+En el enfoque ágil, se asume que los requerimientos pueden cambiar durante el desarrollo. Por ello, el tiempo y los recursos se mantienen relativamente fijos, mientras que el alcance evoluciona de forma iterativa según las prioridades y la retroalimentación del cliente. El objetivo es entregar la mayor cantidad posible de software funcional y de valor dentro del tiempo disponible. Son dirigidos por valor.
+
+Líder de proyecto
+El líder de proyecto es el responsable de coordinar el desarrollo del proyecto, tomar decisiones, asignar tareas y gestionar la relación con los stakeholders. Además de conocimientos técnicos, debe poseer habilidades de gestión y liderazgo.
+Responsabilidades
+
+Definir el alcance del proyecto.
+Identificar interesados, recursos y presupuesto.
+Estimar tiempos y tareas.
+Gestionar riesgos y planes de contingencia.
+Controlar hitos y cambios.
+Elaborar reportes de avance.
+
+Equipo de proyecto
+Es el conjunto de personas que trabajan de forma coordinada para alcanzar los objetivos del proyecto, compartiendo responsabilidades y colaborando en el desarrollo del software.
+Características
+Integrado por personas con conocimientos, habilidades y experiencias diversas.
+Generalmente es un equipo reducido para favorecer la comunicación.
+Promueve la colaboración, la mejora continua y el aprendizaje compartido.
+Comparte la responsabilidad por los resultados del proyecto.
+Stakeholders
+Son todas las personas u organizaciones interesadas o afectadas por el proyecto, como el cliente, el líder del proyecto, el equipo de desarrollo, la dirección y el patrocinador.
+Plan de proyecto
+El plan de proyecto es el documento que guía el desarrollo del proyecto, estableciendo qué se hará, cómo, cuándo, quién lo realizará y con qué recursos.
+Componentes principales
+Definición del alcance
+Define el trabajo necesario para desarrollar el proyecto.
+Se diferencia del alcance del producto, que describe las funcionalidades del software.
+El alcance del proyecto se mide mediante el Plan de Proyecto.
+Definición del proceso y ciclo de vida
+Establece cómo se desarrollará el proyecto.
+Se adapta al contexto, recursos y complejidad del software.
+El ciclo de vida determina las actividades, responsables, entregables y mecanismos de control.
+Estimación
+Se realiza en el siguiente orden:
+Tamaño: dimensión del producto (líneas de código, puntos de función, requisitos, etc.).
+Esfuerzo: horas-persona necesarias para desarrollar el software.
+Calendario: tiempo estimado para completar el proyecto.
+Costo: recursos económicos requeridos para su ejecución.
+Gestión de riesgos
+Consiste en identificar, analizar, planificar y controlar los riesgos que pueden afectar al proyecto.
+Tipos de riesgos
+Del proyecto: afectan tiempo o recursos.
+Del producto: afectan calidad o rendimiento.
+Del negocio: afectan a la organización.
+Exposición al riesgo
+Exposición = Probabilidad × Impacto
+Actitudes frente al riesgo
+Negación.
+Gestión reactiva.
+Gestión proactiva.
+Etapas
+Identificación.
+Análisis.
+Planificación (mitigación y contingencia).
+Monitoreo y control.
+Riesgos frecuentes
+Cambios de requisitos.
+Rotación del personal.
+Falta de capacitación.
+Cambios tecnológicos.
+Asignación de responsabilidades
+Define los roles y responsabilidades de cada integrante.
+Una misma persona puede desempeñar varios roles.
+La selección del equipo influye directamente en la calidad y el éxito del proyecto.
+Programación del proyecto
+Consiste en calendarizar las actividades del proyecto.
+Define tareas, responsables, duración y dependencias.
+Generalmente se representa mediante un Diagrama de Gantt.
+Definición de métricas
+Son indicadores cuantitativos que permiten evaluar el estado y avance del proyecto, proceso o producto.
+
+Tamaño.
+Esfuerzo.
+Tiempo.
+Costos.
+Defectos.
+
+Definición de controles
+Permiten verificar que el proyecto avance conforme al plan mediante reuniones, reportes, revisiones y seguimiento de las métricas establecidas.
+Principales causas de fracaso de proyectos
+
+Deficiente obtención de requisitos.
+Definición incorrecta del problema.
+Planificación basada en información insuficiente.
+Falta de seguimiento del plan.
+Planes con escaso nivel de detalle.
+Asignación inadecuada de recursos.
+Estimaciones sin respaldo histórico.
+Ausencia de un responsable claro del proyecto.
+
+Vinculo proceso-proyecto-producto en la gestión de un proyecto de desarrollo de software.
+Proceso
+El proceso de desarrollo define el conjunto de actividades, métodos y prácticas necesarias para transformar los requisitos en un producto de software. Mediante el uso de herramientas, este proceso se adapta a las características del proyecto, en el que intervienen personas organizadas en un equipo, obteniéndose como resultado un producto o servicio.
+Definición del producto y del proyecto
+Antes de iniciar un proyecto es necesario definir:
+Objetivos: establecen las metas generales que debe cumplir el producto.
+Ámbito (alcance) del producto: determina las funcionalidades y el comportamiento esperado por el cliente.
+Esta información permite realizar estimaciones de tiempo, costo y recursos para planificar el proyecto.
+Adaptación del proceso al proyecto
+No existe un proceso de desarrollo universal; cada proyecto requiere adaptar el proceso según las características del producto, su complejidad y las necesidades del cliente. El proceso actúa como una guía teórica que establece cómo se desarrollará el software mediante un conjunto organizado de actividades.
+Marco conceptual del proceso
+El proceso proporciona un marco conceptual que organiza el desarrollo del software e incluye:
+Actividades fundamentales: especificación, desarrollo, validación y evolución.
+Disciplinas de gestión: adaptan el proceso a las características del proyecto, permitiendo planificar, controlar y administrar el trabajo.
+Disciplinas de soporte: brindan apoyo a todas las actividades del proceso, independientemente del modelo utilizado.
+Además, es necesario seleccionar el modelo de proceso más adecuado (secuencial, iterativo o recursivo), ya que este determina la forma en que se ejecutarán las actividades.
+Importancia del equipo de trabajo
+El proyecto debe contar con un equipo cuyos roles y responsabilidades estén claramente definidos. Cada integrante desarrolla sus tareas siguiendo el proceso adoptado para lograr los objetivos del proyecto.
+Las personas constituyen el recurso más importante del desarrollo de software. La calidad del producto depende de que el equipo posea los conocimientos, habilidades y capacitación adecuados; incluso un proceso bien diseñado resulta insuficiente si el equipo no cuenta con las competencias necesarias.
+Uso de herramientas
+Las herramientas de software complementan el proceso al automatizar y facilitar las actividades de desarrollo, aumentando la eficiencia del equipo. Su utilización depende del proceso adoptado y del tipo de tareas a realizar, como el análisis, diseño, programación o pruebas.
+Unidad Nº: 2 – Gestión Lean-Ágil de Productos de Software
+Gestión de Proyectos basados en procesos definidos. Planificación para el desarrollo y el mantenimiento de productos de software. Métricas y Estimaciones de Software
+Manifiesto Ágil
+El Manifiesto Ágil es un documento publicado en 2001 por la Alianza Ágil que establece los principios fundamentales de las metodologías ágiles. Su objetivo es promover un desarrollo de software flexible, adaptativo y centrado en las personas, priorizando la entrega continua de valor.
+Valores fundamentales
+
+Individuos e interacciones sobre procesos y herramientas
+Las personas son el recurso más importante del desarrollo de software. Se prioriza la comunicación, la colaboración y el trabajo en equipo por encima de los procesos rígidos o el uso de herramientas. Estas últimas deben apoyar al equipo, no reemplazar la interacción entre sus integrantes.
+Software funcionando sobre documentación extensiva
+El principal objetivo es entregar software funcional que aporte valor al cliente. La documentación sigue siendo importante, pero solo se genera cuando resulta útil para el desarrollo, mantenimiento o comprensión del producto.
+Colaboración con el cliente sobre negociación contractual
+El cliente participa activamente durante todo el proyecto, proporcionando retroalimentación continua y ayudando a definir las prioridades del producto. La colaboración constante permite comprender mejor sus necesidades y adaptarse a los cambios.
+Respuesta al cambio sobre seguir un plan
+Los requisitos pueden evolucionar durante el desarrollo. En lugar de seguir estrictamente un plan inicial, los equipos ágiles aceptan los cambios y adaptan el producto para maximizar el valor entregado al cliente.
+
+Principios ágiles
+
+Satisfacer al cliente mediante entregas tempranas y continuas
+Entregar software funcional de forma frecuente permite aportar valor desde las primeras etapas y obtener retroalimentación constante.
+Ligado a valores 3 y 4.
+Aceptar cambios en los requisitos
+Los cambios son considerados una oportunidad para mejorar el producto, incluso cuando ocurren en fases avanzadas del desarrollo.
+Ligado a valores 3 y 4.
+Entregar software funcional frecuentemente
+El software se desarrolla en iteraciones cortas, generando incrementos completamente funcionales y potencialmente desplegables.
+Ligado al valor 2.
+Colaboración entre negocio y desarrollo
+Los responsables del negocio y el equipo técnico trabajan conjuntamente durante todo el proyecto para asegurar que el producto responda a las necesidades reales.
+Ligado a valores 1 y 3.
+Equipos motivados
+El desarrollo debe realizarse por personas capacitadas, comprometidas y con autonomía, brindándoles el entorno y la confianza necesarios.
+Ligado al valor 1.
+Comunicación directa
+La forma más efectiva de intercambiar información es mediante conversaciones directas, favoreciendo una comunicación rápida y reduciendo malentendidos.
+Ligado al valor 1.
+El software funcionando es la principal medida de progreso
+El avance del proyecto se evalúa por el software entregado y funcionando, más que por la cantidad de documentación o tareas completadas.
+Ligado al valor 2.
+Desarrollo sostenible
+El equipo debe mantener un ritmo de trabajo constante que pueda sostenerse durante todo el proyecto, evitando sobrecargas prolongadas.
+Ligado a valores 2 y 4.
+Excelencia técnica y buen diseño
+Mantener altos estándares de calidad técnica y una buena arquitectura facilita la evolución del software y mejora su capacidad de adaptación.
+Ligado al valor 2.
+Simplicidad
+Se busca desarrollar únicamente las funcionalidades que aporten valor al cliente, evitando trabajo innecesario o características que no fueron solicitadas.
+Ligado a valores 2 y 3.
+Equipos autoorganizados
+Los equipos tienen autonomía para organizar su trabajo, tomar decisiones y proponer soluciones, favoreciendo la innovación y la responsabilidad compartida.
+Ligado al valor 1.
+Mejora continua
+Periódicamente el equipo analiza su desempeño, identifica oportunidades de mejora y adapta su forma de trabajo para incrementar su eficiencia y la calidad del producto.
+Ligado a valores 1 y 4.
+
+Filosofía Ágil
+La filosofía ágil busca entregar software funcional de forma rápida y continua en entornos donde los requisitos cambian constantemente. Se basa en un ciclo de vida iterativo e incremental, permitiendo incorporar retroalimentación frecuente del cliente y adaptar el producto durante todo el desarrollo.
+Pilares del empirismo
+Transparencia
+Compartir información y conocimiento entre todos los integrantes.
+Favorece la comprensión común del proyecto.
+Permite realizar inspecciones efectivas.
+Inspección
+Revisión frecuente del producto, proceso y desempeño del equipo.
+Detecta problemas y oportunidades de mejora.
+Permite evaluar el progreso hacia los objetivos.
+Adaptación
+Ajustar el producto y el proceso a partir de los resultados obtenidos durante la inspección.
+Busca la mejora continua y la reducción temprana de desviaciones.
+¿Cuándo son aplicables las metodologías ágiles?
+Las metodologías ágiles son especialmente adecuadas para proyectos con:
+
+Requisitos cambiantes o inciertos.
+Alta complejidad.
+Necesidad de innovación.
+Participación frecuente del cliente.
+Entregas rápidas de valor.
+
+Generalmente se utilizan en el desarrollo de nuevos productos, mientras que proyectos con requisitos estables pueden beneficiarse de enfoques tradicionales.
+Beneficios de ágil
+
+Entrega temprana y continua de valor.
+Mayor capacidad de adaptación a cambios.
+Reducción de riesgos del proyecto.
+Mejor alineación entre negocio y desarrollo.
+Mayor visibilidad del progreso.
+Mejor comunicación y colaboración del equipo.
+Reducción de costos derivados de cambios tardíos.
+
+Triángulo ágil
+El Triángulo Ágil sitúa a las personas como el elemento central del desarrollo de software. La mejora continua del producto y del proceso se apoya en la calidad y el valor entregado al cliente, mientras que el alcance, el tiempo y el costo constituyen las restricciones que deben gestionarse durante el proyecto.
+Su objetivo principal es entregar un producto de alta calidad que evolucione continuamente y satisfaga las necesidades del cliente.
+Filosofía Lean
+Su objetivo es maximizar el valor entregado al cliente utilizando la menor cantidad posible de recursos, eliminando todas aquellas actividades que no aporten valor al producto (desperdicios). Se basa en la mejora continua, la optimización de procesos y la entrega rápida de valor mediante el enfoque Just in Time (JIT).
+Principios Lean
+Eliminar desperdicios
+Consiste en identificar y eliminar todas las actividades que consumen tiempo o recursos sin generar valor para el cliente. En software, los principales desperdicios son: funcionalidades innecesarias, trabajo incompleto, procesos excesivos, búsqueda de información, defectos, tiempos de espera y multitarea.
+Amplificar el aprendizaje
+Promueve el aprendizaje continuo mediante la colaboración y el intercambio de conocimientos entre los integrantes del equipo. La experiencia obtenida durante el desarrollo debe transformarse en conocimiento compartido para mejorar los procesos y evitar repetir errores.
+Embeber la integridad conceptual
+Busca mantener un producto coherente, simple y de alta calidad. Todas las funcionalidades deben integrarse de manera consistente, asegurando que el diseño y la arquitectura satisfagan las necesidades del cliente.
+Diferir compromisos hasta el último momento responsable
+Las decisiones importantes deben postergarse hasta contar con suficiente información, evitando compromisos prematuros que puedan resultar incorrectos. Esto permite reducir riesgos y adaptarse mejor a los cambios.
+Dar poder al equipo
+Los equipos deben ser autónomos, multidisciplinarios y capaces de tomar decisiones sobre su trabajo. La organización debe proporcionar confianza, capacitación y liderazgo, favoreciendo la autogestión y la responsabilidad compartida.
+Ver el todo
+Propone una visión integral del producto y del proceso, donde todas las áreas trabajan alineadas hacia un objetivo común: generar el mayor valor posible para el cliente, evitando optimizaciones aisladas que perjudiquen al conjunto.
+Entregar lo antes posible
+Se busca entregar software funcional en el menor tiempo posible mediante incrementos pequeños y frecuentes. Las entregas tempranas permiten obtener retroalimentación, reducir riesgos y responder rápidamente a las necesidades cambiantes del cliente.
+Relación Lean-Agile
+La Filosofía Lean precede al Manifiesto Ágil y sirvió como base para varios de sus principios. Ambos enfoques buscan maximizar el valor entregado al cliente, eliminando actividades que no aportan valor y promoviendo la mejora continua.
+Comparten características fundamentales:
+Orientación al cliente: priorizan la entrega de valor y la satisfacción de sus necesidades.
+Personas como eje central: consideran que equipos motivados, colaborativos y capacitados producen mejores resultados.
+Adaptabilidad: aceptan los cambios como una oportunidad para mejorar el producto y responder a nuevos requerimientos.
+Calidad y mejora continua: promueven la inspección, el aprendizaje y la optimización constante de productos y procesos.
+Entregas frecuentes: favorecen el desarrollo incremental para obtener retroalimentación temprana y reducir riesgos.
+Diferencias entre Lean y Agile
+Lean
+Agile
+Eliminar desperdicios y optimizar el flujo de trabajo.
+Adaptarse al cambio y entregar valor continuamente.
+Maximizar el valor utilizando la menor cantidad de recursos posible.
+Satisfacer al cliente mediante entregas frecuentes de software funcional.
+Eficiencia de todo el sistema y la mejora continua.
+Colaboración, la flexibilidad y la retroalimentación continua.
+Just in Time, eliminación de desperdicios y visión integral del proceso.
+Iteraciones cortas, colaboración con el cliente y respuesta rápida a cambios.
+Puede aplicarse a cualquier industria.
+Está orientado principalmente al desarrollo de software.
+Requerimientos en ambientes lean ágil
+Requerimientos en ambientes ágiles - User Stories
+Uno de los mayores desafíos es identificar correctamente qué necesita el cliente, ya que el fracaso suele deberse a requerimientos mal comprendidos más que a problemas técnicos. Por ello, los enfoques ágiles promueven una comunicación constante entre clientes y desarrolladores, permitiendo validar el producto mediante entregas tempranas y evitar construir funcionalidades que no aporten valor.
+Ingeniería de requerimientos en Agile
+La ingeniería de requerimientos en entornos ágiles se fundamenta en los valores del Manifiesto Ágil, especialmente en la colaboración con el cliente, la entrega frecuente de software funcional y la capacidad de adaptarse a cambios en los requisitos. Comprende dos procesos principales:
+Desarrollo de requerimientos: identificar, especificar, analizar y validar las necesidades del cliente.
+Gestión de requerimientos: mantener los requerimientos actualizados, trazables y consistentes durante todo el ciclo de vida del proyecto, administrando adecuadamente sus cambios.
+Fundamentos de los requerimientos ágiles
+Construir el producto correcto
+El objetivo principal es desarrollar software que genere valor de negocio, resolviendo las necesidades reales del cliente y facilitando su trabajo.
+Definir solo lo necesario
+Los requerimientos no se especifican completamente desde el inicio. Se comienza con la información indispensable y se refinan progresivamente a medida que se obtiene retroalimentación del cliente.
+Utilizar User Stories
+Las Historias de Usuario permiten describir las funcionalidades desde la perspectiva del usuario mediante un lenguaje simple y orientado al negocio, favoreciendo la colaboración entre clientes y desarrolladores.
+Importancia de la comunicación
+La comunicación directa entre el equipo y el cliente es esencial para comprender correctamente los requerimientos. Las entregas tempranas permiten validar el producto, descubrir nuevas necesidades y corregir errores de interpretación antes de que el proyecto avance en una dirección incorrecta.
+Estimaciones en ambientes ágiles
+Big Requeriments Up Front (BRUF)
+BRUF consiste en definir todos los requerimientos al inicio del proyecto. En Agile se considera poco efectivo porque es imposible conocer desde el comienzo todas las necesidades del cliente, las cuales además cambian con el tiempo. Por ello, se priorizan las funcionalidades de mayor valor y se desarrollan primero, obteniendo retroalimentación continua.
+Product Backlog
+El Product Backlog es una lista priorizada de requerimientos, funcionalidades e historias de usuario. Es administrado por el Product Owner, quien ordena los elementos según el valor que aportan al negocio. A diferencia del enfoque tradicional, la priorización la realiza el cliente, garantizando que el producto evolucione según sus necesidades.
+Requerimientos Just in Time
+Los requerimientos se identifican y detallan solo cuando son necesarios, evitando especificaciones anticipadas que pueden quedar obsoletas. El Product Backlog evoluciona durante todo el proyecto gracias a la retroalimentación del cliente, reduciendo el impacto de los cambios.
+Fuente de los requerimientos
+Los requerimientos se identifican y detallan solo cuando son necesarios, evitando especificaciones anticipadas que pueden quedar obsoletas. El Product Backlog evoluciona durante todo el proyecto gracias a la retroalimentación del cliente, reduciendo el impacto de los cambios.
+Momento de captura de requerimientos
+Enfoque tradicional
+Enfoque ágil
+Los requerimientos se relevan al inicio del proyecto y permanecen relativamente estables.
+Los requerimientos se descubren, refinan y priorizan continuamente durante todo el desarrollo.
+Contenedor de los requerimientos
+Enfoque tradicional
+Enfoque ágil
+Se documentan en la Especificación de Requerimientos de Software (ERS) que debe mantenerse actualizada.
+Los requerimientos se almacenan temporalmente en el Product Backlog y, una vez implementados, quedan reflejados en el software funcionando y en los casos de prueba.
+Tipos de requerimientos en Agile
+Requerimientos de negocio
+Describen el valor que el producto debe aportar a la organización.
+Requerimientos de usuario
+Expresan las necesidades del usuario y suelen representarse mediante User Stories, que traducen los objetivos de negocio en funcionalidades concretas.
+Supuestos de los requerimientos ágiles
+Los cambios en los requerimientos son inevitables.
+El Product Owner representa a los stakeholders y prioriza sus necesidades.
+Los usuarios comprenden mejor sus necesidades al interactuar con versiones funcionales del producto.
+No existe una única técnica válida para todos los proyectos; el enfoque debe adaptarse al contexto.
+El objetivo principal es entregar valor de negocio, más que simplemente documentar o implementar requerimientos.
+User Stories
+Las User Stories son una técnica para definir requerimientos de usuario en metodologías ágiles. Describen de forma breve una funcionalidad desde el punto de vista del usuario y sirven como recordatorio para que el Product Owner y el equipo conversen sobre la necesidad de negocio. No especifican detalles técnicos, sino el qué y por qué se necesita.
+Funciones de las User Stories
+Representan una necesidad del usuario.
+Describen el producto desde el punto de vista del negocio.
+Sirven para planificar el trabajo.
+Promueven la conversación entre el Product Owner y el equipo.
+Complementan la documentación del producto junto con el código.
+Partes de una User Story
+Tarjeta
+Descripción breve con el formato: Como rol, quiero actividad, para obtener un valor de negocio.
+Puede incluir:
+Frase verbal (nombre corto). 
+Criterios de aceptación (condiciones que debe cumplir la funcionalidad).
+Pruebas de aceptación (verifican cuándo la historia está terminada).
+Conversación
+Parte más importante. Es el diálogo entre el Product Owner y el equipo para aclarar detalles y reemplazar documentación extensa.
+Confirmación
+Pruebas de aceptación que demuestran que la funcionalidad fue implementada correctamente y cumplen lo acordado.
+Ventajas
+Priorizan la comunicación cara a cara.
+Son fáciles de entender para clientes y desarrolladores.
+Facilitan la planificación.
+Favorecen el desarrollo iterativo e incremental.
+Permiten posponer detalles hasta tener más información
+Desventajas
+En proyectos grandes puede ser difícil relacionar todas las historias.
+No son ideales para equipos muy numerosos.
+User Stories y Product Backlog
+El Product Backlog es una lista priorizada de User Stories.
+Las historias más importantes están arriba y se implementan primero.
+El Product Owner define la prioridad.
+El backlog cambia constantemente: se agregan, modifican o eliminan historias según las necesidades.
+Porciones verticales
+Cada User Story representa una funcionalidad completa que atraviesa todas las capas del sistema:
+
+Interfaz de usuario.
+Lógica de negocio.
+Base de datos.
+
+Así se entrega valor real al cliente en cada iteración.
+Tamaño de una User Story
+Se mide en Story Points y depende de tres factores:
+Complejidad
+Esfuerzo
+Incertidumbre
+Dificultad propia de la funcionalidad.
+Trabajo necesario para implementarla.
+Técnica
+Dudas sobre tecnologías o implementación.
+De negocio
+Falta de claridad sobre las necesidades o comportamiento esperado del usuario.
+Story Points
+Los Story Points son una medida relativa del tamaño de una User Story, no del tiempo. Permiten comparar historias entre sí, ya que las personas estiman mejor por comparación que en horas. Consideran complejidad, esfuerzo e incertidumbre.
+Niveles de abstracción
+User Story
+funcionalidad pequeña que puede completarse en una iteración y cumple el criterio de Definition of Ready (DoR).
+Épica
+User Story demasiado grande para una iteración. Debe dividirse en historias más pequeñas antes de implementarse.
+Tema
+grupo de User Stories relacionadas conceptualmente. Facilita la organización, planificación y estimación.
+Modelado de roles
+Se identifica quién utilizará el sistema mediante roles de usuario, describiendo sus características y necesidades.
+
+Técnicas adicionales
+
+Personas: describen usuarios específicos con mayor detalle.
+Personajes extremos: consideran usuarios con características poco comunes.
+Proxies: representantes de los usuarios con capacidad de tomar decisiones de negocio.
+Criterios de aceptación
+
+Son condiciones que debe cumplir una User Story para que el Product Owner la considere terminada.
+
+Sirven para:
+
+Definir los límites de la historia.
+Aclarar qué necesita el Product Owner.
+Compartir una misma visión entre todo el equipo.
+Facilitar el trabajo de desarrolladores y testers.
+Indicar cuándo dejar de agregar funcionalidades.
+
+Un buen criterio de aceptación:
+
+Describe una intención, no una solución técnica.
+Es independiente de la implementación.
+Se mantiene a un nivel alto, sin excesivos detalles.
+
+Los detalles técnicos surgidos durante las conversaciones se documentan internamente o mediante pruebas de aceptación.
+
+Pruebas de aceptación
+
+Son pruebas que verifican si la User Story cumple los criterios acordados. Incluyen escenarios exitosos y de error, y reflejan el conocimiento del negocio obtenido durante las conversaciones entre el Product Owner y el equipo.
+
+Una User Story se considera completa cuando todas sus pruebas de aceptación son satisfactorias y el Product Owner la aprueba.
+Frameworks SCRUM a nivel equipo y escala - Métricas Ágiles
+Framework Kanban en el contexto del desarrollo de software – Métricas Lean
+Gestión de Productos de Software – Planificación de Productos – Herramientas para
+Definición de Productos de Software
+Lean UX
+Design Thinking
+Unidad Nº: 3 – Gestión del Software como Producto
+Conceptos que conforman la disciplina Gestión de Configuración de Software.
+Planificación de la Gestión de Configuración de Software.
+Actividades relacionadas con la Gestión de Configuración.
+El rol de las líneas base y su administración.
+Elementos de configuración del Software.
+Identificación de ítems de configuración en la Configuración de un software.
+Gestión de Configuración en ambientes ágiles
+Prácticas continuas (Continuous Integration /Continuous Delivery/ Continuous
+deployment)
+Despliegue de producto. Estrategias para el despliegue de productos.
+Unidad Nº: 4 – Aseguramiento de Calidad de Proceso y de Producto
+Conceptos generales sobre calidad.
+Importancia de trabajar para y con Calidad. Ventajas y Desventajas.
+Actividades relacionadas con el Aseguramiento de la Calidad del Software.
+Principales Modelos de Calidad existentes (CMMI – SPICE – ISO).
+Auditorias al Software: Auditorías de Proyecto y Auditorías al Grupo de Calidad.
+Proceso de Auditorías
+Calidad de Producto: Planificación de pruebas para el software- Niveles y tipos de pruebas para el software. Técnicas y herramientas para probar software.
+Técnicas y Herramientas para la realización de revisiones técnicas del software.
+Testing en ambientes Ágiles.

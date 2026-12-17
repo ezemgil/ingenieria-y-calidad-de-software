@@ -1,0 +1,55 @@
+# FUENTE: Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/resolucion_practica_Capital_Humano.docx
+
+MVP
+Hipótesis: Las organizaciones de desarrollo de software utilizarían un sistema que les permita dar reconocimiento ente compañeros para mantener a los equipos motivados e integrados, descubrir talentos ocultos, fomentar la participación en equipo, entre otros.
+Software que permite a los empleados dar reconocimientos a sus compañeros, a través puntos y un mensaje, video, gif, hashtags, etc. Con los puntos obtenidos, un empleado puede canjearlo por recompensas.
+Historias de usuario incluidas en el MVP:
+Iniciar sesión con correo corporativo y contraseña.
+Visualizar comentarios publicados.
+Publicar reconocimiento.
+Visualizar recompensas.
+Canjear recompensa.
+Visualizar catálogo de premios.
+Crear categoría.
+Eliminar categoría.
+Registrar premio.
+Eliminar premio del catálogo.
+Eliminar comentario.
+El conjunto listado anterior de historias de usuario forma parte del producto mínimo viable porque permiten validar la hipótesis planteada, ya que dicha funcionalidad en conjunta representa el core del sistema.
+No incluye:
+Inicio de sesión utilizando aplicaciones de terceros (Google, Microsoft, …).
+Ordenar catálogo por puntos, alfabéticamente y buscar por nombre.
+Filtrar catálogo por categorías y/o tipo de premio.
+Notificar por correo empleados de nuevos premios.
+Ver listado de movimientos de los puntos, con filtros.
+Ver listado de canjes y su estado [entregado, …] (RP)
+La funcionalidad mencionada no se incluye en el MVP ya que se trata de mejorar la experiencia del usuario una vez se encuentra familiarizado con el sistema, y no suman a la validación de la hipótesis planteada.
+Historia de usuario canónica
+Frase verbal: Visualizar comentarios publicados.
+Complejidad: Baja, ya que se trata de una funcionalidad sencilla de programar y que no requiere muchos conocimientos técnicos. 
+Incertidumbre: Nula, se tiene en claro cuál es la funcionalidad en cuestión, y no presenta ninguna duda a la hora de su implementación.
+Esfuerzo: Bajo, existen muchos ORM que permiten una rápida implementación para obtener los elementos de una consulta desde una base de datos.
+Total de Story Points (SP): 1
+User story completa
+Registrar premio
+3 SP
+Como Responsable de Personal quiero Registrar premio para Poder motivar a los empleados de la organización.
+Criterios de aceptación:
+Se debe poder indicar nombre, cantidad de puntos necesarios para el canjeo, cantidad de unidades disponibles, el tipo de premio, su estado, y una fotografía del premio cuyo peso no supere 1Mb y su formato sea .jpg o .png.
+Opcionalmente se debe poder indicar las instrucciones para su retiro y/o uso.
+Para los tipos de premio “cupones de descuento” y “servicio” se debe poder establecer la cantidad de días para su uso.
+Una vez se publica el premio, todos los empleados son notificados por correo.
+Pruebas de usuario:
+Probar registrar premio con nombre: “Mochila”, puntos necesarios: “200”, unidades disponibles: “10”, tipo de premio: “Accesorios”, estado: “Activo”, fotografía: [mochila.png] (PASA).
+Probar registrar premio con el campo instrucciones para uso: “Instrucciones de lavado: usa agua fría o tibia, detergente suave y un ciclo delicado.” (PASA).
+Probar registrar premio con el campo instrucciones para retiro vacío (PASA).
+Probar recibir notificación por correo luego de publicar premio con datos válidos (PASA).
+Probar registrar unidades disponibles: “-12” (FALLA).
+Probar subir fotografía con tamaño 512Kb y formato .pdf  (FALLA).
+Probar subir fotografía con tamaño 512Mb y formato .jpg (FALLA).
+Probar registrar premio dejando los campos nombre, puntos necesarios, unidades disponibles, tipo de premio, estado y fotografía en blanco (FALLA).
+Probar registrar un premio de tipo servicio, con el campo cantidad de días para uso en blanco (FALLA).
+Justificación de los Story Points de la User Story
+Complejidad: Baja, no requiere mucha integración con módulos y su dificultad en cuanto a implementación no es significante. 
+Incertidumbre: Media, se deberá resolver dudas acerca del manejo de imágenes desde que son subidas al formulario hasta su almacenamiento y/o consulta posterior.
+Esfuerzo: Media, la funcionalidad descrita conlleva un tiempo considerable de horas ideales, ya que se debe asegurar que los premios sean publicados, los usuarios notificados y las imágenes sean tratadas correctamente. 

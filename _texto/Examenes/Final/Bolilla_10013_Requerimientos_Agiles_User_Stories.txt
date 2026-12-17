@@ -1,0 +1,13 @@
+# FUENTE: Examenes/Final/Bolilla_10013_Requerimientos_Agiles_User_Stories.pdf
+
+=== [p. 1] ===
+      Universidad Tecnológica Nacional
+      Facultad Regional Córdoba
+     Dpto. Ing. en Sistemas de Información
+
+Ingeniería de Software
+
+TEMA PARA EL EXAMEN
+
+10013 Requerimientos en ambientes ágiles-
+         User Stories

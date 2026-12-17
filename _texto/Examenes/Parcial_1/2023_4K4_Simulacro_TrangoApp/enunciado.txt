@@ -1,0 +1,146 @@
+# FUENTE: Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional         SIMULACRO PRIMER PARCIAL
+    Facultad Regional Córdoba     Ingeniería y Calidad de Software – Práctico
+
+ Ing. en Sistemas de Información
+
+Dominio: TRANGOAPP – Plataforma de Envíos en colaboración
+Consigna:
+
+    1. Como Product Owner defina el Mínimo Producto Viable (MVP):
+         a. Identifique el conjunto de User Stories que considere deben formar parte del Mínimo
+             Producto Viable utilizando sólo su frase verbal.
+         b. Explique el alcance propuesto para el MVP y justifique la inclusión de las User Stories
+             seleccionadas.
+
+    2. Como Product Owner:
+         a. Identifique 2 User Stories con su tarjeta completa indicando: frase verbal, descripción,
+             criterios de aceptación y pruebas de usuario vinculadas al rol de usuario Transportista, que
+             sean parte del MVP identificado en el punto anterior. Además debe incluir la estimación en
+             puntos de historia justificando los criterios utilizados para cada uno de los componentes de un
+             punto de historia.
+         b. Indique la User Story que elige como user story canónica, del conjunto completo de historias,
+             sólo mediante su frase verbal, asigne los story points a esta user story y justifique su elección.
+
+Se recomienda hacer complementariamente el siguiente punto:
+         a. Identifique 2 User Stories con su tarjeta completa indicando: frase verbal, descripción,
+             criterios de aceptación y pruebas de usuario vinculadas al rol de usuario Dador de Carga, que
+             sean parte del MVP identificado en el punto anterior. Además, debe incluir la estimación en
+             puntos de historia justificando los criterios utilizados para cada uno de los componentes de un
+             punto de historia.
+
+Glosario:
+    ● Notificaciones Push: son los mensajes enviados por un servidor y recibidos en el teléfono móvil
+         para informar de un evento, ej.: nuevos mensajes de WhatsApp.
+    ● Zona de cobertura: se compone de las localidades o ciudades donde opera un transportista.
+    ● Dador de Carga: es el usuario de la plataforma que desea enviar una mercancía o carga.
+    ● Transportista: es el usuario de la plataforma que realiza el servicio de transporte o traslado de una
+         mercancía o carga.
+    ● Pasarela de Pago: es una entidad intermediaria que proporciona servicios web mediante los
+         cuales se procesan de manera segura los pagos por tarjeta de crédito y débito y, luego, acreditan
+         el dinero en la cuenta bancaria del comercio.
+
+Descripción del Dominio
+
+  En el interior del país hay localidades donde los servicios logísticos son deficientes, ya sea por la falta
+de cobertura o por la poca frecuencia. En un mundo donde las compras por Internet se incrementaron
+por la pandemia, hay una mayor necesidad de cubrir más lugares y con mayor frecuencia, por eso nace la
+idea de crear una plataforma colaborativa que sume tanto a las personas particulares, comisionistas,
+fleteros como empresas de transporte para construir una red logística. Estos transportistas podrán
+
+Ciclo lectivo: 2021 Turno: Todos                                               Página | 1
+
+F0025-W-201102
+
+=== [p. 2] ===
+                                           PRIMER PARCIAL            Fecha: 4/5/2021
+                                  Ingeniería de Software – Práctico
+Universidad Tecnológica Nacional
+    Facultad Regional Córdoba
+
+ Ing. en Sistemas de Información
+
+trasladar lo que les permitan sus vehículos: paquetes, correspondencia o cualquier otro tipo de carga
+(muebles, electrodomésticos, granos, hacienda, maquinarias, etc.).
+
+  La plataforma será desarrollada en tecnología mobile (para teléfonos con OS Android y iOS) y debe
+permitir realizar envíos en colaboración, en donde una misma persona puede enviar alguna carga y, a su
+vez, puede ser el transporte de otro. A efecto de simplificar los términos y el rol que cada usuario puede
+asumir en un momento del tiempo, llamaremos "Dador de carga" a los usuarios que desean enviar algo y
+"Transportista" a los usuarios que transportan los distintos tipos de carga.
+
+  Las personas que necesiten enviar o retirar algo deben publicar un pedido de envío con el tipo de carga
+que debe ser transportado, la dirección y fecha de retiro, la dirección y fecha de entrega, y,
+opcionalmente, una observación que detalle necesidades de almacenamiento o transporte (por ejemplo:
+fragilidad, temperatura mínima, evitar el sol). También, podrán subir una o más fotos para facilitar al
+transportista presupuestar el servicio de transporte.
+
+  Los transportistas se enteran de los pedidos pendiente de cotización a través de 3 modalidades: 1)
+visualizando en un mapa con la ubicación de retiro de todos los pedidos de envío cerca de su ubicación
+actual; 2) visualizando un listado de todos los pedidos de envíos; 3) recibiendo notificaciones PUSH (en su
+teléfono móvil) si configura su zona de cobertura; la zona de cobertura se compone de todas las
+localidades que visita o puede realizar transporte.
+
+  Cuando al transportista le interese realizar un envío deberá cotizarlo, en la aplicación, informando
+fecha de retiro y entrega (si es diferente a la solicitada), el importe del envío, las formas de pago (tarjeta
+de crédito/débito, contado al retirar o contado contra entrega) y el vehículo con el cual realizará el
+transporte.
+
+  El usuario dador de carga debe poder visualizar y comparar todas las cotizaciones recibidas y elegir la
+que más se ajuste a sus necesidades en cuanto a fecha de retiro y entrega, costo y calificación del
+transportista (de 1 a 5 estrellas que mide la experiencia de otros usuarios en cuanto a la confianza y
+calidad del servicio prestado). Para contratar la cotización elegida, el usuario deberá elegir la forma de
+pago y aceptarla desde la aplicación, y se le enviará una notificación PUSH y un email al transportista para
+comunicarle que su servicio fue contratado. Cuando la forma de pago elegida sea tarjeta de crédito o
+débito, deberá ingresar los datos de su tarjeta (número, pin, nombre completo, tipo y número de
+documento) y se procederá a realizar el pago online a través de una pasarela de pago (por ejemplo:
+MercadoPago, Stripe, etc.)
+
+  Al concretarse la operación, se liberan los datos de contacto tanto del usuario dador como del
+transportista para que puedan contactarse por teléfono o WhatsApp y terminar de coordinar detalles del
+envío -si es necesario.
+
+  Llegado el día y hora acordados, el transportista, iniciará el viaje desde la aplicación y se le enviará una
+notificación vía PUSH y email al usuario dador de carga para informar de que está en camino para retirar
+la carga. No se podrá iniciar el viaje si el transportista no tiene habilitado el GPS o permiso de ubicación
+en su dispositivo móvil.
+
+  El transportista realizará el retiro de la carga en la dirección indicada. También, realizará el cobro del
+servicio si la forma de pago elegida fue “contado al retirar”.
+
+Ciclo lectivo: 2023 Turno: 4k4                                                        Página | 2
+
+=== [p. 3] ===
+                                           PRIMER PARCIAL            Fecha: 4/5/2021
+                                  Ingeniería de Software – Práctico
+Universidad Tecnológica Nacional
+    Facultad Regional Córdoba
+
+ Ing. en Sistemas de Información
+
+  El dador de carga podrá realizar el seguimiento online de la última ubicación registrada del
+transportista con su carga, y la fecha y hora de esa posición. La ubicación deberá actualizarse conforme el
+transportista avanza (por ejemplo: cada 1000 metros) o a intervalos de tiempo regulares (por ejemplo:
+cada 5 minutos).
+
+  El transportista, al llegar a la dirección de destino, realizará la entrega de la carga transportada, cobrará
+el importe del servicio (si la forma de pago fue “contado contra entrega”) y finalizará el viaje en la
+aplicación. El dador de carga recibirá una notificación PUSH y un email con la confirmación de la entrega y
+deberá calificar el servicio del transportista de 1 a 5 estrellas en 4 criterios de evaluación.
+
+  El transportista también deberá calificar al usuario dador de carga para mejorar la reputación digital de
+las personas que integran la comunidad de esta plataforma.
+
+  Cuando los pagos se realizan con tarjeta de crédito o débito, un administrador de la plataforma
+realizará la liquidación de los servicios, descontando la comisión del servicio y pagará a los transportes
+dentro de las 48 hs. hábiles de finalizar el viaje. La comisión del servicio es un 10% del importe del viaje y
+sólo se cobra para viajes pagados con tarjetas.
+
+  Al ser una aplicación con muchos usuarios conectados, para evitar demoras en el envío de las
+notificaciones PUSH y/o emails, el proceso que dispara las notificaciones debe funcionar de manera
+asíncrona (o sea, la funcionalidad principal debe continuar ejecutándose sin necesidad de esperar a que
+se realicen todos los envíos de notificaciones).
+
+Ciclo lectivo: 2023 Turno: 4k4                                                        Página | 3

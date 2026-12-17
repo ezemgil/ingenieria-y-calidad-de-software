@@ -1,0 +1,403 @@
+# FUENTE: U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf
+
+=== [p. 1] ===
+Ingeniería de Software
+
+                   Universidad Tecnológica Nacional
+                       Facultad Regional Córdoba
+
+                  Cátedra de Ingeniería de Software
+               Docentes: Judith Meles – Laura Covaro
+
+=== [p. 2] ===
+Definición de Software
+
+Software, en general, es un set de programas y la
+ documentación que acompaña.
+
+▪ Existen tres tipos básicos de software. Estos son:
+    ▪ System software
+    ▪ Utilitarios
+    ▪ Software de Aplicación
+
+Margaret Hamilton, lead software engineer, Project
+
+Apollo. Mostrando su código fuente..
+
+https://medium.com/@3fingeredfox/margaret-hamilton-lead-
+
+software-engineer-project-apollo-158754170da8             2
+
+=== [p. 3] ===
+5 Razones para no comparar software y manufactura
+
+✓El software es menos predecible         "The creation of software is an intellectual human
+✓No hay producción en masa,                 endeavor. Creating good software relies on the
+casi ningún producto de software
+es igual a otro.                    personalities and the intellects of the members of the
+                                  teams that create it. When applied to a different team
+                                  of developers a process that delivers great software for
+                                   one team of developers may fail to deliver anything at
+
+                                                                               all for another team."
+                                                           -- The Practical Guide to S/W Arch.
+
+✓No todas las fallas son errores
+
+✓El software no se gasta
+
+✓El software no esta gobernado por las leyes
+
+de la física ☺
+
+=== [p. 4] ===
+Un poco de historia
+
+1968 • Nace el termino – conferencia de la NATO
+1975 • The Mythical Man-Month – Frederick Brooks
+1978 • Tom DeMarco introduce Structured Analysis
+80’ • Primeros grandes errores de software conocidos
+1987 • No silver bullet (Brooks). Características esenciales del software
+1989 • Managing the Software Process – Watts Humphrey
+1990 • Internet / Object Oriented
+1991 • CMM 1.0
+1993 • CMM 1.1
+2000 • CMMI 1.0
+2001 • Agile Manifiesto
+2003 • Lean Software Development 4
+
+=== [p. 5] ===
+5
+
+=== [p. 6] ===
+Las 10
+empresas
+más grandes
+del mundo
+en 2019
+
+https://www.ig.com/es/estrategias-de-trading/las-10-empresas-mas-grandes-del-mundo-por-capitalizacion-bursati-190124  6
+
+=== [p. 7] ===
+Algunos        La versión final del producto no satisfice las
+problemitas    necesidades del cliente.
+con el         No es fácil extenderlo y/o adaptarlo. Agregar más
+desarrollo de  funcional en otra versión es casi una misión imposible
+software
+               Mala documentación
+
+               Mala calidad.
+
+               Más tiempos y costos que los presupuestados
+
+                                                                                                             7
+
+=== [p. 8] ===
+Errores informáticos más costosos de la historia
+
+  https://www.javiergarzas.com/2013/05/top-7-de-errores-informaticos.html
+
+                                                                                                                                                       8
+
+=== [p. 9] ===
+                                        Y sigue
+                                        habiendo
+                                        errores…
+
+http://www.lanacion.com.ar/1663594-toyota-debera-revisar-19-millones-de-autos-prius-por-problemas-de-software
+
+=== [p. 10] ===
+Y cuando     1. Involucramiento del usuario 15.9 %
+nos va bien  2. Apoyo de la Gerencia 13.0 %
+es por…      3. Enunciado claro de los requerimientos
+
+                  9.6 %
+             4. Planeamiento adecuado 8.2 %
+             5. Expectativas realistas 7.7 %
+             6. Hitos intermedios 7.7 %
+             7. Personas involucradas competentes 7.2 %
+
+                                                                                                                                              10
+
+=== [p. 11] ===
+Y cuando nos va mal es por…                                     Lo que entregamos
+
+1. Requerimientos incompletos 13.1 %
+2. Falta de involucramiento del usuario 12.4 %
+3. Falta de recursos 10.6 %
+4. Expectativas poco realistas 9.3 %
+5. Falta de apoyo de la Gerencia 8.7 %
+6. Requerimientos cambiantes 8.1 %
+
+                Las                             El presupuesto
+especificaciones
+
+=== [p. 12] ===
+Conclusión….
+
+Saber programar NO es
+suficiente!!!!
+
+                                                                                                                                                   12
+
+=== [p. 13] ===
+Ingeniería de  ▪ Parmas [1987] definió a la ingeniería en
+Software        software como “multi-person construction
+                of multi-version software”
+
+                                                           13
+
+=== [p. 14] ===
+   Cuerpo de
+Conocimientos
+de la Ingeniería
+de Sw (SEBOK)
+
+                                                                                                             14
+
+=== [p. 15] ===
+• Cuerpo de Conocimiento
+ de la Ingeniería de
+ Software
+
+• Versión 3.0 del 2014 de la
+ IEEE
+
+• Está conformado por 15
+ áreas de conocimiento
+
+                                                                                                                                                                                                        15
+
+=== [p. 16] ===
+Ingeniería de Software: la materia en contexto
+
+Disciplinas Técnicas• Requerimientos• Planificación de                                         • Gestión de
+                                   Disciplinas de Gestión• Análisis y DiseñoProyecto             Configuración
+                                                                       Disciplinas de Soporte• Construcciónde Software
+• Prueba             • Monitoreo y
+• Despliegue           Control de                                                              • Aseguramiento
+                       Proyectos                                                                 de Calidad
+
+                                                                                               • Métricas
+
+                                                                                                                                   22
+
+=== [p. 17] ===
+El proceso de Software
+
+                  ▪ Conjunto estructurado de actividades para desarrollar un sistema de
+                    software
+
+                  ▪ Estas actividades varían dependiendo de la organización y el tipo de
+                    sistema que debe desarrollarse.
+
+                  ▪ Debe ser explícitamente modelado si va a ser administrado.
+
+                                                                                                                                                                                                         23
+
+=== [p. 18] ===
+Definición de un Proceso de Software
+
+Proceso: La secuencia de pasos
+ejecutados para un propósito
+dado (IEEE)
+
+Proceso de Software: Un
+
+conjunto de actividades,
+
+métodos, prácticas, y
+
+transformaciones que la gente      B
+
+usa para desarrollar o          A           D
+                                             Procedimientos y métodos
+mantener software y sus            C
+
+productos asociados (Sw-CMM)
+
+ Personas con                      PROCESO
+  habilidades,
+                                            Herramientas y
+entrenamiento y                                 Equipos
+   motivación
+
+                                                                       24
+
+=== [p. 19] ===
+Definido vs.
+Empírico
+
+En la Universidad de
+California, en Irvine,
+simplemente sembraron
+pasto y esperaron 1 año,
+luego de eso se fijaron
+donde la gente había hecho
+“caminito”, entonces ahí
+construyeron las sendas
+peatonales
+
+                                                                                                                                                                                                             25
+
+=== [p. 20] ===
+        Definido (inspirados
+        en las líneas de
+        producción)
+
+26
+
+             • Asume que podemos repetir el
+                mismo proceso una y otra vez,
+                indefinidamente, y obtener los
+                mismos resultados.
+
+             • La administración y control
+                provienen de la predictibilidad del
+                proceso definido.
+
+=== [p. 21] ===
+Procesos Definidos
+
+                             Un Proceso Definido
+
+                    Misma                         Misma
+                    Entrada                       Salida
+
+=== [p. 22] ===
+Procesos Empíricos
+
+=== [p. 23] ===
+Empírico
+
+▪ Asume procesos complicados
+     con variables cambiantes.
+     Cuando se repite el proceso, se
+     pueden llegar a obtener
+     resultados diferentes.
+
+▪ La administración y control es a
+     través de inspecciones
+     frecuentes y adaptaciones
+
+▪ Son procesos que trabajan bien
+     con procesos creativos y
+     complejos. (a que suena??)
+
+                                                                                                                                                                                                             29
+
+=== [p. 24] ===
+Patrón de conocimiento en procesos empíricos
+
+               Asumir  Construir
+Adaptar
+
+Revisar                Retroalimenta
+                              r
+
+=== [p. 25] ===
+Ciclos de
+vida
+
+La serie de pasos a través de los cuales
+el producto o proyecto progresa.
+Los productos tienen su ciclo de vida.
+Los proyectos también.
+
+                                                                                                                                                    31
+
+=== [p. 26] ===
+Relación: Ciclo de Vida del Proyecto y del Producto
+
+Ciclo de Vida                           Actualización     Producto Operaciones  Retiro
+del Producto
+                                              Intermedia  Final
+                 Plan de
+                 Negocio
+
+                                  Idea
+
+Ciclo de Vida  Inicial
+del Proyecto
+
+                                                          32
+
+=== [p. 27] ===
+Ciclos de Vida de proyectos de software
+
+▪Un ciclo de vida de un proyecto software es un
+ representación de un proceso. Grafica una
+ descripción del proceso desde una perspectiva
+ particular
+▪Los modelos especifican
+
+    ▪ Las fases de proceso.
+        ▪ Ejemplo: requerimientos, especificación,
+             diseño…
+
+    ▪ El orden en el cual se llevan a cabo
+
+                                                                                                                                                                                                        33
+
+=== [p. 28] ===
+Clasificación de los ciclos
+de vida
+
+▪ Hay tres tipos básicos de Ciclos de
+ Vida
+
+    ▪ Secuencial
+    ▪ Iterativo/Incremental
+    ▪ Recursivo
+
+                                                                                                                                                                                                        34
+
+=== [p. 29] ===
+¿Qué ciclos de vida
+conocen?
+
+¿Qué Relación hay
+entre procesos de
+Desarrollo y ciclos de
+vida?
+
+                                                                                                                                                             35
+
+=== [p. 30] ===
+De ciclos de
+vida hay más?
+
+Si! Capítulo 7 de Desarrollos de
+proyectos informáticos (Rapid
+Development) de Mcconell
+
+                                                                                                                                                   36
+
+=== [p. 31] ===
+Referencias Bibliográficas Principales
+
+▪ Libros:
+
+      ▪ Sommerville, Ian - INGENIERÍA DE SOFTWARE - Novena Edición (Editorial Addison-
+         Wesley Año 2011). -
+
+      ▪ Brooks, Frederick The mythical man-month (anniversary ed.), 1995 Addison-Wesley
+         Longman Publishing Co., Inc. Boston, MA, USA ©1995
+
+      ▪ Steve Mc Connell - Rapid Development Redmond, Wa.: Microsoft Press,
+
+      ▪ Cohn, Mike – Agile Estimation and Planning – Editorial Prentice Hall 2006
+
+      ▪ Cohn, Mike - User Stories Applied – Editorial Addison Wesley 2004.
+
+▪ Papers:
+
+     ▪ Orphans Preferred (http://www.stevemcconnell.com/psd/07-orphanspreferred.htm)
+     ▪ No Silver Bullet (http://www.virtualschool.edu/mon/SoftwareEngineering/BrooksNoSilverBullet.html)
+     ▪ Software’s Ten Essentials (http://www.stevemcconnell.com/ieeesoftware/10Essentials.pdf)
+
+        ▪ http://www.scrumguides.org/download.html
+        ▪ Dean Leffingwell and Pete Behrens – A user story primer (2009)
+        ▪ Manifiesto Ágil http://agilemanifesto.org/iso/es/
+
+                                                                                                                                                                                                                         37

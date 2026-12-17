@@ -1,0 +1,59 @@
+# --- Binarios: se versiona solo el texto ---
+# Excepción: los binarios de hasta 10 MB (salvo exámenes de parciales) se agregaron con git add -f.
+# El contenido de cada PDF/DOCX/XLSX está en _texto/ (misma ruta, .txt).
+*.pdf
+*.PDF
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+*.zip
+*.rar
+*.7z
+
+# Imágenes (incluye fotos de exámenes, que pueden mostrar nombres y legajos)
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.png
+*.PNG
+*.heic
+*.HEIC
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+fotos/
+
+# --- Claude Code ---
+.claude/settings.local.json
+
+# --- Registros de estudio personales ---
+Examenes/Final/MI_BOLILLA.md
+Examenes/Final/Simulacros/
+
+# --- Estado temporal del simulacro en curso ---
+Examenes/Final/Simulacros/EN_CURSO.json
+
+# --- Node ---
+node_modules/
+
+# --- Temporales ---
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+.~lock.*
+
+# --- Sistema operativo ---
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store

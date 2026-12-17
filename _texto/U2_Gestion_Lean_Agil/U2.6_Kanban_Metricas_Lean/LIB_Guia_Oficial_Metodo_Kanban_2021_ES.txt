@@ -1,0 +1,787 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Guia_Oficial_Metodo_Kanban_2021_ES.pdf
+
+=== [p. 1] ===
+#YesWeKanban  LA GUÍA
+
+              OFICIAL DEL
+
+              MÉTODO
+
+              KANBAN   V.1
+
+                       FEB ’21
+
+              BIENVENIDO
+
+                               Comienza
+                               con lo que
+
+                                  haces
+                                 AHORA
+
+=== [p. 2] ===
+Índice
+
+El Método Kanban                                                    3
+
+¿Qué es Kanban?                                                     3
+
+¿Método, metodología o marco de trabajo?                            4
+
+Orígenes                                                            4
+
+Áreas de Aplicación                                                 4
+
+Principios y Prácticas del Método Kanban                            5
+
+Principios de Kanban                                                5
+
+Principios de Gestión del Cambio                                    5
+
+Principios de Entrega del Servicio                                  5
+
+Prácticas generales de Kanban                                       6
+
+Visualizar                                                          6
+
+Limitar el Trabajo en Curso (WiP)                                   6
+
+Gestionar el flujo                                                  6
+
+Hacer las políticas explícitas                                      6
+
+Implementar ciclos de retroalimentación                             7
+
+Mejorar colaborativamente, evolucionar experimentalmente            7
+
+“Kan-Bahn” - Una metáfora introductoria                             8
+
+Utilización vs Rendimiento                                          9
+
+Tipos de trabajo                                                    9
+
+Clases de servicio                                                  9
+
+Gestionar el flujo de trabajo                                       9
+
+Visualizar                                                          9
+
+Limitar el trabajo en paralelo                                      9
+
+Traccionar (Pull)                                                   10
+
+Flujo de trabajo                                                    10
+
+Bloqueos                                                            10
+
+Políticas explícitas                                                10
+
+Ciclos de retroalimentación                                         10
+
+Mejorar el sistema                                                  10
+
+Opciones, puntos de compromiso y tiempo de entrega                  10
+
+Prácticas específicas                                               11
+
+STATIK                                                              11
+
+Tableros Kanban                                                     12
+
+Los límites del trabajo en curso (WiP limits) y la tracción (pull)  12
+
+Métricas principales de Kanban                                      13
+
+Cadencias de Kanban                                                 14
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 2
+
+=== [p. 3] ===
+ El Método Kanban
+
+   Esta guía está dirigida a las personas que se inician en Kanban y están interesadas en profundizar los
+conceptos básicos del método. Por este motivo, se incluye una metáfora inicial (KanBahn) para ayudar
+a los lectores a conectar con el concepto. Esperamos que esta guía facilite un inicio sencillo dentro del
+amplio mundo de conocimiento sobre el Método Kanban.
+
+   Para los alumnos de las clases de Kanban University que quieran revisar algunos aspectos sobre el
+Método Kanban, recomendamos el libro electrónico “Kanban Esencial Condensado” como referencia.
+
+¿Qué es Kanban?                                                       Kanban es ampliamente conocido por su uso en equipos,
+                                                                   para aliviar la sobrecarga de trabajo y recuperar el control sobre
+   La manera más sencilla de entenderlo es decir que “con          el mismo. Aunque esto permite obtener beneficios inmediatos,
+Kanban, puedes gestionar el trabajo”. Es un método para            aplicando el Método Kanban a mayor escala (por ejemplo, para
+gestionar todo tipo de servicios profesionales, también el         una línea de servicio que habitualmente incluya el trabajo de
+denominado trabajo del conocimiento.                               varios equipos o partes de una organización) genera mayores
+                                                                   oportunidades. Utilizado en un enfoque orientado al servicio,
+   Utilizar el Método Kanban significa aplicar un pensamiento      Kanban es una herramienta eficaz de desarrollo organizacional.
+holístico sobre los servicios, enfocándose en mejorarlos desde
+la perspectiva de sus clientes.                                       Kanban University (www.kanban.university) es el centro
+                                                                   del método y donde es encuentra la comunidad global
+   Con el Método Kanban, se visualiza el trabajo y cómo se         de formadores, entrenadores y consultores que continúan
+mueve a través de un flujo de trabajo. Esto te ayuda a gestionar   evolucionando y desarrollando su conocimiento.
+de manera eficiente tu negocio , incluyendo la comprensión y
+gestión de los riesgos en la entrega de servicios a los clientes.
+Con el tiempo, gracias a Kanban, podrás desarrollar una
+capacidad adaptativa para responder mejor y más rápido a los
+cambios de necesidades y expectativas de tus clientes o de tu
+entorno empresarial.
+
+            EL MÉTODO KANBAN
+
+1. EMPEZAR CON LO QUE HACES AHORA:                   Pr #YesWeKanban
+- Entendiendo los procesos actuales tal
+como se utilizan
+- Respetando roles, responsabilidades y
+títulos existentes
+
+2. ACORDAR la búsqueda de la mejora
+continua a través del cambio evolutivo
+
+3. FOMENTAR ACTOS DE
+LIDERAZGO a todos los niveles
+COLABORACIÓN · COMPRENSIÓN · LIDERAZGO                             ga                                             1. COMPRENDER Y ENFOCARSE en
+                                                Princi d p e i l o Cambio s de Gestiónde Entre io                 cumplir las necesidades y
+                                                           os ic                                                  expectativas del cliente
+                                                          Yes Wecipi Serv
+                                                     in del                                                       2. GESTIONAR EL TRABAJO;
+                                                                                                                  dejar que los trabajadores se auto
+                                                     Prácticas Generales                                          organicen en torno a él
+
+                                                                                                                  3. REVISAR PERIÓDICAMENTE LA RED
+                                                                                                                  DE SERVICIOS Y SUS POLÍTICAS, para
+                                                                                                                  mejorar los resultados entregados
+
+VISUALIZAR                                           LIMITAR EL TRABAJO EN CURSO                                  GESTIONAR EL FLUJO
+
+            Muestra el trabajo y su ﬂujo.                                   ¡Deja de empezar, empieza a                                El ﬂujo es el movimiento del
+            Visualiza los riesgos.                                          terminar!                                                  trabajo.
+            Construye un modelo visual                                      De derecha a izquierda. Limita el                          Gestiona el ﬂujo para ser
+            que reﬂeje cómo se trabaja.                                     trabajo en el sistema a la capacidad                       predecible y conﬁable.
+                                                                            disponible, basándote en los datos.                        Utiliza los datos.
+
+HACER LAS POLÍTICAS EXPLÍCITAS ESTABLECER CICLOS DE                                                               MEJORAR COLABORATIVAMENTE,
+                                                                                                                              EVOLUCIONAR
+            Ten políticas acordadas y visibles       RETROALIMENTACIÓN
+                                                                                                                              EXPERIMENTALMENTE
+            para todos los involucrados:             Establece ciclos de
+                                                                                                                                       Usa el método cientíﬁco.
+            - Criterios de Pull (tracción/arrastre)  retroalimentación con la                                                          Cambia basándote en hipótesis.
+                                                                                                                                       Ejecuta experimentos para
+            - Límites de WiP (trabajo en curso)      cadencia adecuada.                                                                aprender (safe-to-fail experiments).
+
+            - Clases de servicio                     Fomenta la colaboración, el
+
+            - Otras que correspondan                 aprendizaje y las mejoras.
+
+                                                     Basado en datos.
+
+ENFOQUE AL CLIENTE · TRANSPARENCIA · FLUJO DE TRABAJO · ACUERDO · EQUILIBRIO· RESPETO
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 3
+
+=== [p. 4] ===
+¿Método, metodología o marco de trabajo?                          el Método Kanban considera el inventario como algo intangible
+                                                                  o invisible, con costes directos asociados mucho menores, que
+   Kanban es frecuentemente confundido con una                    acepta como algo inherente el hecho de que haya variabilidad
+metodología o un marco de trabajo. En Ingeniería de Software,     en la entrega del trabajo, que el flujo de trabajo sea menos
+una metodología es una aproximación a la definición de            estricto y que el enfoque en la reducción del desperdicio sea
+procesos de desarrollo de software y gestión de proyectos         una preocupación menor. Mejorar el valor y el flujo de bienes y
+(un nombre poco apropiado para “metodología” que significa        servicios entregados, son el enfoque inicial cuando se utiliza el
+“el estudio de métodos”). Las metodologías contienen flujos       Método Kanban.
+de trabajo y procesos definidos y prescriptivos, incluidos roles
+y responsabilidades. Esto significa que, habitualmente, son          En muchos aspectos, Kanban está fuertemente
+específicos a un dominio como el del desarrollo de software.      fundamentado en Lean: poner el foco en el flujo de trabajo,
+                                                                  limitar el trabajo en curso para establecer sistemas de tracción
+   Por otra parte, un marco de trabajo es una metodología         (pull systems), enfocarse en la optimización del sistema como
+incompleta: un conjunto de estructuras que están destinadas       un todo en lugar de gestionar el desempeño de los individuos,
+a tener una aplicación más amplia, pero que requiere              tomar decisiones basadas en datos y mejorar continuamente de
+personalización con el fin de adaptarse a cada contexto.          manera evolutiva.
+
+   Kanban no es una metodología ni un marco de trabajo. Más       Áreas de Aplicación
+bien es un método de gestión que debe aplicarse a un proceso
+o forma de trabajo existente. No debe cuestionarse el elegir         Kanban es un “método sin metodología” bastante abstracto y
+Kanban o una metodología o un marco de trabajo. Al contrario,     tiene un amplio abanico de posibles aplicaciones.
+siempre será añadir Kanban al uso de la metodología, del
+marco de trabajo o de la manera de trabajar actual. Kanban está      Es importante comprender que el Método Kanban se
+diseñado para ayudarte a gestionar mejor el trabajo y a mejorar   aplica con sus principios y prácticas sobre un flujo y una forma
+la entrega del servicio de forma consistente para satisfacer las  de trabajo existentes. Los trabajos pueden ser de tipos muy
+expectativas del cliente. Kanban es un medio para mejorar el      diferentes. Después de su introducción en 2010, había ya varios
+qué y el cómo se realizan las cosas. Este, no sustituye a lo que  ejemplos de aplicación de Kanban en servicios del sector de TI.
+ya se hace.                                                       Hoy en día, existen una cantidad cada vez mayor de ejemplos de
+                                                                  Kanban en agencias de marketing, recursos humanos, servicios
+Orígenes                                                          de diseño y medios de comunicación, atención al cliente,
+                                                                  desarrollo de producto y educación.
+   El Método Kanban está descrito tal cual en el libro “Kanban:
+Successful Evolutionary Change for Your Technology Business”,
+escrito por David Anderson en 2010. El motivo para crear el
+método fue principalmente el encontrar una mejor manera de
+gestionar los negocios de servicios profesionales, así como una
+manera de proveer un método humano para el cambio.
+
+   Las raíces del método se fundamentan en Lean
+Manufacturing. No obstante, Kanban está destinado para ser
+utilizado en la gestión del trabajo del conocimiento que genera
+bienes y servicios virtuales. Comparado con la manufactura,
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 4
+
+=== [p. 5] ===
+ Principios y Prácticas del
+ Método Kanban
+
+   Cuando se utiliza Kanban, el alcance de su aplicación (por ejemplo, un equipo, múltiples equipos,
+departamentos, divisiones, etc.) puede influenciar la manera en la que los principios y prácticas del
+método son utilizadas.
+
+   Si echas un vistazo a un alcance básico dentro de un equipo, por ejemplo, puedes encontrar un tablero
+Kanban relativamente sencillo con quizá 5 columnas que representan su flujo de trabajo, algunas
+métricas y diagramas sencillos, una reunión de coordinación diaria y revisiones periódicas del trabajo y el
+rendimiento del equipo.
+
+   Ahora imagina todo un departamento de servicios internos dentro de una empresa que es
+gestionado por un conjunto de tableros Kanban relacionados entre sí, colocados en diferentes niveles
+de granularidad, cubriendo diferentes flujos de trabajo. La cantidad de trabajo en curso está limitada a
+diferentes niveles.
+
+   Ambas instancias tienen un uso adecuado del Método Kanban. No hay nada “correcto o incorrecto”
+en Kanban, sino una adopción más o menos apropiada de prácticas dado el contexto empresarial y el
+entorno cultural.
+
+   Las siguientes dos secciones describen los principios y prácticas generales de Kanban.
+
+Principios de Kanban                                               Principios de Entrega del Servicio
+                                                                      Kanban nos anima a tomar un enfoque de orientación al
+Principios de Gestión del Cambio
+   Estos Principios de Gestión del cambio son comunes a todas      servicio para comprender nuestra propia organización y cómo el
+                                                                   trabajo discurre en la misma. Este paradigma organizacional de
+las implementaciones de Kanban:                                    orientación al servicio está basado en la idea de que podemos
+   • Comenzar con lo que haces ahora                               ver a toda organización como un ser vivo formado por una red
+   • Acordar la búsqueda de la mejora a través del cambio          de servicios, cada uno de los cuales tiene vida propia, respira
+       evolutivo                                                   y evoluciona. Las peticiones de los clientes discurren a través
+   • Fomentar actos de liderazgo a todos los niveles               de esta red de servicios. Si queremos mejorar la prestación de
+   Kanban no es una transformación estilo Big Bang que pasa        los servicios, las mejoras deben ser guiadas por un conjunto
+                                                                   de principios. Pero estos principios pueden no ser utilizados
+de un estado actual a un estado futuro. Basado en nuestra          inicialmente por aquellas organizaciones que aún no han
+experiencia, sabemos que esto rara vez funciona así. En su lugar,  iniciado el desarrollo o evolución de su mentalidad hacia una
+Kanban utiliza un enfoque de cambio evolutivo, basándose en        orientación al servicio o al cliente como parte de su cultura.
+la forma de trabajo ya existente, buscando mejorarla a través
+de la retroalimentación y la colaboración. El Método Kanban           Los Principios de Orientación al Servicio son:
+genera un cambio evolutivo a través de los conocimientos              • Comprender y enfocarse en cumplir las necesidades y
+adquiridos por las personas que trabajan con el Tablero Kanban
+y realizando actos de liderazgo para mejorar continuamente su             expectativas del cliente
+forma de trabajar. Estos actos de liderazgo pueden caer dentro        • Gestionar el trabajo; dejar que los trabajadores se auto
+de lo que se considera liderazgo tradicional. También pueden
+ser pequeñas observaciones y sugerencias de mejora por parte              organicen en torno a él
+de personas sin roles de liderazgo organizacional.                    • Revisar periódicamente la red de servicios y sus
+
+                                                                          políticas para mejorar los resultados entregados
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 5
+
+=== [p. 6] ===
+Prácticas generales de Kanban                                      Gestionar el flujo
+                                                                      El objetivo de gestionar el flujo de trabajo es poder terminar
+   Como se ha mencionado antes, la amplitud y profundidad
+con la que se pueden aplicar las prácticas de Kanban varía         el trabajo de la forma más fluida y predecible posible, mientras
+mucho.                                                             se mantiene un ritmo sostenido. Como se ha mencionado antes,
+                                                                   limitar el trabajo en curso es una de las claves que nos ayuda
+   En esta sección, se describen las seis prácticas generales      a asegurar un flujo suave y predictivo. El seguimiento y la
+de Kanban. Más adelante en esta guía se entrará en detalle en      medición del flujo de trabajo da como resultado información
+algunas de las prácticas específicas que están dentro de estas     valiosa y útil para gestionar las expectativas de los clientes,
+seis prácticas generales. Consulta el Modelo de Madurez de         hacer predicciones y mejorar. Esto será ampliado en la sección
+Kanban (Kanban Maturity Model (KMM)) para más detalles en          de Métricas Importantes de Kanban.
+cuanto a su implementación específica por niveles de madurez.
+                                                                   Hacer las políticas explícitas
+Visualizar                                                            Cada día, se toman una enorme cantidad de decisiones sobre
+   Una buena visualización es clave para tener una
+                                                                   la organización del trabajo, tanto de forma individual como
+colaboración eficaz e identificar oportunidades de mejora.         entre grupos de personas.
+Muchas veces, hay trabajo oculto dentro de las organizaciones.
+Visualizar el trabajo y cómo fluye mejora mucho la                    Imagina que un nuevo empleado empieza a trabajar en tu
+transparencia. El sentido de la visión es muy antiguo desde        área. Idealmente, esta persona podrá entender rápidamente
+el punto de vista de la evolución humana. Nos permite              cómo está organizado el trabajo a través de políticas explícitas.
+absorber y procesar una gran cantidad de información en un         Estas incluyen:
+corto intervalo de tiempo. Además, la visualización habilita la
+cooperación, ya que todo el mundo tiene, literalmente, la misma       • Políticas sobre la reposición de trabajo en el tablero
+imagen. Más detalles sobre la visualización se presentan en la            (cuándo, cuánta cantidad, por quién…)
+sección de Tableros Kanban.
+                                                                      • Definición de cuándo una actividad está terminada y ese
+Limitar el Trabajo en Curso (WIP)                                         elemento de trabajo puede continuar a través del flujo
+   El Trabajo en Curso (conocido por su acrónimo en inglés                (criterios de tracción)
+
+WiP -Work in Progress-) nos indica el número de elementos             • Límites del trabajo en curso (WiP limits)
+de trabajo en un determinado momento. A través de Kanban,             • Políticas para gestionar elementos de trabajo de
+hemos descubierto que los sistemas eficaces son los que se
+centran más en el flujo de trabajo y menos en tener ocupados              diferentes clases de servicio
+a los trabajadores. Cuando los recursos están ocupados                • Horarios y agenda de las reuniones
+completamente, no hay holgura en el sistema y como resultado          • Otros principios y acuerdos de colaboración
+el flujo es deficiente, como ocurre en una autopista en las           Todas estas políticas deben ser acordadas entre todas las
+horas punta. En el trabajo del conocimiento tenemos además         partes involucradas, incluyendo a los clientes, interesados y
+el problema del cambio de contexto que puede reducir               trabajadores responsables del trabajo que está en el tablero.
+drásticamente la eficacia de los trabajadores.                     Las políticas deben estar expuestas en un lugar destacado,
+                                                                   preferiblemente cerca del tablero. A nivel de equipo, los
+   En Kanban, limitamos el WiP para equilibrar la ocupación y      acuerdos del mismo son una buena forma de introducir las
+asegurar que haya flujo de trabajo. Más tarde describiremos los    políticas. Como en cualquier bloque de construcción del
+“límites del trabajo en curso” y cómo utilizarlo en un sistema de  sistema, es necesario validar las políticas y adaptarlas de forma
+tracción.                                                          periódica.
+                                                                      Por favor, ten en cuenta que las políticas no son un manual
+                                                                   de instrucciones que liberan a las personas de tomar decisiones
+                                                                   significativas. Al contrario, las políticas deben permitir la auto
+                                                                   organización dentro del grupo de personas que trabajan en un
+                                                                   Sistema Kanban.
+                                                                      Las políticas deben ser:
+                                                                      • pocas
+                                                                      • sencillas
+                                                                      • bien definidas
+                                                                      • visibles
+                                                                      • aplicables en todo momento
+                                                                      • fácilmente modificables por los que prestan el servicio
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 6
+
+=== [p. 7] ===
+Implementar ciclos de retroalimentación                          Yes We
+   Los ciclos de retroalimentación son necesarios para una
+
+entrega coordinada y para mejorar la entrega de tu servicio. Un
+conjunto funcional de ciclos de retroalimentación adecuados
+al contexto, refuerzan las capacidades de aprendizaje de
+la organización y su evolución mediante experimentos
+gestionados.
+
+   Algunos de los recursos habitualmente utilizados en los
+ciclos de retroalimentación de los sistemas Kanban son los
+tableros, las métricas, y un conjunto de reuniones y revisiones
+periódicas que llamamos cadencias.
+
+Mejorar colaborativamente, evolucionar
+
+experimentalmente
+   Volviendo a los Principios de Gestión del Cambio, en el
+
+Método Kanban “comenzamos con lo que hacemos ahora” y
+“acordamos la búsqueda de la mejora a través del cambio
+evolutivo”. Kanban es un método para el cambio continuo
+y logramos que este cambio se realice colaborativamente
+utilizando experimentos diseñados basados en modelos y en
+el método científico. Aquí es donde la retroalimentación y las
+métricas son importantes para guiarnos en el camino de la
+evolución. Diseñamos experimentos en entornos donde fallar
+es seguro de tal forma que si nuestra hipótesis es correcta y
+el experimento da buenos resultados, mantenemos el cambio;
+pero si el resultado no es positivo, podemos fácilmente volver
+al estado anterior.
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 7
+
+=== [p. 8] ===
+ “Kan-Bahn” - Una metáfora introductoria
+
+   Vamos a mostrar los conceptos básicos de Kanban a través de una metáfora. Antes de comenzar, por
+favor ten en cuenta la cita famosa de George E.P. Box “Todos los modelos son aproximaciones. En esencia,
+todos los modelos son incorrectos, pero algunos son útiles. Sin embargo, siempre debemos tener en
+mente la naturaleza aproximada de un modelo”. Un grupo internacional de coaches y facilitadores de
+Kanban crearon esta metáfora en 2016 en el “Kanban Leadership Retreat” celebrado en Barcelona.
+
+   Está basado en la “Autobahn”, una autopista alemana del mismo nombre. Nuestro tablero (o sistema)
+está representado por una autopista. El tráfico (o trabajo) fluye -dividido en paquetes- en forma de
+diferentes vehículos a través del sistema, un tramo definido de la carretera. Utilizando esta metáfora, se
+presentan términos clave de Kanban (en negrita y cursiva).
+
+                                          VISUALIZAR EL
+
+                                      AMBULANCE
+
+                            Bloqueos                                 Clases de
+                                                                     Servicio
+
+                            POLÍTICAS            E X P L Í C I TA S               Limitar el
+                                                                                  Trabajo
+                               50                   50                            en Curso
+
+           Métricas                                                         SOLO
+
+     Ciclos de limentación                                           AUTOBÚS
+    Retroa                                                             Y TAXI
+
+        10' al                        Urgente                        Gestionar
+  aeropuerto                                                           el Flujo
+30' al centro
+de la ciudad
+
+                                                                     Descartado
+
+                                Tipos            BIENVENIDO
+                                   de
+                                                               CoYmoieunza
+                                Trabajo                        conalroeque
+
+                            #YesWeKanban                         Hhaecrees
+
+                                                                  AHORA
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 8
+
+=== [p. 9] ===
+Utilización vs Rendimiento                                          Gestionar el flujo de trabajo
+
+   Cuando el tráfico se colapsa en una carretera, el                   Dependiendo del lugar y de la hora, el volumen del
+espacio (recursos o capacidad) de nuestro sistema está              tráfico varía, como por ejemplo, el número total de vehículos
+completamente lleno (utilización), por lo que hay muy poco          (elementos de trabajo) y la distribución de tipos de
+movimiento. Muy pocos vehículos (elementos de trabajo)              vehículos (tipos de trabajo). En las zonas metropolitanas
+por unidad de tiempo circulan a través del sistema (entrega),       habitualmente hay más tráfico personal o privado con altos
+todos pasan mucho tiempo (tiempo de entrega) en este                volúmenes durante las horas punta. Por el contrario, en las
+tramo de la carretera. Por lo tanto, vamos tarde (ocurren           principales carreteras de tránsito entre áreas urbanas, habrá
+retrasos), y no llegamos a tiempo a nuestras citas (pueden          picos menos extremos de tráfico, y serán transitadas en su
+romperse las promesas de entrega).                                  mayor parte por camiones de mercancías.
+
+   Cuando conduces, ¿realmente buscas una carretera con alta           Nuestro sistema está diseñado para lidiar con la variabilidad
+ocupación? Desafortunadamente, esta forma de optimización es        del volumen de tráfico. De esta manera, podemos controlar
+todavía un paradigma de gestión ampliamente utilizado.              la entrada de vehículos (elementos de trabajo), la capacidad
+                                                                    disponible (ejemplo, número de carriles y su capacidad de
+   Con Kanban, optimizamos de manera diferente. Cuantos             expansión) y los límites de velocidad.
+más vehículos (elementos de trabajo) como sea posible,
+deben pasar por nuestro sistema de una forma fluida, rápida         Visualizar
+y predecible. Trabajar por debajo de la capacidad máxima
+(holgura) es lo deseable y adecuado para el flujo.                     Imagina trabajar en el centro de control de tráfico.
+                                                                    Debido a la complejidad del sistema, la variabilidad en el
+Tipos de trabajo                                                    comportamiento de cada vehículo y los eventos impredecibles,
+                                                                    cada día será diferente.
+   Diferentes tipos de vehículos como motocicletas, coches,
+microbuses, camiones o autobuses pasan a través de
+distintos tramos de la carretera. El equivalente en Kanban
+son los diferentes tipos de trabajo. Estos tienen diferentes
+características -distinto propósito, tamaño, velocidad y
+capacidad de pasajeros o carga.
+
+Clases de servicio                                                     En la imagen de arriba, un tablero de control (Tablero
+                                                                    Kanban) es utilizado por una agente de tráfico para poder
+   Algunos tipos de vehículos como los coches de policía,           ver de un vistazo qué secciones de la ruta están ocupadas,
+camiones de bomberos o ambulancias pueden pasar a través            dónde hay reparaciones y dónde ha habido accidentes o
+del sistema de manera preferente. Esto es un ejemplo de trato       averías causando congestión (cuellos de botella). Esta
+diferenciado para ciertos elementos. En Kanban, este concepto       representación permite tomar decisiones de una manera más
+se llama “Clase de Servicio”.                                       rápida y colaborativa.
+
+   El ejemplo anterior puede ser mapeado a una clase de             Limitar el trabajo en paralelo
+servicio llamada “urgente”. Para este propósito, existen reglas
+y criterios acordados para estos vehículos, conocidos por              En los centros urbanos, los semáforos se encuentran
+todos los conductores, que les permiten utilizar esta clase de      a menudo en los carriles de entrada a las autopistas. Esta
+servicio: estos vehículos deben ser fácilmente identificables       señalización de acceso, controla (ver “Señalización en carriles
+(por ejemplo, con luces azules y pintados de cierta forma) y así    de entrada: una estrategia operacional validada efectiva en
+podrán pasar a través del sistema incluso si el límite del trabajo  coste”) la tasa en la que los vehículos pueden entrar al sistema
+en curso está superado (autopista congestionada), mientras que      basada en el volumen del tráfico y la velocidad actuales, para
+los otros vehículos deben formar un carril de emergencia. Esto      evitar una sobrecarga.
+permitirá a los vehículos “urgentes” pasar más rápido, mientras
+que el viaje para los otros coches será más largo.                     El término en Kanban para ello es “Limitar el Trabajo en
+                                                                    Curso (limitar el WiP)”.
+   Otro ejemplo de uso de clases de Servicio son los carriles
+reservados para, por ejemplo, autobuses y taxis, coches
+eléctricos o vehículos con dos o más ocupantes (también
+conocidos como Vehículos de Alta Ocupación, VAO - conocidos
+como HOV del inglés High Occupancy Vehicle en Estados
+Unidos).
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 9
+
+=== [p. 10] ===
+Traccionar (Pull)                                                  Políticas explícitas
+
+   Cuando conduces en una autopista, puedes ver si hay                Las señales y sistemas de señalización a lo largo de la
+espacio delante de ti. Puedes considerar esto como una señal       carretera conforman las normas de tráfico, que son conocidas
+para acelerar o, en caso contrario, puedes ir frenando hasta       por todos los conductores, son visibles y habitualmente
+detenerte. En los sistemas Kanban, llamamos a estas señales        respetadas.
+de la capacidad disponible como señales de tracción. Para
+que estas señales de tracción funcionen, es necesario definir los  Ciclos de retroalimentación
+límites del trabajo en curso en función de la capacidad máxima.
+                                                                      En carreteras importantes, como los accesos a aeropuertos o
+   El principio de tracción aplicado a la carretera podría         al centro de las ciudades, hay paneles de
+entenderse de la siguiente manera: el sistema, nuestro tramo       información indicando el tiempo estimado
+de carretera por el que conducimos, puede estar dividido en        de conducción hasta ciertos destinos. Por
+sectores (por ejemplo, cada 500 metros). Si hay suficiente         ejemplo,“10’ al Aeropuerto”. Estos datos
+espacio para tu vehículo más una distancia de seguridad en         están basados en registros históricos así
+el siguiente sector (esto es, menos vehículos que la capacidad     como en el volumen actual del tráfico.
+máxima = límite de trabajo), es una señal para que tu vehículo
+(elemento de trabajo) avance hacia el siguiente sector, de            Los proveedores de mapas como
+lo contrario deberás esperar al final del sector actual hasta      Google Maps, utilizan una combinación
+que exista capacidad (cuando otros vehículos abandonen el          de datos en tiempo real y patrones históricos para guiarte mejor
+siguiente sector).                                                 en tu viaje (gestión de la entrega) y ayudarte a planificar tus
+                                                                   viajes anticipadamente en base a pronósticos.
+   Ahora bien, como cada metáfora tiene sus límites, esta señal
+se reflejará a lo largo de todo el camino previniendo que más      Mejorar el sistema
+coches entren a la carretera.
+                                                                      Un sistema de carreteras necesita ser constantemente
+Flujo de trabajo                                                   desarrollado y mejorado. Es posible optimizar el flujo de tráfico,
+                                                                   dar mantenimiento a rutas existentes, reparar baches, identificar
+   En el contexto de Kanban, el flujo se refiere al                cuellos de botella y eliminar puntos críticos de alto riesgo.
+movimiento del trabajo a través del sistema. El flujo de           Además, se pueden construir nuevos carriles (expandir la
+tráfico es activamente controlado en tramos de la autopista        capacidad) en tramos particularmente ocupados, lo cual puede
+especialmente ocupados. Esto requiere la visualización, el         ser muy costoso y lleva mucho tiempo. Todas estas acciones
+registro de datos y la evaluación de los mismos. Estos datos       se basan en el conocimiento del sistema, especialmente
+son recogidos por sensores de volumen y velocidad del tráfico,     en la visualización y recogida de datos, y regularmente
+condiciones del clima, etc. De manera adicional, para controlar    son verificadas en relación a su efectividad después de ser
+la entrada de vehículos, hay tableros electrónicos que te          implantadas.
+informan de la velocidad adecuada según la situación del
+tráfico para permitir pasar a todos los usuarios de la carretera   Opciones, puntos de compromiso y
+tan rápido y uniformemente como sea posible.                       tiempo de entrega
+
+   Con el tiempo, puede aprenderse mucho sobre patrones en            Una rotonda en el acceso a la autopista, por ejemplo, te
+un flujo evaluando los datos históricos disponibles. Esto puede    permite entrar en la misma. Solo cuando giras hacia el carril de
+utilizarse para optimizar el sistema e informar a las autoridades  acceso, ejercerás esta opción. En ese momento te comprometes
+de aquellos cambios que puedan tener mayores efectos.              a circular por la autopista (descartando otras opciones). Si
+                                                                   supieras que hay un atasco, podrías descartar la opción de
+Bloqueos                                                           la autopista y elegir una carretera diferente o posponer el
+                                                                   viaje. Entonces, ¿cómo construyes tu propio sistema Kanban?
+   Los accidentes o daños en la carretera notificados que          Aprendamos sobre algunas de las prácticas específicas del
+obstruyen el flujo (bloqueos), son visibles en el Centro de        Método Kanban.
+Control y se han de solucionar lo antes posible. El sistema se
+revisa regularmente en busca de puntos críticos para realizar         Una vez que decides entrar a la autopista, te encuentras
+mejoras en el futuro.                                              “dentro del sistema” y el tiempo de entrega comienza a contar.
+                                                                   Dependiendo de la capacidad disponible, pasarás a través de
+                                                                   tramos individuales de la carretera. Cuando llegues al final, el
+                                                                   tiempo de entrega te indicará cuánto tiempo te costó ir desde
+                                                                   la entrada hasta el punto de salida.
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 10
+
+=== [p. 11] ===
+ Prácticas específicas
+
+   Así que, ¿cómo construyes tu propio sistema Kanban? Aprendamos acerca de algunas prácticas
+específicas del Método Kanban.
+
+STATIK                                                            1. Identificar las fuentes de insatisfacción - ¿Con qué
+                                                                      están insatisfechas las personas involucradas en la
+   Una pregunta común entre usuarios es: “si cada tablero             entrega del servicio? ¿Con qué están insatisfechos
+y sistema Kanban es único, ¿cómo puedo diseñar mi propio              los clientes? Todas estas fuentes de insatisfacción
+sistema?”                                                             representan una motivación para el cambio que es clave
+                                                                      para tener una iniciativa Kanban exitosa.
+   El Enfoque de Pensamiento Sistémico para Introducir
+Kanban (STATIK - de sus siglas en Inglés, Systems Thinking        2. Analizar la demanda - ¿Qué nos piden los clientes y
+Approach To Introducing Kanban) es una manera humana y                por qué canales? ¿Cuáles son los tipos y patrones de la
+repetible para empezar con Kanban. Este ha sido puesto en             demanda? Esta información es clave para desarrollar
+práctica en múltiples ocasiones.                                      una imagen completa del trabajo que llega al sistema.
+                                                                      Recuerda, gestiona el trabajo no a los trabajadores.
+   STATIK debe aplicarse en cada servicio. Esto dará como
+resultado un sistema Kanban completo. A través del proceso, se    3. Analizar la capacidad - ¿Cuál es la capacidad del
+aplica el pensamiento sistémico. El sistema (futuro) siempre es       sistema en relación a cuánta demanda de los clientes,
+considerado como un todo, con el objetivo de mejorar el flujo         de qué tipo, cómo de rápida y de predecible es
+de valor para los clientes.                                           satisfecha? Esto típicamente requiere disponer de datos
+                                                                      históricos.
+   La ilustración siguiente (Figura 1) resume los 6 pasos
+básicos del enfoque de STATIK que habitualmente son               4. Modelar el flujo de trabajo - ¿Cuáles son las actividades
+aplicados de manera iterativa. Tras cada paso se puede                por las que pasan cada uno de los diferentes tipos de
+descubrir nueva información, y puede tener sentido repetir            trabajo existentes? Estas pueden ser secuenciales, en
+pasos previos.                                                        paralelo, o no tener un orden específico. Más tarde, esto
+                                                                      servirá de base para definir las columnas de tu tablero
+   Los talleres de STATIK pretenden explorar iterativamente el        Kanban.
+diseño adecuado de un sistema. STATIK no está ideado como
+un proceso secuencial paso a paso, sino que se debe ejecutar      5. Identificar las clases de servicio - ¿Cómo entran y cómo
+como ciclos de realimentación que dan información para las            son tratados los diferentes elementos de trabajo en el
+actividades de diseño y rediseño.                                     sistema? Ver la definición de Clases de Servicio.
+
+   En la práctica, este proceso suele tardar entre 4 horas y 4    6. Diseñar el sistema Kanban - Basado en la información
+días. Es importante entender que debe llevarse a cabo con al          obtenida en pasos previos, se diseña el sistema Kanban.
+menos un grupo representativo de las personas involucradas.           Un sistema Kanban naturalmente consta de un tablero
+Aunque todos tengan en mente una imagen de cómo se realiza            y tickets, además de otros elementos importantes como
+el trabajo, esto pocas veces coincide. El enfoque STATIK unifica      métricas, cadencias y políticas de uso.
+estos puntos de vista en uno compartido. Como regla general,
+no debe hacerse únicamente con, por ejemplo, el gerente de
+proyecto, el líder del equipo, un coach o consultor de manera
+independiente.
+
+                                                                                                                                               Figura 1
+
+           Puedes obtener información más detallada en los cursos de Diseño de Sistemas Kanban de Kanban University.
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 11
+
+=== [p. 12] ===
+Tableros Kanban                                                             Las posibilidades son muy variadas. Cada sistema Kanban y cada
+                                                                            tablero Kanban son únicos.
+   Los tableros Kanban son el medio más habitual para
+visualizar un sistema Kanban. Es común para todos los tableros              Los límites del trabajo en curso (WiP
+mover el trabajo de izquierda a derecha: por la izquierda entran            limits) y la tracción (pull)
+nuevos elementos de trabajo al tablero. Cuando salen por la
+derecha, el valor es entregado a los clientes.                                 El denominado límite del WiP, es decir, el número máximo de
+                                                                            elementos de trabajo permitidos a la vez, se puede definir por
+   En un sistema Kanban, hay al menos un punto de                           estado(s) de trabajo, por persona, por carril, por tipo de trabajo,
+compromiso y de entrega claro, así como una representación de               para todo el sistema Kanban, etc.
+la cantidad de trabajo permitido (Trabajo en curso o WiP).
+                                                                               Los límites del WiP están típicamente representados por
+   Los elementos de trabajo pueden ser de diferentes tipos                  un número dentro de un círculo que se coloca encima de las
+y tamaños: desde tareas hasta requisitos, tipos de artefactos,              columnas:
+(grupos de) características o conceptualización de productos,
+hasta proyectos o paquetes de productos en tableros de nivel                                                                                  Figura 3
+superior. Algunos ejemplos son campañas en agencias, historias
+de usuario en equipos de desarrollo de software, puestos de                    En la Figura 3, un número máximo de 3 cursos pueden estar
+trabajo en RR.HH. o productos para un grupo de desarrollo de                ubicados a la vez en la columna de ejecución de la prueba
+productos.                                                                  piloto. Además, el diseño del sistema implica que los elementos
+                                                                            de trabajo ubicados en ambas columnas de Activo y Hecho
+   Los elementos de trabajo habitualmente los encontramos                   están limitadas por el límite WiP especificado. Actualmente,
+como anotaciones individuales (en papel), conocidos como                    hay un elemento morado en la columna Activo, un elemento
+tarjetas o tickets.                                                         beige en la columna Hecho y existe capacidad para otro curso,
+                                                                            indicado por la tarjeta gris punteada (hueco).
+   La serie de actividades por la que pasan los elementos
+de trabajo se denomina flujo de trabajo. Kanban se basa en                     Limitar la entrada de trabajo en el sistema es una de las
+el principio de “Comienza con lo que haces ahora”, por lo que               claves importantes para reducir las demoras y cambios de
+el tablero Kanban modela el flujo real (no una visión futura                contexto que pueden generar poca puntualidad, baja calidad y
+deseada).                                                                   potencialmente desperdicio. El objetivo es crear un equilibrio
+                                                                            entre la demanda y la capacidad a lo largo del tiempo.
+   Los pasos individuales en el flujo de trabajo y los buffers son
+mostrados en columnas. Los carriles son usados por diferentes                  Limitar el trabajo que puede entrar al sistema también crea
+tipos de trabajo, proyectos, etc. para distribuir la capacidad.             un flujo continuo de trabajo a través del “principio de tracción”
+                                                                            en el que introducir trabajo solo ocurre si existe capacidad. Una
+   Imagina el trabajo en un servicio de formación interna en                señal de tracción virtual se genera cuando un límite de WiP
+una compañía grande. Ideas o solicitudes de nuevos cursos                   no está completamente cubierto. Mientras el trabajo se mueve
+son recogidas al inicio. Después de un proceso de selección y               hacia la derecha, la señales de tracción se mueven hacia la
+refinamiento, se desarrollan nuevos cursos, se hacen pilotos y              izquierda, “aguas arriba” (Figura 4).
+una vez finalizados ya están listos para impartirse. La imagen de
+abajo (Figura 2) muestra un sencillo diseño del tablero:
+
+                                                                  Figura 2
+
+   El flujo de trabajo es modelado en el tablero. Diferentes                El trabajo se mueve de izquierda a derecha         Figura 4
+tarjetas de colores pueden ser utilizadas, por ejemplo, para
+representar diferentes tipos de cursos (por ejemplo, cursos en              Las señales de tracción-pull se mueven de derecha
+línea vs. presenciales) o diferentes grupos de clientes.                    a izquierda
+
+   El flujo de trabajo y sus riesgos deben representar en
+todo momento su verdadero estado, en lugar de mostrar una
+imagen ideal del futuro. Tu tablero Kanban debe reflejar tu
+flujo de trabajo específico, que habitualmente será más que las
+columnas etiquetadas como Pendiente, Haciendo y Hecho.
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 12
+
+=== [p. 13] ===
+   El “principio de tracción” es un punto importante y                    La Figura 6 muestra la distribución de los tiempos de
+diferencial respecto a la gestión tradicional de proyectos,               entrega:
+donde los elementos de trabajo son planificados con
+base determinística (que empuja, push). En los sistemas                                                    Distribución: Tiempos de entrega
+de tracción (pull), el trabajo finalizado es más valioso que
+iniciar un nuevo trabajo. Esto a menudo es un cambio                      Frecuencia de ocurrencia
+cultural. “Parar de empezar, empezar a terminar” es un buen
+mantra para que los principiantes recuerden.                                                        Tiempo de entrega en días          Figura 6
+
+   Los límites del trabajo en curso (WiP) son un ejemplo                     Este gráfico muestra el rango de tiempos de entrega
+específico de una política en Kanban. Para obtener más                    observados (mínimo y máximo) y su frecuencia de
+información, por favor ve a la sección de “Hacer las políticas            ocurrencia (cómo de habitual es). El propósito de gestionar
+explícitas” dentro de las Prácticas Generales de Kanban                   el flujo sería optimizar esta distribución: reduciendo
+de esta guía. Estas deben ser acordadas por todos los que                 el rango tanto como sea posible (predictibilidad) y
+están involucrados activamente. Los límites del trabajo                   desplazándose hacia la izquierda (puntualidad).
+en curso sirven como una restricción habilitante, lo que
+nos da enfoque y desarrolla comportamientos como la                          La Figura 7 representa un diagrama de flujo acumulado
+colaboración y la finalización de elementos comenzados                    (CFD - Cumulative Flow Diagram, en Inglés). El CFD contiene
+con alta calidad. Los límites del trabajo en curso son clave              información útil relativa al flujo de trabajo a través de
+para establecer un adecuado sistema de tracción.                          múltiples actividades. Las áreas coloreadas en el diagrama
+                                                                          representan el número de elementos de trabajo dentro de
+Métricas principales de Kanban                                            una actividad en particular del flujo de trabajo, y cómo esos
+                                                                          elementos se mueven a través de todas las actividades, de
+Hay un número de métricas básicas en Kanban:                              arriba a abajo, a lo largo del tiempo hasta que terminan.
+   • El Lead Time (o tiempo de entrega) es el tiempo
+       que le cuesta pasar a un elemento de trabajo a                                               Diagrama de Flujo Acumulado (DFA)
+       través del sistema, desde el principio (punto de
+       compromiso) hasta finalizar.
+   • La Tasa de Entrega es el número de elementos de
+       trabajo terminados por unidad de tiempo, como por
+       ejemplo las funcionalidades por semana, las clases
+       de formación al mes, o las nuevas contrataciones
+       por mes.
+   • El Trabajo en Curso (WiP) es la cantidad total de
+       elementos que hay en un sistema (o en una parte
+       del sistema) en un momento dado.
+   Estas métricas principales se utilizan en diferentes
+
+representaciones gráficas para ayudar a entender el
+comportamiento del sistema o identificar oportunidades de
+mejora.
+
+   La Figura 5, presenta un gráfico de ejecución. Los
+tiempos de entrega de trabajo terminado son trazados
+secuencialmente en una línea de tiempo. Esto es útil para
+observar tendencias de tiempos de entrega:
+
+                              GRÁFICO DE EJECUCIÓN DEL TIEMPO DE ENTREGA
+
+TIEMPO DE ENTREGA EN DÍAS                                                                                                                    Figura 7
+
+                              Tiempo de     Promedio  Figura 5
+                           entrega en días
+
+                                                                            Figure 5                                                         13
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados.
+1570 W Armory Way Ste 101, #188, Seattle, WA 98119
+
+=== [p. 14] ===
+Cadencias de Kanban                                             Ejemplo: Figura 8 Cadencias a nivel de equipo       Figura 8
+                                                                Ejemplo: Figura 9 Cadencias orientadas al servicio  Figura 9
+   Aunque en las implementaciones iniciales de Kanban
+podrían faltar los ciclos de retroalimentación, a medida
+que aumenta la madurez, los ciclos de retroalimentación
+evolucionan. Recomendamos desarrollar las cadencias
+gradualmente.
+
+   Hay que tener en cuenta que, como todos los elementos de
+una implementación de Kanban, las cadencias pueden y deben
+establecerse para adaptarse al contexto organizacional actual.
+En términos prácticos, esto significa:
+
+   • Identificar las reuniones y revisiones ya existentes
+       que tengan un propósito similar, e ir evolucionándolas
+       continuamente.
+
+   • Mantener los nombres existentes o utilizar los estándar
+       de las cadencias o incluso cambiarlos por otros. Lo
+       importante, es el propósito de las cadencias.
+
+   • Establecer la frecuencia y duración basada en el
+       contexto actual. En muchos casos, tener reuniones
+       más frecuentes pero de menor duración incrementa la
+       agilidad.
+
+   Como un efecto colateral de muchas iniciativas Kanban,
+observamos reuniones más enfocadas, estructuradas y ajustadas
+con menos participantes.
+
+      Cadencia       Ejemplo de frecuencia                      Propósito
+Team Kanban Meeting             Diaria
+                                                                Observar y seguir el estado y flujo del trabajo (no de los
+ Team Retrospective     Quincenal o mensual                     trabajadores). ¿Cómo podemos entregar los elementos de
+ Team Replenishment      Semanalmente o a                       trabajo más rápido en el sistema? ¿Hay capacidad disponible?
+                                                                ¿Qué debemos tomar a continuación?
+       Meeting                demanda
+                                                                Reflexionar sobre cómo el equipo gestiona su trabajo y cómo
+                                                                pueden mejorar
+
+                                                                Seleccionar los elementos de la lista de trabajo para realizar a
+                                                                continuación
+
+Copyright © Mauvius Group Inc. 2021. Todos los derechos reservados. 1570 W Armory Way Ste 101, #188, Seattle, WA 98119 14
+
+=== [p. 15] ===
+                  Acerca de Kanban University
+
+Kanban University trabaja para asegurar la capacitación y formación certificada de
+la más alta calidad sobre Kanban para el trabajo de conocimiento y de los servicios
+en todo el mundo. Nuestros Formadores Kanban Acreditados, Consultores Kanban
+Acreditados y Profesionales del Coaching en Kanban siguen el Método Kanban para
+conseguir un cambio organizacional evolutivo.
+
+Kanban University ofrece acreditación para formadores Kanban, un reconocimiento
+profesional para los coaches Kanban y una certificación para los practicantes de
+Kanban.
+
+                         Reconocimientos
+
+Queremos agradecer especialmente a Susanne y Andreas Bartel de Flow.Hamburg por
+haber unificado La Guía Oficial del Método Kanban con la colaboración del equipo de
+Kanban University. Gracias a Pepe Hernández y Álvaro Cornago por la traducción al
+castellano de la Guía Oficial.
+
+Otro gran agradecimiento para los que participaron en la creación de Kan-Bahn
+durante uno de los Kanban Leadership Retreats en Barcelona: David Lowe, Jose Casal,
+Martin Hoppen, Susanne Bartel, Andy Carmichael, Teodora Bozheva, Ruben Olsen
+y Ward Schwillens. Estamos agradecidos de que formen parte de la comunidad de
+Kanban University.

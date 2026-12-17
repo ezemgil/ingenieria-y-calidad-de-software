@@ -1,0 +1,595 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Docentes: Judith Meles & Laura Covaro
+
+                    Ingeniería y Calidad de
+                               Software
+
+                           Lean y Kanban
+
+                                                                                                   Judith Meles
+
+=== [p. 2] ===
+Filosofía
+Lean
+
+                                                                                                                                                                                                                                                                           2
+
+=== [p. 3] ===
+                   Eliminar Desperdicios      Principios Lean
+                   Amplificar Aprendizaje
+Principios  Embeber la Integridad conceptual
+                     Diferir compromisos
+                     Dar poder al equipo
+
+                          Ver el todo
+                 Entregar lo antes posible
+
+=== [p. 4] ===
+Gastos en   PRODUCCIÓN  STOCK  PASOS EXTRA  BÚSQUEDA DE
+producción   EN EXCESO               EN EL  INFORMACIÓN
+Lean
+                                 PROCESO
+
+            DEFECTOS           ESPERAS  TRANSPORTES
+
+                                                     4
+
+=== [p. 5] ===
+      Tipos de desperdicio
+
+Tipo 1: Desperdicio Necesario Tipo 2: Puro desperdicio
+
+Minimizar  Evitar
+
+=== [p. 6] ===
+7+1
+
+Desperdicios  6
+
+=== [p. 7] ===
+        Los siete desperdicios Lean
+(en servicios basados en conocimiento)
+
+     Desperdicios en Manufactura      Desperdicios en servicios
+                                      basados en conocimiento
+Inventario                        Trabajo parcialmente terminado
+Sobreproducción
+                                  Características extra
+
+Proceso extra                     Proceso extra
+
+Transporte                        Cambio de tareas
+                                  Transferencia de conocimiento
+Esperas                           Esperas/Demoras
+Movimiento                        Cambio de contextos (Seteo)
+Defectos                          Defectos
+Talento no utilizado              Talento no utilizado 7
+
+=== [p. 8] ===
+KANBAN
+
+=== [p. 9] ===
+Kanban: ¿Qué es?  Es un método para definir,
+                  gestionar y mejorar servicios
+                  que entregan trabajo del
+                  conocimiento, tales como
+                  servicios profesionales,
+                  trabajos o actividades en las
+                  que interviene la creatividad y
+                  el diseño tanto de productos
+                  de software como físicos.
+
+                  9
+
+=== [p. 10] ===
+                                                                                                                                                                                                                                                                         10
+
+Kanban en pocas palabras
+
+• kan-ban (看板) = Signal-card.
+
+=== [p. 11] ===
+Kanban origen – Just in Time
+
+• A fines de 1940, Toyota comenzó a
+    estudiar técnicas de almacenamiento y
+    tiempo de stockeo de los supermercados
+
+                                                                                                                                                                                                                                                                                        11
+
+=== [p. 12] ===
+Valores de
+Kanban
+
++ Transparencia
++ Equilibrio
++ Colaboración
++Foco en el cliente
++ Flujo
++ Liderazgo
++ Entendimiento
++ Acuerdo
++ Respeto
+
+=== [p. 13] ===
+           Principios de Kanban
+
+Gestión    Comenzar con lo que haces ahora             Entender los procesos actuales tal y como están
+de                                                     siendo realizados en la actualidad,
+Cambios    Acordar la búsqueda de la mejora a
+           través del cambio evolutivo                 Respetar los roles actuales, las responsabilidades de
+                                                       cada persona y los puestos de trabajo.
+
+           Fomentar actos de liderazgo a todos los
+           niveles
+
+Entrega    Comprender y enfocarse en cumplir las
+de         necesidades y expectativas del cliente
+Servicios
+           Gestionar el trabajo; dejar que los
+           trabajadores se auto organicen en torno a
+           él
+
+           Revisar periódicamente la red de
+           servicios y sus políticas para mejorar los
+           resultados entregados
+
+=== [p. 14] ===
+Prácticas generales de Kanban
+
+=== [p. 15] ===
+Prácticas   + Permite absorber y procesar una gran
+generales:     cantidad de información en un corto intervalo
+Visualizar     de tiempo.
+
+            + Habilita la cooperación, ya que todo el
+               mundo tiene la misma imagen.
+
+            + Permite tomar decisiones de una manera
+               más rápida y colaborativa.
+
+                                                              29
+
+=== [p. 16] ===
+Limitar el
+WIP provoca
+conversación
+y mejora
+
+=== [p. 17] ===
+Ayudar a que el
+trabajo fluya….
+
+Al 100 % de capacidad se tiene un
+rendimiento mínimo…
+
+                                                                                                                                                                                         17
+
+=== [p. 18] ===
+       Limitar el trabajo en progreso
+
+Los sistemas eficaces son los que se centran más en el flujo
+de trabajo y menos en tener ocupados a los trabajadores.
+
+        Cuando los recursos están ocupados completamente, no
+        hay holgura en el sistema y como resultado el flujo es
+        deficiente, como ocurre en una autopista en las horas pico.
+
+                 Limitamos el WiP para equilibrar la ocupación y asegurar
+                 que haya flujo de trabajo.
+
+                                                                                                                                                                                                                                                                                  29
+
+=== [p. 19] ===
+Límite WIP
+
+                         +Asignar límites
+                           explícitos de cuántos
+                           ítems puede haber
+                           en progreso en cada
+                           estado del flujo de
+                           trabajo.
+
+                                                                                                                                                               19
+
+=== [p. 20] ===
+Gestionar el  El objetivo es poder terminar el trabajo de la
+flujo de      forma más fluida y predecible posible,
+trabajo       mientras se mantiene un ritmo sostenido.
+
+              Limitar el trabajo en curso nos ayuda a
+              asegurar un flujo suave y predictivo.
+
+              El seguimiento y la medición del flujo de
+              trabajo da como resultado información
+              valiosa y útil para gestionar las expectativas
+              de los clientes, hacer predicciones y
+              mejorar.
+
+=== [p. 21] ===
+           Administración de Colas
+
+Foco es en Flujo “fin a fin” FLOW = Centrado en el Cliente
+
+                                                                                                                                                                                                                                                                                 21
+
+=== [p. 22] ===
+Pull, no push !!!
+
+                                                                                                                                                                                                                22
+
+=== [p. 23] ===
+                    Modelar el proceso…
+
+Cola de             Análisis  Desarrollo       Listo para  En Testing              En Producción
+Producto                                       Build
+          En        Hecho     En        Hecho
+          progreso            progreso                     En          Listo para
+
+                                                           Progreso Despliegue
+
+23
+
+=== [p. 24] ===
+ ¿Cómo aplicar Kanban?
+
+   +Dividir el trabajo en piezas
+
+Visualice su trabajo
+
+                                                                                                                                                                                                                                                                                     24
+
+=== [p. 25] ===
+                  Requerimientos  Caso de uso
+                                  Historias de Usuario
+                                  Porciones de Casos de Uso
+                                  Características
+
+                  Defectos        Defectos en Producción
+                                  Defectos
+
+Definir tipos de  Desarrollo      Mantenimiento
+  trabajo…
+                                  Refactorización
+  Asignando
+  capacidad en                    Actualización de
+  función de la                   Infraestructura
+  demanda
+                  Solicitudes     Solicitud de Cambio
+                                  Sugerencias de Mejora
+
+                                                                     25
+
+=== [p. 26] ===
+Definir tipos de trabajo…
+
+   Asignando capacidad en función de la demanda
+
+Cola de        Análisis      Desarrollo         Listo  En Testing               En
+Product                                         para   En Progreso              Produc-
+o              En     Hecho  En          Hecho  Build               Listo para  ción
+               progr         progreso                               Despliegue
+               eso
+
+Casos de Uso
+60 %
+
+Mantenimiento
+     30 %
+
+Defectos
+10%
+
+                                                                                         26
+
+=== [p. 27] ===
+Hacer explícitas
+las políticas
+
++ Todas las políticas deben ser acordadas
+   entre todas las partes involucradas,
+   incluyendo a los clientes, interesados y
+   trabajadores responsables del trabajo que
+   está en el tablero.
+
++ Las políticas deben estar expuestas en un
+   lugar destacado.
+
++ A nivel de equipo, los acuerdos son una
+   buena forma de introducir las políticas.
+
+=== [p. 28] ===
+Las políticas deben ser:
+
+Pocas     Sencillas      Bien definidas
+Visibles
+          Aplicables en     Fácilmente
+          todo momento   modificables por
+                         los que prestan
+
+                             el servicio
+
+=== [p. 29] ===
+Políticas Explícitas para cada clase de servicio
+Políticas para la clase de servicio expreso, un ejemplo
+
+                                                      La capacidad no  De ser
+                                                      se reserva       necesario se
+                                                                       hace una
+                          Los demás    Se puede                        entrega
+                          trabajos se  exceder el                      especial, para
+                          ponen en     límite de WIP                   ponerla en
+                          espera       para procesar                   produc-ción
+                                       este trabajo
+                 WIP = 1
+
+Color de
+tarjeta: blanco
+
+                                                                       30
+
+=== [p. 30] ===
+                   Políticas Explícitas para cada clase de servicio
+                   Políticas para la clase de servicio “Fecha Fija”, un ejemplo
+
+                                                     Permanecen la    Si se retrasa y la  Son entregados en
+                                                     cola hasta que   fecha de entrega    entregas
+                                                     sea conveniente  está en riesgo      programadas
+                                                     que ingresen     puede               cuidando la fecha
+                                                                      promoverse a la     de entrega
+                                                                      clase de servicio
+                                     Fecha de                         “expreso”
+                                     entrega en la
+                   Deben             parte superior
+                   adherirse al WIP
+Color de tarjeta:  definido
+Rosa
+
+                                                                                          31
+
+=== [p. 31] ===
+                   Políticas Explícitas para cada clase de servicio
+                   Políticas para la clase de servicio “Estándar”, un ejemplo
+
+                                                                   Pueden analizarse  Son entregados en
+                                                                   por tamaño, en     entregas
+                                                                   orden de           programadas
+                                                                   magnitud
+                                                  Usan la técnica
+                                 Son priorizados  FIFO, si no hay
+                                 y puestos en la  Expresos o con
+                                 cola con un      Fecha Fija
+                                 mecanismo
+    Color de       Deben         definido
+tarjeta: Amarillo  adherirse al  basado en valor
+                   WIP definido  de negocio
+
+                                                                                      32
+
+=== [p. 32] ===
+                   Políticas Explícitas para cada clase de servicio
+                   Políticas para la clase de servicio “Intangible”, un ejemplo
+
+                                                                                            Son entregados en
+                                                                                            entregas programadas
+
+                                                                         Pueden analizarse
+                                                                         por tamaño, en
+                                                                         orden de magnitud
+
+                                    Son priorizados y   Usan la técnica
+                                    puestos en la cola  FIFO, si no hay
+                                    con un              Expresos o con
+                                    mecanismo           Fecha Fija
+                                    definido basado
+                   Deben adherirse  en valor de
+                   al WIP definido  negocio
+
+Color de tarjeta:
+verde
+
+                                                                                            33
+
+=== [p. 33] ===
+Mejorar             “Comenzamos con lo que     Cambio colaborativo.  Utilizando experimentos
+colaborativamente        hacemos ahora” y                             diseñados basados en
+                                                                     modelos y en el método
+                   “acordamos la búsqueda de
+                       la mejora a través del                                 científico.
+                         cambio evolutivo”.
+
+                   Diseñamos experimentos en           Si el resultado no es
+                      entornos donde fallar es    positivo, podemos fácilmente
+                    seguro de tal forma que si
+                                                    volver al estado anterior.
+                   nuestra hipótesis es correcta
+                   y el experimento da buenos
+                    resultados, mantenemos el
+
+                                 cambio.
+
+=== [p. 34] ===
+¿Cómo aplicar Kanban?
+
+ + Proceso: modelar nuestro proceso.
+ + Trabajo : decidir la unidad de trabajo.
+ + Límites de WIP: limitar el WIP para ayudar
+
+    al flujo de trabajo.
+ + Política: definir políticas de calidad.
+ + Cuellos de Botella y Flujo: mover recursos a
+
+    los cuellos de botella.
+ + Clase de Servicio: diferentes trabajos tienen
+
+    diferentes políticas – definición de hecho
+    (“done”), para cada estado.
+ + Cadencia: Releases, planificaciones, revisiones
+
+                                                                                                                     36
+
+=== [p. 35] ===
+Modelar el proceso
+
+                                                                                                                                                                                                                37
+
+=== [p. 36] ===
+                    Modelar el proceso…
+
+Cola de             Análisis  Desarrollo       Listo para  En Testing              En Producción
+Producto                                       Build
+          En        Hecho     En        Hecho
+          progreso            progreso                     En          Listo para
+
+                                                           Progreso Despliegue
+
+38
+
+=== [p. 37] ===
+ ¿Cómo aplicar Kanban?
+
+   +Dividir el trabajo en piezas
+
+Visualice su trabajo
+
+                                                                                                                                                                                                                                                                                     39
+
+=== [p. 38] ===
+                  Requerimientos  Caso de uso
+                                  Historias de Usuario
+                                  Porciones de Casos de Uso
+                                  Características
+
+                  Defectos        Defectos en Producción
+                                  Defectos
+
+Definir tipos de  Desarrollo      Mantenimiento
+  trabajo…
+                                  Refactorización
+  Asignando
+  capacidad en                    Actualización de
+  función de la                   Infraestructura
+  demanda
+                  Solicitudes     Solicitud de Cambio
+                                  Sugerencias de Mejora
+
+                                                                     40
+
+=== [p. 39] ===
+Definir tipos de trabajo…
+
+   Asignando capacidad en función de la demanda
+
+Cola de        Análisis      Desarrollo         Listo  En Testing               En
+Product                                         para   En Progreso              Produc-
+o              En     Hecho  En          Hecho  Build               Listo para  ción
+               progr         progreso                               Despliegue
+               eso
+
+Casos de Uso
+60 %
+
+Mantenimiento
+     30 %
+
+Defectos
+10%
+
+                                                                                         41
+
+=== [p. 40] ===
+                                                                                                    42
+
+Definir el WIP…
+
+5             4            4                           4                 2
+
+Cola de       Análisis               Desarrollo  Listo para  En Testing               Total = 19
+Producto                   En progreso Hecho     Build
+                                                                                     En Producción
+
+          En        Hecho                                    En          Listo para
+
+          progreso                                           Progreso Despliegue
+
+=== [p. 41] ===
+                Reposición de trabajo en el tablero (cuándo, cuánta
+                cantidad, por quién…)
+
+Definir         Definición de cuándo una actividad está terminada y
+políticas de    ese elemento de trabajo puede continuar a través del
+calidad sobre:  flujo (criterios de tracción)
+                Límites del trabajo en curso (WiP limits)
+
+                Políticas para gestionar elementos de trabajo de
+                diferentes clases de servicio
+
+                Cadencia de las reuniones (Horarios y agendas)
+
+                Otros principios y acuerdos de colaboración
+
+=== [p. 42] ===
+Cadencias
+
+=== [p. 43] ===
+Métricas
+
+        En Kanban
+
+=== [p. 44] ===
+KANBAN: Métricas Clave
+
+  Lead Time = Vista del Cliente
+            Cycle Time = Vista Interna
+
+                                                                                                                                                                                                              46
+
+=== [p. 45] ===
+                KANBAN: Métricas Clave
+
+               Cycle Time (Tiempo de ciclo)
+
++Es la métrica que registra el tiempo que sucede entre el inicio y el final
+  del proceso, para un ítem de trabajo dado. Se suele medir en días de
+  trabajo o esfuerzo.
+
++Medición más mecánica de la capacidad del proceso
++Ritmo de Terminación
+
+               Lead Time (Tiempo de entrega)
+
+ Es la métrica que registra el tiempo que sucede entre el momento en el
+  cual se está pidiendo un ítem de trabajo y el momento de su entrega (el
+  final del proceso). Se suele medir en días de trabajo.
+
+ Ritmo de entrega
+
+=== [p. 46] ===
+               KANBAN: Métricas Clave
+                 Touch Time (Tiempo de Tocado)
+
++El tiempo en el cual un ítem de trabajo fue realmente trabajado
+ (o "tocado") por el equipo.
+
++Cuántos días hábiles pasó este ítem en columnas de "trabajo en
+ curso", en oposición con columnas de cola / buffer y estado
+ bloqueado o sin trabajo del equipo sobre el mismo.
+
+                Eficiencia del Ciclo de Proceso
+
+   % Eficiencia ciclo proceso = Touch Time / Elapsed Time.
+
+                                                                                                                                                                                                                                                                        48
+
+=== [p. 47] ===
+       Métricas orientadas a servicio
+
+Expectativa de nivel de servicio que los clientes esperan
+Capacidad del nivel de servicio al que el sistema puede entregar.
+Acuerdo de nivel de servicio que es acordado con el cliente.
+Umbral de la adecuación del servicio el nivel por debajo del cual este es
+inaceptable para el cliente.

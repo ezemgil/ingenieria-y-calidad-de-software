@@ -1,0 +1,105 @@
+# FUENTE: 00_Programa/Links_clases_grabadas_2021.xlsx
+=== [xl/worksheets/sheet1.xml] ===
+=== [xl/worksheets/sheet2.xml] ===
+=== [sharedStrings] ===
+Temas Teoricos
+4K1 - Judith Meles
+4K2 - Judith Meles
+4K3 - Laura Covaro
+4K4 - Laura Covaro
+Introduccion a la Ingenieria de Software
+Procesos definidos y empiricos
+Intro a la ISW
+Manifiesto Agil
+
+https://youtu.be/UFNulev3RO0
+-
+Componentes de un proyecto de software
+https://youtu.be/0Q0C_PbD_GM
+Componentes de un proyecto de SW
+Requerimientos en ambientes ágiles - User Stories
+https://youtu.be/2y-wFy58sXo
+https://youtu.be/OtaKNLB_YhI
+Requerimientos ágiles y US
+Estimaciones
+https://youtu.be/Y-ZZETQcIuQ
+https://youtu.be/F6v45cHec8c
+Estimaciones de SW
+Requerimientos ágiles - Gestión de Producto
+Gestión de Producto
+Gestión de Productos
+Administración de Configuración de Software - Prácticas continuas
+Teorico-Practico Gestion de Configuracion de SW
+US, Practicas Continuas
+Scrum y métricas ágiles
+https://youtu.be/idtisloLIA4
+Teórico de Scrum
+Framework para escalar scrum
+Framework para escalar Scrum
+Nexus && Testing
+Nexus
+Práctico de Scrum - Planificación de release y sprint
+Planificación de Release y Sprint
+Práctico de Release Planning y Sprint Planning
+Practico 8
+Overview de Testing
+Teorico de Testing
+Testing
+Testing ágil en contexto
+Testing ágil
+Filosofía Lean y Kanban
+Lean y Kanban
+Filosofia Lean Kanban
+https://youtu.be/THtcs0_kQgo
+Métricas tradicionales, Lean y Agile
+https://youtu.be/BY77nGz3S0c
+Enfoques Tradicional/Agile/Lean en Métricas
+Métricas
+CMMI, Ideal y Auditorías
+https://youtu.be/SUOfdl3Xew0
+https://youtu.be/WS4aVpH0TJc
+Revisiones Técnicas
+https://youtu.be/_wdOjs_pCcM
+https://youtu.be/u1bmaI4bEaU
+https://youtu.be/yO3dhUfYm4o
+Temas Practicos
+4K1 -Gerardo Boiero
+4K2 -Cecilia Massano
+4K3 - Cecilia Massano
+4K4 - Joaquin Robles
+Práctico de User Stories
+Practico de US
+Practico US - App Gastos Familiares
+Práctico de US
+User Stories, Estimaciones y MVP
+Practico de US & Estimaciones
+Estimaciones: https://youtu.be/maKkwodDnDY
+Estimaciones MVP Deliver Eat
+Práctico de US, Estimaciones y MVP
+Gestión de Configuración
+Dinámica de Scrum
+https://youtu.be/2RlHmlFqd3U
+Dinamicas de scrum
+Planificación de Release
+Testing - Práctico de Caja Negra
+Practico de Caja Negra
+Testing Caja Negra Parte 1
+Testing de Caja Negra
+Testing Caja Negra
+Testing Caja Negra Parte 2
+Testing - Práctico de Caja Blanca
+Testing de Caja Blanca
+Testing de caja Blanca
+Practico de Testing
+Testing Caja Blanca
+Ejecución de caja negra - Clase de Consulta práctico
+Ejecución de TC
+Ejecución de Pruebas de Caja Negra
+Ejecución de caja negra
+Repaso Caja Blanca + TP 12
+Publicidad en Instagram con herramientas de Design Thinking
+Practico de Design Thinking
+Practico Design Thinking Video 1
+Practico 13
+Revisiones Técnicas (Clase invertida)
+Revisiones Tecnicas

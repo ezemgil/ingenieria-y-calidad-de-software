@@ -1,0 +1,720 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf
+
+=== [p. 1] ===
+Filosofía Ágil
+
+Manifiesto
+Ágil
+
+=== [p. 2] ===
+Procesos Empíricos
+
+=== [p. 3] ===
+
+=== [p. 4] ===
+Los 12 principios del Manifiesto Ágil
+
+=== [p. 5] ===
+¿Qué es Ágil?
+
+NO es una metodología o proceso
+
+Ágil es una ideología con un conjunto definido de principios que guían
+el desarrollo del producto
+
+Valores de los equipos ágiles …                        Iterative        TDD/ ATDD
+                                                       development
+    • Planificación continua, multi-nivel
+    • Facultados, auto-organizados, equipos completos
+    • Entregas frecuentes, iterativas y priorizadas
+    • Prácticas de ingeniería disciplinadas
+    • Integración continua
+    • Testing Concurrente
+
+=== [p. 6] ===
+Desarrollo ágil de Software (Agile)
+
+• Un compromiso útil entre nada de proceso y demasiado proceso
+ (Fowler, 2001)
+
+=== [p. 7] ===
+ ¿Pero qué significa Ágil?
+
+• Balance entre ningún proceso y demasiado proceso. La diferencia
+ inmediata es la exigencia de una menor cantidad de
+ documentación, sin embargo no es eso lo más importante:
+ • Los métodos ágiles son adaptables en lugar de predictivos.
+ • Los métodos ágiles son orientados a la gente en lugar de
+   orientados al proceso.
+
+=== [p. 8] ===
+                   FDD
+
+Algunos     ATDD                      Crystal
+frameworks
+ágiles            Frameworks
+                     Ágiles
+
+            Scrum       XP
+
+8
+
+=== [p. 9] ===
+Ser Ágil no es ser indisciplinado.
+
+=== [p. 10] ===
+Entonces hacemos todo por pedacitos y
+          somos agiles!!!?? NO!
+
+=== [p. 11] ===
+Requerimientos
+      Ágiles
+
+=== [p. 12] ===
+Requerimientos en Agile
+
+=== [p. 13] ===
+                   El costo del tradicional BRUF
+
+                                                             (Big Requirements Up Front)
+
+Los productos
+“Exitosos”
+también tienen
+un desperdicio
+significante
+
+                                                                Fuente: Jim Johnson of the Standish Group, Keynote Speech XP 2002
+                                                                                                                                                                                                                   15
+
+=== [p. 14] ===
+Gestión Ágil de Requerimientos de Software
+
+       Los requisitos cambiantes son una ventaja competitiva
+                       si puede actuar sobre ellos
+
+PrioridHaigdh      {  CEaacdhaitieterartaiocnióimnpimlempleenmt tehnetahiglohsest-
+     PrAioltraity     rperiqouriteyrrimeqiueinretomsendtes prioridad alta
+
+                                         ECaacdhanenwuerevqouirreeqmueenrtimis iento es
+
+                                         prioritized and added to
+
+                                         priorizado y agregado a la pila
+
+                                         the stack
+
+                                         LRoesquriereqmueenritms mieanytobse pueden ser
+                                         prerpioriroizriatizdeodsaet nancyutaimlqeuier momento
+
+PrioridLaodw                             RLeoqsuirreeqmueenrtismmieanytboes pueden ser
+     PBriaojraity                        rreemmoovevdidaotsaenyntcimuealquier momento
+
+             ReRqueiqreumeerinmtsientos     Copyright 2004 Scott W. Ambler
+
+                                                                                                16
+
+=== [p. 15] ===
+Analice cuando lo
+necesite, no antes
+
+=== [p. 16] ===
+El cara-a-cara permite que fluya información
+vocal, subvocal, gestual con realimentación rápida.
+
+Efectividad en la Comunicación                                            2 personas en
+                                                                          el pizarrón
+
+                                                         2 personas
+                                                         en el teléfono
+
+                                                         Video
+
+                                2 personas
+                                en el chat
+
+                                             Audiotaped
+                                Papel
+
+                                Más frío                                  Más
+                                cálido Riqueza del Canal de Comunicación
+
+=== [p. 17] ===
+Tipos de                         Requerimiento de Negocio
+Requerimientos
+                Disminuir un X% de tiempo invertido en procesos manuales relacionados con
+                                                    atención al cliente.
+
+                                 Requerimiento de Usuario
+
+                   Realizar consultas en línea del estado de cuenta de los clientes
+
+                                  Requerimiento Funcional
+
+                Generar reporte de saldos de cuenta. Recibir notificaciones por mail.
+
+                                Requerimiento No funcional
+
+                 Formato del reporte PDF. Cumplir niveles de seguridad para credenciales de
+                                        usuarios según la ley bancaria 9999XX
+
+                            Requerimiento de Implementación
+
+                                        Servidores en la nube
+
+=== [p. 18] ===
+       Requerimientos           Dominio
+          de Negocio                del
+
+     Requerimientos de          Problema
+            Usuario
+
+Requerimientos de Software
+
+                       Dominio
+                         de la
+
+                      Solución
+
+=== [p. 19] ===
+Tradicional
+  vs. Ágil
+
+=== [p. 20] ===
+
+=== [p. 21] ===
+Por último  Los cambios son la única constante.
+
+            Stakeholders: no son todos los que están.
+
+            Siempre se cumple eso de que: “El usuario dice lo
+            que quiere cuando recibe lo que pidió”.
+
+            No hay técnicas ni herramientas que sirvan para
+            todos los casos.
+
+            Lo importante no es entregar una salida, un
+            requerimiento, lo importante es entregar, un
+            resultado, una solución de “valor”.
+
+=== [p. 22] ===
+                    Principios Ágiles relacionados a los
+                           Requerimientos Ágiles
+
+1- LA PRIORIDAD ES  2 -RECIBIR CAMBIOS  4 - TÉCNICOS Y NO    6 - EL MEDIO DE   11 - LAS MEJORES
+   SATISFACER AL              DE             TÉCNICOS       COMUNICACIÓN       ARQUITECTURAS,
+                                                           POR EXCELENCIA ES
+CLIENTE A TRAVÉS    REQUERIMIENTOS,       TRABAJANDO                                DISEÑOS Y
+    DE RELEASES       AUN EN ETAPAS     JUNTOS TODO EL        CARA A CARA      REQUERIMIENTOS
+   TEMPRANOS Y             FINALES
+  FRECUENTES (2                             PROYECTO                              EMERGEN DE
+                                                                                     EQUIPOS
+  SEMANAS A UN
+        MES)                                                                  AUTOORGANIZADOS
+
+=== [p. 23] ===
+           User Stories
+
+ “….se las llama “stories” porque se supone que Ud. cuenta una
+historia. Lo que se escribe en la tarjeta no es importante, lo que
+
+                                                             Ud. habla, si!.
+                                                   --- Jeff Patton, InfoQ,
+
+=== [p. 24] ===
+La parte más difícil de construir un sistema de software es
+decidir precisamente qué construir. Ninguna otra parte del
+trabajo conceptual es tan difícil como establecer los
+requerimientos técnicos detallados... Ninguna otra parte
+del trabajo afecta tanto el sistema resultante si se hace
+incorrectamente. Ninguna otra parte es tan difícil de
+rectificar más adelante”
+
+Fred Brooks - “No Silver Bullet - Essence and Accidents of Software
+Engineering”. IEEE Computer, Abril de 1987.
+
+=== [p. 25] ===
+¿Cuáles son las partes de una User Story?
+
+Conversa  Tarjeta
+   ción
+
+Confirma-
+   ción
+
+User Story
+
+=== [p. 26] ===
+Forma de expresar las Historias  Representa quién está
+de Usuario                       realizando la acción o
+                                  quién recibe el valor
+Como <nombre del rol>,
+yo puedo <actividad>                 de la actividad.
+de forma tal que <valor
+de negocio que
+recibo>
+
+Comunica porque es                  Representa la
+necesaria la actividad           acción que realizará
+
+                                       el sistema
+
+=== [p. 27] ===
+User Story: un ejemplo de tarjeta
+
+                                                             Frase verbal
+
+        Buscar Destino por Dirección
+
+     Como Conductor quiero buscar un destino a partir
+     de una calle y altura para poder llegar al lugar
+     deseado sin perderme.
+
+=== [p. 28] ===
+¿Qué es una User Story?
+
+=== [p. 29] ===
+Las User Stories son Multipropósito
+
+•Las historias son:
+
+  • Una necesidad del usuario
+  • Una descripción del producto
+  • Un ítem de planificación
+  • Token para una conversación
+  • Mecanismo para diferir una conversación
+
+                                                                                                                 * Kent Beck coined the
+                                                                                                           term user stories in Extreme
+                                                                                                            Programming Explained 1st
+
+                                                                                                                                Edition, 1999
+
+=== [p. 30] ===
+              Prioridad                       Cada iteración implementa los ítems
+                    Alta                      de trabajo de mayor prioridad
+
+El Product    Modelado                       Cada nuevo requerimiento es
+Owner                 con                    priorizado y agregado a la pila
+Prioriza las
+historias          mayor                                                Los ítems de trabajos
+en el             detalle                                               pueden ser re-
+Product                                                                 priorizados en cualquier
+Backlog       Modelado                                                  momento
+                      con
+                                             Los ítems de trabajo pueden ser
+                  menor                      removidos en cualquier momento
+                  detalle
+
+              Prioridad
+                    Baja
+
+                           Ítems de Trabajo  34
+
+=== [p. 31] ===
+User stories: Porciones Verticales
+
+               Story 1 Story 2
+                  GUI
+
+Donde impacta  Business Logic
+“fuertemente”  Database
+
+     esto??
+
+=== [p. 32] ===
+Modelado de Roles
+
+=== [p. 33] ===
+Modelado de Roles: Tarjeta de Rol de Usuario
+
+ Rol de Usuario: Reclutador Interno
+
+ Nos es un experto en computadoras, pero
+ bastante adepto a utilizar la Web. Utilizará el
+ software con poca frecuencia pero muy
+ intensamente. Leerá anuncios de otras compañías
+ para averiguar cuál es la mejor palabra para
+ sus anuncios. La facilidad de uso es
+ importante, pero más importante es que lo que
+ aprenda, lo pueda recordar meses después.
+
+=== [p. 34] ===
+Modelado de Roles:    Mario trabaja como reclutador en el
+Técnicas Adicionales  departamento de Speedy Networks, una
+                      fábrica de componentes de red de alta gama.
+• Personas            El ha trabajado para Speedy Networks por 6
+                      años. Mario tiene un arreglo de horario
+                      flexible y trabaja desde casa cada viernes.
+                      Mario es muy fuerte con las computadoras y
+                      se considera a sí mismo un usuario avanzado
+                      de los productos que usa. La esposa de
+                      Mario, Kim, está terminando su Doctorado en
+                      Química en la Universidad de Stanford. Dado
+                      que Speedy Networks ha estado creciendo
+                      consistentemente,
+                      Mario siempre está
+                      buscando ingenieros.
+
+=== [p. 35] ===
+Modelado de Roles: Técnicas Adicionales –
+Personajes Extremos
+
+                     Diseño de un PDA para:
+
+                        • El Papa
+                        • Una mujer de 20 años con muchos
+                        novios
+                        • Un traficante de drogas
+                        Tanto la mujer como el traficante
+                        desearán mantener agendas separadas
+                        en caso de que la vea la policía o
+                        un novio. El Papa probablemente
+                        tenga menos necesidad de discreción
+                        pero querrá un tamaño de fuente más
+                        grande.
+
+=== [p. 36] ===
+Usuarios Representantes (Proxies)
+
+• Tipos de usuarios representantes:
+
+    • Gerentes de Usuarios
+    • Gerentes de Desarrollo
+    • Alguien del grupo de marketing
+    • Vendedores
+    • Expertos del Dominio
+    • Clientes
+    • Capacitadores y personal de soporte.
+
+=== [p. 37] ===
+Criterios de Aceptación de User Stories
+
+=== [p. 38] ===
+
+=== [p. 39] ===
+Criterios de Aceptación de
+Historias de Usuario
+
+• Definen límites para una user story (US)
+• Ayudan a que los PO respondan lo que
+
+  necesitan para que la US provea valor
+  (requerimientos funcionales mínimos)
+• Ayudan a que el equipo tenga una visión
+  compartida de la US
+• Ayudan a desarrolladores y testers a derivar
+  las pruebas.
+• Ayudan a los desarrolladores a saber cuando
+  parar de agregar funcionalidad en una US
+
+=== [p. 40] ===
+User Story: un ejemplo de tarjeta
+
+        Buscar Destino por Dirección
+
+        Como Conductor quiero buscar un destino a partir de una calle y altura para
+        llegar al lugar deseado sin perderme.
+        Criterios de Aceptación:
+        • La altura de la calle es un número.
+        • La búsqueda no puede demorar más de 30 segundos.
+
+=== [p. 41] ===
+¿Cuáles son los Criterios de Aceptación buenos?
+
+• Definen una intención, no una solución
+
+     • Ej.: El usuario debe elegir al menos una cuenta para
+       operar
+
+• Son independientes de la implementación
+• Relativamente de alto nivel, no es necesario que se
+
+  escriba cada detalle
+
+=== [p. 42] ===
+¿Y los detalles? 46
+¿Dónde van?
+
+• Detalles como:
+
+     • El encabezado de la columna se nombra “Saldo”
+     • El formato del saldo es 999.999.999,99
+     • Debería usarse una lista desplegable en lugar de
+
+        un Check box.
+
+• Estos detalles que son el resultado de
+ las conversaciones con el PO y el
+ equipo puede capturarlos en dos
+ lugares:
+
+     • Documentación interna de los equipos
+     • Pruebas de aceptación automatizadas
+
+=== [p. 43] ===
+Pruebas de Aceptación de User Stories
+
+=== [p. 44] ===
+Pruebas de Aceptación de
+Historias de Usuario
+
+Expresan detalles resultantes
+de la conversación
+
+Complementan la
+User Story
+
+Proceso de dos pasos:
+1. Identificarlas al dorso de la US.
+2. Diseñar las pruebas completas
+
+=== [p. 45] ===
+User Story: Tarjeta y Pruebas de Aceptación
+
+Buscar Destino por Dirección                       Pruebas de Usuario
+                                                   ❑ Probar buscar un destino en un país y ciudad
+Como Conductor quiero buscar un destino a
+partir de una calle y altura para poder llegar al       existentes, de una calle existente y la altura existente
+lugar deseado sin perderme.                             (pasa).
+                                                   ❑ Probar buscar un destino en un país y ciudad
+Criterios de Aceptación:                                existentes, de una calle inexistente (falla).
+                                                   ❑ Probar buscar un destino en un país y ciudad
+• La altura de la calle es un número.                   existentes, de una calle existente y la altura
+• La búsqueda no puede demorar más de 30                inexistente (falla).
+                                                   ❑ Probar buscar un destino en un país inexistente
+   segundos.                                            (falla).
+                                                   ❑ Probar buscar un destino en País existente, ciudad
+                                                        inexistente (falla).
+                                                   ❑ Probar buscar un destino en un país y ciudad
+                                                        existentes, de una calle existente y demora más de
+                                                        30 segundos (falla).
+
+=== [p. 46] ===
+Ejemplo: para un software de un GPS
+
+         Como Conductor quiero buscar un destino a partir
+         de sus coordenadas para conocer el camino a
+         recorrer para llegar al destino deseado.
+
+=== [p. 47] ===
+Ejemplo:                                                          • Probar buscar un destino en un país y ciudad
+                                                                      existentes, de dos coordenadas existentes (pasa).
+Como Conductor quiero buscar un destino a partir de
+sus coordenadas para conocer el camino a recorrer                 • Probar buscar un destino en un país y ciudad
+para llegar al destino deseado.                                       existentes, de una coordenada inexistente (falla).
+
+Criterios de Aceptación: Las coordenadas se representan con tres  • Probar buscar un destino en un país y ciudad
+números que indican longitud y tres números que indican latitud.      existentes, de dos coordenadas existentes sin indicar la
+Cada número representa los grados, minutos y segundos                 orientación (falla).
+respectivamente. Además se debe indicar
+la orientación (norte, sur, este, oeste).                         • Probar ingresar coordenadas de latitud y longitud
+                                                                      válidas (pasa).
+
+                                                                  • Probar ingresar coordenadas de latitud y longitud
+                                                                      inválidas (falla).
+
+=== [p. 48] ===
+Ejemplo: User Stories / Casos de Prueba
+
+          Como compañía quiero pagar por una búsqueda de puestos con una tarjeta de crédito,
+          así resuelvo mi necesidad en forma más eficiente.
+          Criterio de Aceptación:
+          • Se acepta Visa, MasterCard y American Express
+          • En compras mayores de $100 se piden el número del dorso de la tarjeta
+
+          Probar con Visa (pasa)
+          Probar con MasterCard (pasa)
+          Probar con American Express (pasa)
+          Probar con Dinner’s Club (falla)
+          Probar con números de tarjeta buenos
+          Probar con números de tarjeta malos
+          Probar con números de tarjeta faltantes
+          Probar con tarjetas vencidas
+          Probar con montos menores de $100
+          Probar con montos mayores de $100
+
+=== [p. 49] ===
+Definición de listo – Definition of Ready
+
+=== [p. 50] ===
+Definición de Hecho – Definition of Done
+
+=== [p. 51] ===
+  *INVEST Model
+
+• Independent – calendarizables e
+   implementables en cualquier orden
+
+• Negotiable – el “qué” no el “cómo”
+• Valuable – debe tener valor para el cliente
+• Estimatable – para ayudar al cliente a armar un
+
+   ranking basado en costos
+• Small – deben ser “consumidas” en una iteración
+• Testable – demostrar que fueron implementadas
+
+* “INVEST in Stories” – Bill Wake
+http://xp123.com/xplor/xp0308/index.shtml
+
+=== [p. 52] ===
+         Algo más sobre las User Stories…
+
+• No son especificaciones detalladas de requerimientos (como los casos de
+ uso)
+
+• Son expresiones de intención, “es necesario que haga algo como esto…”
+• No están detallados al principio del proyecto, elaborados evitando
+
+ especificaciones anticipadas, demoras en el desarrollo, inventario de
+ requerimientos y una definición limitada de la solución.
+• Necesita poco o nulo mantenimiento y puede descartarse después de la
+ implementación.
+• Junto con el código, sirven de entrada a la documentación que se
+ desarrolla incrementalmente después.
+
+=== [p. 53] ===
+Diferentes niveles de abstracción
+
+=== [p. 54] ===
+                               Idea
+
+Necesidad                                            Problema
+
+        Cambios en el Negocio        Impacto en el
+                                     Cliente
+          Ideas / Cambios en
+          el Software
+
+                                     Especificaciones
+
+                                                                                                                    58
+
+=== [p. 55] ===
+Spikes
+
+• Tipo especial de historia, utilizado para quitar riesgo e incertidumbre de una
+  User Story
+  u otra faceta del proyecto.
+
+• Se clasifican en : técnicas y funcionales.
+• Pueden utilizarse para:
+
+    • Inversión básica para familiarizar al equipo con una nueva tecnología o dominio.
+    • Analizar un comportamiento de una historia compleja y poder así dividirla en
+
+       piezas manejables.
+    • Ganar confianza frente a riesgos tecnológicos, investigando o prototipando para
+
+       ganar confianza.
+    • Frente a riesgos funcionales, donde no está claro como el sistema debe resolverla
+
+       interacción con el usuario para alcanzar el beneficio esperado.
+
+=== [p. 56] ===
+Spikes                                                                                              Spikes
+
+Técnicas                                                                       Técnicas Funcionales
+• Utilizadas para investigar enfoques
+                                           Funcionales
+  técnicos en el dominio de la
+  solución.                                • Utilizadas cuando hay cierta
+                                            incertidumbre respecto de
+    • Evaluar performance potencial         cómo el usuario interactuará
+    • Decisión hacer o comprar              con el sistema.
+    • Evaluar la implementación de cierta
+                                           • Usualmente son mejor
+       tecnología.                          evaluadas con prototipos para
+                                            obtener realimentación de los
+• Cualquier situación en la que el          usuarios o involucrados.
+  equipo necesite una comprensión
+  más fiable antes de comprometerse
+  a una nueva funcionalidad en un
+  tiempo fijo.
+
+=== [p. 57] ===
+                                                                                                                               Spikes
+
+Spikes
+
+                                                                                                          Técnicas Funcionales
+
+• Algunas User Stories requieren de ambos tipos de spikes. Por ejemplo:
+
+    • Como un cliente, quiero ver mi uso diario de energía en un histograma, para
+       poder comprender rápidamente mi consumo de energía pasado, presente y
+       proyectado.
+
+• En este caso un equipo puede crear dos spikes:
+
+    • Spike Técnico:
+
+           • Investigar cuanto tiempo requiere actualizar un display de un cliente al uso actual,
+              determinando requerimientos de comunicación, ancho de banda y si los datos se actualizan en
+              formato push o pull.
+
+    • Spike Funcional:
+
+           • Crear un prototipo de histograma en el portal web y obtener la retroalimentación de algunos
+              usuarios respecto del tamaño, el estilo de la presentación y los atributos gráficos.
+
+=== [p. 58] ===
+Lineamientos para Spikes
+
+         Estimables, demostrables, y aceptables
+
+         La excepción, no la regla
+         • Toda historia tiene incertidumbre y riesgos.
+         • El objetivo del equipo es aprender a aceptar y resolver cierta incertidumbre en cada iteración.
+         • Los spikes deben dejarse para incógnitas mas críticas y grandes.
+         • Utilizar spikes como última opción.
+
+         Implementar la spike en una iteración separada de las historias resultantes
+         • Salvo que el spike sea pequeño y sencillo y sea probable encontrar una solución rápida en cuyo
+
+           caso, spike e historia pueden incluirse en la misma iteración.
+
+=== [p. 59] ===
+Algunas cosas para dejar en claro
+
+     DIFERIR EL ANÁLISIS     HASTA ENTONCES, SE     LAS USER STORIES NO SON
+   DETALLADO TAN TARDE              CAPTURAN           REQUERIMIENTOS DE
+COMO SEA POSIBLE, LO QUE
+ES JUSTO ANTES DE QUE EL   REQUERIMIENTOS EN LA     SOFTWARE, NO NECESITAN
+    TRABAJO COMIENCE.     FORMA DE “USER STORIES”.      SER DESCRIPCIONES
+                                                        EXHAUSTIVAS DE LA
+                                                       FUNCIONALIDAD DEL
+                                                               SISTEMA.
+
+=== [p. 60] ===
+Tips para que las user stories sean útiles para el equipo
+
+Un paso a la vez (evitar  Usar palabras claras en
+la palabra “Y”)           los criterios de
+                          aceptación
+
+No olvides la parte       Las user stories se
+invisible: la             escriben desde la
+conversación              perspectiva del usuario
+
+No forzar todo para
+escribirlo como user
+stories
+
+                                                                                                                         69
+
+=== [p. 61] ===
+Material Bibliográfico de Referencia
+
+• Libro:
+
+    • Cohn, Mike - USER STORIES APPLIED – Editorial Addison Wesley 2004-
+      Capítulos 1, 2 y 6
+
+• Papers
+
+    • Dean Leffingwell and Pete Behrens – A user story primer (2009)
+
+• Link
+
+    • http://www.mountaingoatsoftware.com/

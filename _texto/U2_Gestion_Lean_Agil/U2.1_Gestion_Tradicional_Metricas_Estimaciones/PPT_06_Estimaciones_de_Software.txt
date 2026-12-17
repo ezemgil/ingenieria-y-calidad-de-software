@@ -1,0 +1,196 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf
+
+=== [p. 1] ===
+
+=== [p. 2] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de Software
+Docentes: Judith Meles – Laura Covaro
+
+     ESTIMACIONES DE SOFTWARE
+
+                                                        “PREDICTION IS VERY DIFFICULT, ESPECIALLY
+                                                        ABOUT THE FUTURE.”
+                                                        La predicción es muy difícil, especialmente
+                                                        acerca del futuro.
+                                                        —NIELS BOHR,
+
+=== [p. 3] ===
+Algunas consideraciones
+
+Por definición una           Estimar no es planear y  Las estimaciones son la base
+estimación no es precisa.    planear no es estimar.   de los planes, pero los planes
+                                                      no tienen que ser lo mismo
+A mayor diferencia entre lo  Las estimaciones no son  que lo estimado.
+estimado y                   compromisos.
+lo planeado mayor riesgo.
+
+=== [p. 4] ===
+¿Para qué estimamos?
+
+ Estimaciones de             Muchas estimaciones y                                                                     4
+ Esfuerzo, Costo o           programaciones son
+ Cronograma                  definidas prematuramente  Pero este es el período realista
+                             en este momento           para la confiabilidad.
+4.0 x
+                                                                                               Final
+2.0 x                                                                                         Reales
+   x
+                                                               Tiempo →
+ 0.5 x
+0.25 x
+
+       Iter 1 Iter 2 Iter …
+
+=== [p. 5] ===
+¿De dónde vienen los errores de estimación?
+
+=== [p. 6] ===
+Técnicas
+fundamentales
+de estimación
+- Contar
+
+=== [p. 7] ===
+Métodos utilizados
+
+• Basados en la experiencia.
+• Basados exclusivamente en los recursos.
+• Método basado exclusivamente en el mercado.
+• Basados en los componentes del producto o en el proceso de desarrollo.
+• Métodos algorítmicos
+
+=== [p. 8] ===
+Métodos        •Datos Históricos
+basados en la  •Juicio experto
+experiencia:
+                 •Puro,
+                 •Delphi
+               •Analogía
+
+=== [p. 9] ===
+Datos
+históricos
+
+=== [p. 10] ===
+¿Qué datos
+históricos
+necesito?
+
+=== [p. 11] ===
+Juicio experto: Puro
+
+• Un experto estudia las especificaciones y hace su
+ estimación.
+• Se basa fundamentalmente en los conocimientos
+ del experto.
+• Si desaparece el experto, la empresa deja de
+ estimar
+
+=== [p. 12] ===
+Juicio de Experto
+
+• Es el enfoque de estimaciones
+ más utilizado en la práctica.
+
+• Acerca del 75% de organizaciones
+ de software usan principalmente
+ “juicio de experto"
+
+• Experto en qué?
+
+=== [p. 13] ===
+Estructurando el Juicio de Experto
+
+• Tenga tareas una granularidad aceptable.
+
+• Use el método de “optimista, pesimista y habitual” y su formula = (o
+
++ 4h + p)/6                                 Mucho cuidado
+
+                                            con todo esto, es
+
+                                            un buen
+
+                                            comienzo, pero un
+
+                                            pésimo final
+
+• Use un checklist y un criterio definido para asegurar cobertura.
+
+=== [p. 14] ===
+Juicio experto: Wideband Delphi
+
+• Un grupo de personas son informadas y tratan de
+ adivinar lo que costará el desarrollo tanto en
+ esfuerzo, como en duración.
+• Las estimaciones
+ en grupo suelen
+ ser mejores que
+ las individuales.
+
+=== [p. 15] ===
+Wideband Delphi
+
+      Se dan las       Se les reúne para que   Remiten sus     Cada estimador recibe
+especificaciones a un    discutan tanto el    estimaciones      información sobre su
+ grupo de expertos.      producto como la     individuales al  estimación, y las ajenas
+                             estimación.      coordinador.
+                                                                    pero de forma
+                                                                       anónima.
+
+Se reúnen de nuevo      Cada uno revisa su       Se repite el proceso
+  para discutir las    propia estimación y la  hasta que la estimación
+   estimaciones.       envía al coordinador.
+                                                 converge de forma
+                                                       razonable.
+
+=== [p. 16] ===
+Método de trabajo del Wideband Delphi
+
+Juan          *
+
+Alicia              *
+
+José *
+
+María            *
+
+Estimaciones
+
+                       Juan             *
+                       Alicia                    *
+                       José
+                       María         *
+                                             *
+
+                       Estimaciones
+
+=== [p. 17] ===
+Actividades Omitidas
+
+ Una de la fuentes de error mas común en las estimaciones es omitir actividades
+     necesarias para las estimación del proyecto.
+       Requerimientos faltantes.
+       Actividades de desarrollo faltantes (documentación técnica, participación en
+          revisiones, creación de datos para el testing, mantenimiento de producto en previas
+          versiones)
+       Actividades generales. (días por enfermada, licencias, cursos, reuniones de
+          compañía).
+
+ Uso de buffers
+“Nunca tenga temor que estimaciones creadas por desarrolladores sean demasiado
+pesimistas, dado que los desarrolladores siempre generan cronogramas demasiado
+optimistas”.
+
+      Chris Peters, Microsoft VP
+
+=== [p. 18] ===
+Bibliografía
+
+• Software Estimation:
+ Demystifying the Black Art
+ by Steve McConnell
+ Microsoft Press 2006
+ ISBN:0735605351

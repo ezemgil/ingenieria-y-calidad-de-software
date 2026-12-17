@@ -1,0 +1,817 @@
+# FUENTE: U3_Software_como_Producto/U3.1_SCM/LIB_Berczuk_Appleton_SCM_Patterns_solo_preliminares.pdf
+
+=== [p. 1] ===
+
+=== [p. 2] ===
+PRAISE FOR SOFTWARE CONFIGURATION
+MANAGEMENT PATTERNS
+
+I think the authors have just created the new “SCM Bible” that will be the new standard
+and reference manual for SCM-ers and software development professionals for years and
+years to come!!
+
+                                                          —Jeffrey W. Faist, Jeff Faist Consulting Inc.
+
+I’m very glad that people are still writing about SCM. For a while, it seemed that the
+momentum had shifted away from competence in SCM, and the book writing was follow-
+ing. The organization of this book is quite good, and the content is quite complete. Every-
+thing I’d expect from a quality Addison-Wesley piece of work.
+
+                                                                                         —Craig Gardner
+
+I think this is a timely book—right now source control is most deﬁnitely a black art, and
+most teams do it badly, if at all. There are very few books on the subject.
+
+                                —Dave Thomas, coauthor of The Pragmatic Programmer: From
+                                                                                 Journeyman to Master
+
+There’s a lot of expertise captured here, and I get a sense of really sitting down with some-
+one who understands these issues.
+
+                                              —Linda Rising, author of The Pattern Almanac 2000
+
+I think this is an excellent book. If you’re at all serious about software development, you
+need SCM; this book could make that case and not only convince readers that they need it,
+but provide enough information that they could immediately apply the patterns on their
+projects.
+
+                               —James Noble, coauthor of Small Memory Software: Patterns for
+                                                                       Systems with Limited Memory
+
+This book is a good overview of a very important area of current software development
+projects. I say this as someone who has endured (along with my fellow team members)
+various struggles with SCM systems in the last several companies where I have worked.
+There is very little readily available literature in this ﬁeld, and I believe this book will prove
+to be very important to anyone working in a medium- to large-sized development team.
+
+                                                             —Bernard Farrell, WaveSmith Networks
+
+=== [p. 3] ===
+The Software Patterns Series
+
+Series Editor: John M. Vlissides
+
+The Software Patterns Series (SPS) comprises pattern literature of lasting significance to
+software developers. Software patterns document general solutions to recurring problems
+in all software-related spheres, from the technology itself, to the organizations that develop
+and distribute it, to the people who use it. Books in the series distill experience from one
+or more of these areas into a form that software professionals can apply immediately. Relevance
+and impact are the tenets of the SPS. Relevance means each book presents patterns that
+solve real problems. Patterns worthy of the name are intrinsically relevant; they are borne
+of practitioners’ experiences, not theory or speculation. Patterns have impact when they
+change how people work for the better. A book becomes a part of the series not just because
+it embraces these tenets, but because it has demonstrated it fulfills them for its audience.
+
+Titles in the series:
+Design Patterns Explained: A New Perspective on Object-Oriented Design, Alan Shalloway/
+
+          James R. Trott
+Design Patterns Java™ Workbook, Steven John Metsker
+The Design Patterns Smalltalk Companion, Sherman Alpert/Kyle Brown/Bobby Woolf
+The Joy of Patterns: Using Patterns for Enterprise Development, Brandon Goldfedder
+The Manager Pool: Patterns for Radical Leadership, Don Olson/Carol Stimmel
+The Pattern Almanac 2000, Linda Rising
+Pattern Hatching: Design Patterns Applied, John Vlissides
+Pattern Languages of Program Design, edited by James O. Coplien/Douglas C. Schmidt
+Pattern Languages of Program Design 2, edited by John M. Vlissides/James O. Coplien/
+
+          Norman L. Kerth
+Pattern Languages of Program Design 3, edited by Robert Martin/Dirk Riehle/
+
+          Frank Buschmann
+Pattern Languages of Program Design 4, edited by Neil Harrison/Brian Foote/
+
+          Hans Rohnert
+Small Memory Software, James Noble/Charles Weir
+Software Configuration Management Patterns, Stephen P. Berczuk/Brad Appleton
+
+    For more information, check out the series Web site at http://www.awprofessional.com/series/swpatterns/
+
+=== [p. 4] ===
+              Software
+       Conﬁguration
+        Management
+
+              Patterns
+
+Effective Teamwork, Practical Integration
+
+                             S T E P H E N P. B E R C Z U K
+                              with B R A D A P P L E T O N
+
+               Boston • San Fransisco • New York • Toronto • Montreal
+               London • Munich • Paris • Madrid
+               Capetown • Sydney • Tokyo • Singapore • Mexico City
+
+=== [p. 5] ===
+ Many of the designations used by manufacturers and sellers to distinguish their products are claimed as
+ trademarks. Where those designations appear in this book, and Addison-Wesley was aware of a trademark
+ claim, the designations have been printed with initial capital letters or in all capitals.
+
+ The authors and publisher have taken care in the preparation of this book, but make no expressed or
+ implied warranty of any kind and assume no responsibility for errors or omissions. No liability is assumed
+ for incidental or consequential damages in connection with or arising out of the use of the information or
+ programs contained herein.
+
+ The publisher offers discounts on this book when ordered in quantity for bulk purchases and special
+ sales. For more information, please contact:
+
+          U.S. Corporate and Government Sales
+          (800) 382-3419
+          corpsales@pearsontechgroup.com
+
+ For sales outside of the U.S., please contact:
+
+          International Sales
+          (317) 581-3793
+          international@pearsontechgroup.com
+
+ Visit Addison-Wesley on the Web: www.awprofessional.com
+
+ Library of Congress Cataloging-in-Publication Data
+
+ Berczuk, Stephen P.
+       Software conﬁguration management patterns : effective teamwork, practical integration
+
+    / Stephen P. Berczuk with Brad Appleton.
+             p. cm.
+
+       Includes bibliographical references and index.
+       ISBN 0-201-74117-2 (alk. paper)
+       1. Software conﬁguration management. I. Appleton, Brad. II. Title.
+    QA76.76.C69 B465 2002
+    005.1—dc212002026218
+
+ Copyright © 2003 by Pearson Education, Inc.
+
+ All rights reserved. No part of this publication may be reproduced, stored in a retrieval system, or trans-
+ mitted, in any form, or by any means, electronic, mechanical, photocopying, recording, or otherwise,
+ without the prior consent of the publisher. Printed in the United States of America. Published simulta-
+ neously in Canada.
+
+ For information on obtaining permission for use of material from this work, please submit a written
+ request to:
+
+          Pearson Education, Inc.
+          Rights and Contracts Department
+          75 Arlington Street, Suite 300
+          Boston, MA 02116
+          Fax: (617) 848-7047
+
+ ISBN 0-201-74117-2
+Text printed on recycled and acid-free paper.
+ 6 7 8 9 1011 OPM 07 06 05
+
+ 6th Printing May 2005
+
+=== [p. 6] ===
+                                                     Contents
+
+List of Figures                                          xi
+Foreword                                                xiii
+Preface                                                xvii
+Contributor’s Preface                                xxiii
+Acknowledgments                                       xxv
+Introduction                                         xxvii
+
+PART I BACKGROUND                                         1
+
+Chapter 1. Putting a System Together                      3
+      Balancing Stability and Progress                     4
+      The Role of SCM in Agile Software Development        7
+      SCM in Context                                       8
+      SCM as a Team Support Discipline                    11
+      What Software Configuration Management Is           13
+      The Role of Tools                                   15
+      The Larger Whole                                    16
+      This Book’s Approach                                16
+      Unresolved Issues                                   17
+      Further Reading                                     17
+
+                                                         v
+
+=== [p. 7] ===
+vi Contents
+
+Chapter 2. The Software Environment   19
+
+General Principles                    20
+
+What Software Is About                22
+
+The Development Workspace             25
+
+Architecture                          25
+
+The Organization                      28
+
+The Big Picture                       30
+
+Further Reading                       31
+
+Chapter 3. Patterns                   33
+
+About Patterns and Pattern Languages  34
+
+Patterns in Software                  36
+
+Configuration Management Patterns     37
+
+Structure of Patterns in This Book    39
+
+The Pattern Language                  40
+
+Overview of the Language              41
+
+Unresolved Issues                     45
+
+Further Reading                       45
+
+PART II THE PATTERNS                  47
+
+Chapter 4. Mainline                   49
+
+Simplify Your Branching Model         54
+
+Unresolved Issues                     57
+
+Further Reading                       57
+
+Chapter 5. Active Development Line    59
+
+Define Your Goals                     63
+
+Unresolved Issues                     66
+
+Further Reading                       66
+
+Chapter 6. Private Workspace          67
+
+Isolate Your Work to Control Change   72
+
+Unresolved Issues                     77
+
+Further Reading                       77
+
+=== [p. 8] ===
+Chapter 7. Repository                       Contents vii
+      One Stop Shopping
+      Unresolved Issues                                79
+      Further Reading                                   82
+                                                        86
+Chapter 8. Private System Build                         86
+      Think Globally by Building Locally
+      Unresolved Issues                                87
+      Further Reading                                   91
+                                                        95
+Chapter 9. Integration Build                            95
+      Do a Centralized Build
+      Unresolved Issues                                97
+      Further Reading                                  100
+                                                       102
+Chapter 10. Third Party Codeline                       102
+      Use the Tools You Already Have
+      Unresolved Issues                              103
+      Further Reading                                  106
+                                                       110
+Chapter 11. Task Level Commit                          110
+      Do One Commit per Small-Grained Task
+      Unresolved Issues                              111
+                                                       113
+Chapter 12. Codeline Policy                            114
+      Define the Rules of the Road
+      Unresolved Issues                              117
+      Further Reading                                  120
+                                                       122
+Chapter 13. Smoke Test                                 122
+      Verify Basic Functionality
+      Unresolved Issues                              123
+      Further Reading                                  125
+                                                       127
+                                                       127
+
+=== [p. 9] ===
+viii Contents                                       129
+                                                     131
+Chapter 14. Unit Test                                132
+      Test the Contract                              133
+      Unresolved Issues
+      Further Reading                               135
+                                                     138
+Chapter 15. Regression Test                          139
+      Test for Changes
+      Further Reading                               141
+                                                     144
+Chapter 16. Private Versions
+      A Private History                             147
+                                                     151
+Chapter 17. Release Line                             151
+      Branch before Releasing
+      Further Reading                               153
+                                                     155
+Chapter 18. Release-Prep Code Line                   156
+      Branch Instead of Freeze
+      Unresolved Issues                             157
+                                                     158
+Chapter 19. Task Branch                              160
+      Handling Long-Lived Tasks
+      Use Branches for Isolation                    163
+                                                     164
+Chapter 20. Referenced Patterns                      164
+       Named Stable Bases
+      Daily Build and Smoke Test                    165
+                                                     165
+Appendix A. SCM Resources Online
+      The Configuration Management Yellow Pages      165
+      CM Crossroads—Online Community and Resource    166
+      Center for CM Professionals
+      CM Today—Daily Configuration Management News
+
+=== [p. 10] ===
+Contents ix
+
+      UCM Central—Unified Configuration Management                    166
+      ACME—Assembling Configuration Management
+      Environments (for Software)                                     166
+      The Software Engineering Institute’s SCM Publications           167
+      Steve Easterbrook’s Configuration Management Resource Guide     167
+      The Software Configuration Management FAQ                       167
+      The Association for Configuration and Data Management           168
+      Software Engineering Resource List for Software Configuration
+      Management                                                      168
+      R.S. Pressman and Associates Software Engineering
+      Resources for SCM                                               168
+      SEweb Software Configuration Management Resources at
+      Flinders University                                             168
+      Pascal Molli’s “CM Bubbles” SCM Resources Page                  168
+      The Usenet Newsgroup comp.software.config-mgmt                  169
+
+Appendix B. Tool Support for SCM Patterns                            171
+      VSS—Visual Source Safe                                          173
+      CVS—The Concurrent Versions System                              175
+      Perforce                                                        177
+      BitKeeper                                                       179
+      AccuRev                                                         181
+      ClearCase—base functionality (non-UCM)                          183
+      ClearCase—Unified Change Management (UCM)                       185
+      CM Synergy                                                      186
+      StarTeam                                                        188
+      PVCS Dimensions                                                 189
+      PVCS Version Manager                                            190
+      MKS Integrity (Enterprise edition)                              192
+      Further Reading                                                 193
+
+=== [p. 11] ===
+x Contents        195
+                  197
+Photo Credits     199
+About the Photos  207
+Bibliography
+Index
+
+=== [p. 12] ===
+                                   List of Figures
+
+Figure I–1.  A codeline and its components                       xxix
+Figure I–2.
+Figure I–3.  Populating a workspace from different codelines     xxx
+Figure I–4.
+Figure I–5.  Branching a single file and merging with the trunk  xxx
+
+Figure 2–1.  Branching an entire codeline                        xxxi
+
+Figure 3–1.  Codeline diagram notation                           xxxii
+Figure 3–2.
+Figure 3–3.  The interactions between elements of the environment 24
+
+Figure 4–1.  The SCM pattern language                            42
+Figure 4–2.
+Figure 4–3.  Codeline-related patterns                           43
+
+Figure 5–1.  Workspace-related patterns                          44
+Figure 5–2.
+Figure 5–3.  A merge can be messy                                51
+Figure 5–4.
+Figure 5–5.  Staircase branching (or a cascade)                  52
+
+Figure 6–1.  Mainline development                                55
+Figure 6–2.
+Figure 6–3.  Long-running tests have mixed value                 61
+
+             A stable but dead codeline                          62
+
+             A very active but very useless codeline             63
+
+             An active, alive codeline                           63
+
+             Labeling Named Stable Bases                         65
+
+             Combining changes at once                           69
+
+             Integrating each change as it happens               70
+
+             Sharing Some Components between Workspaces          71
+
+                                                                 xi
+
+=== [p. 13] ===
+xii List of Figures
+
+Figure 7–1. A workspace is created from many things             81
+
+Figure 7–2 Populate your workspace from a repository            84
+
+Figure 7–3. Version tree for a workspace                        85
+
+Figure 8–1. The build integrates changes from everyone          89
+
+Figure 8–2. Components of the private system build              92
+
+Figure 9–1. Integration can be difficult                        99
+
+Figure 9–2. An integration build process assembles the pieces   101
+
+Figure 10–1. Vendor releases and your releases are not in sync  105
+
+Figure 10–2. Third party codeline                               108
+
+Figure 12–1. Each codeline needs different rules                119
+
+Figure 16–1. Each decision leads to more choices, until you
+
+                     pick the solution                          143
+
+Figure 16–2. Using the codeline for staging generates a lot of noise 143
+
+Figure 17–1. Doing all your work on the mainline                149
+
+Figure 17–2. Create a branch when you ship                      149
+
+Figure 17–3. Staircase of dependent branches                    150
+
+Figure 17–4. Release Line                                       151
+
+Figure 18–1. Release-Prep Code Line                             156
+
+Figure 19–1. Some tasks are for the future                      159
+
+Figure 19–2. Creating a release line too early is troublesome   160
+
+Figure 19–3. Task branch                                        161
+
+=== [p. 14] ===
+                           Foreword
+
+Those of you familiar with my work may be asking yourselves why an expert
+on J2EE software architecture would be writing a preface for a book on soft-
+ware conﬁguration management (SCM). After all, the two disciplines
+couldn’t be farther apart, could they? J2EE architecture seems lofty and
+exalted, while SCM might appear to be something that is down in the muck
+of the trenches of software development. In fact, nothing could be further
+from the truth. Over the years, I’ve often found that customers that I work
+with who have problems with J2EE application architecture usually have
+serious problems with SCM as well.
+
+   The reasons for this curious coincidence are twofold. First, many people have
+a hard time dealing with change in general—be it moving from a set of architec-
+tural practices that no longer apply in a new environment like J2EE, or moving
+from a software development process that worked in one environment but may
+not work in all environments as well. Thus they feel that if their SCM processes
+worked in their last project, they must work in their current project—regardless
+of the fact that the technologies, timescales, and methods employed in design-
+ing and building the two projects may be radically different.
+
+   Second, people often want a small set of simple rules to govern all their
+activities. However, taking a too simple approach usually leads to problems
+at the edge where abstractions meet reality. Whether the issue is understand-
+ing why a particular J2EE construct, such as an Entity EJB, may work in one
+circumstance but not another, or understanding why it is important for
+developers to have their own private workspaces in which to do development
+and integration when, after all, you have to integrate the code from your
+
+                                                                    xiii
+
+=== [p. 15] ===
+xiv Foreword
+
+      developers at the end of the day anyway, the problems are the same. In both
+      cases, a simple rule (use Entity beans, use a build script) is perfectly good
+      advice, but it must be tempered in the forge of experience because in its raw
+      form it is too brittle to use.
+
+         What mathematicians and scientists have begun to discover in the last two
+      decades of research into chaos and complexity theory is that, although sys-
+      tems built with rules that are too few and too simple are usually stagnant and
+      predictable, adding just a few more rules can often lead to systems of star-
+      tling complexity and beauty. These are systems that can be seriously per-
+      turbed by outside forces and yet can reconstitute themselves so that the
+      overall scheme remains whole. The book you hold in your hand provides a
+      set of rules for SCM that have that kind of ﬂexibility.
+
+         Steve and Brad have developed their advice on dealing with SCM as a sys-
+      tem of patterns. As they tellingly reveal early on, the strength of a system of
+      patterns lies not in the individual patterns themselves but in the web of rela-
+      tionships between the patterns. The authors have developed an interlocking
+      mesh of patterns that individually cover the most common practices in SCM.
+      However, they more importantly show how the forces that lead to each solu-
+      tion are not completely resolved in each pattern—that you need to carefully
+      consider how each SCM practice is tied to others, to keep from locking your-
+      self into a prison of your own making.
+
+         For example, you may want to look ahead to the wonderful advice given in
+      their ﬁrst pattern, Mainline (4). This seemingly prosaic advice (that develop-
+      ers should work on a single, stable code base) is something that I have found
+      many groups, including those in large, successful corporations that have spent
+      millions of dollars on implementing processes, have somehow failed to grasp.
+      This is common sense, well applied, and that is what makes it uncommon.
+
+         Likewise, the advice given in Private Workspace (6) and Private System
+      Build (8) is nothing less than two of the key ideas that have made modern
+      Java IDEs such as VisualAge for Java and IBM WebSphere Studio so useful
+      and popular. When I am asked (as I am nearly daily) why developers should
+      choose one of these IDEs over development at the command line with tradi-
+      tional code editors and compilers, the fact that these tools not only allow but
+      actively encourage this style of development is a key factor in how I phrase
+      my recommendations.
+
+=== [p. 16] ===
+                                                           Foreword xv
+
+   So, I trust that you ﬁnd this book as helpful and enlightening as I do. I’ve
+been introducing people to a number of the patterns from this book since
+their ﬁrst publication in the Pattern Languages of Programs (PLoP) Confer-
+ence proceedings several years ago, and I’ve found them to be invaluable in
+setting the stage for frank and constructive discussions about how to per-
+form SCM the right way. These patterns have been my sword for cutting
+through the Gordian knot of complex SCM issues in tricky customer engage-
+ments—I hope that you will soon begin to wield this weapon as well.
+
+—Kyle Brown
+   Author of Enterprise Java Programming with IBM WebSphere
+
+=== [p. 17] ===
+This page intentionally left blank
+
+=== [p. 18] ===
+                              Preface
+
+Software conﬁguration management is not what I do. I am not a software con-
+ﬁguration management person. I am not an organizational anthropology per-
+son. However, I discovered early on that understanding organizations, software
+architecture, and conﬁguration management was essential to doing my job as a
+software developer. I also ﬁnd this systems perspective on software engineering
+interesting. I build software systems, and conﬁguration management is a very
+important and often neglected part of building software systems. In this book,
+I hope that I can show you how to avoid some of the problems I have encoun-
+tered so that you can build systems more effectively with your team.
+
+   I should probably explain what I mean in distinguishing between soft-
+ware conﬁguration management (SCM) people and people who build soft-
+ware systems. The stereotype is that conﬁguration management people are
+concerned with tools and control. They are conservative, and they prefer
+slow, predictable progress. They are also “the few” as compared with “the
+many” developers in an organization. Software engineers (so the stereo-
+type goes) are reckless. They want to build things fast, and they are conﬁ-
+dent that they can code their way out of any situation. These are extreme
+stereotypes, and in my experience, the good software engineers and the
+good release/quality assurance/conﬁguration management people have a
+common goal: They are focused on delivering quality systems with the
+least amount of wasted effort.
+
+   Good conﬁguration management practice is not the silver bullet to building
+systems on time, nor are patterns, Extreme Programming (XP), the Uniﬁed
+Process, or anything else that you might hear about. It is, however, a part of the
+
+                                                                    xvii
+
+=== [p. 19] ===
+xviii Preface
+
+      toolkit that most people ignore because they fear “process,” often because of
+      bad experiences in the past (Wiegers 2002).
+
+         This book describes some common software conﬁguration management
+      practices. The book will be particularly interesting to software developers
+      working in small teams who suspect that they are not using software conﬁg-
+      uration management as effectively as they can. The techniques that we
+      describe are not tool speciﬁc. As with any set of patterns or best practices, the
+      ease with which you can apply the patterns may depend on whether your
+      tool explicitly supports them.
+
+WHY I WROTE THIS BOOK
+
+      I started my software development career with a small R&D group based
+      in the Boston area. Aside from the many interesting technical problems
+      we encountered as part of our jobs, we had the added twist of having
+      joint development projects with a group in our parent company’s home
+      base in Rochester, New York. This experience helped me recognize early
+      in my career that software development wasn’t just about good design
+      and good coding practices but also about coordination among people in
+      the same group and even teams in different cities. Our group took the
+      lead in setting up the mechanics of how we would share code and other
+      artifacts of the development process. We used the usual things to make
+      working together easier, such as meetings, teleconferences, and e-mail
+      lists. The way we set up our (and the remote team’s) software conﬁgura-
+      tion management system to share code played a very large part in making
+      our collaboration easier.
+
+         The people who set up the SCM process for our Boston group used tech-
+      niques that seemed to have been tried throughout their careers. As I moved
+      on to other organizations, I was amazed to ﬁnd how many places were strug-
+      gling with the same common problems—problems that I knew had good
+      solutions. This was particularly true because I had been with a number of
+      start-ups that were only one or two years old when I joined. One to two years
+      is often the stage in a start-up where you are hiring enough people that coor-
+      dination and shared vision are difﬁcult goals to attain.
+
+=== [p. 20] ===
+                                                                  Preface xix
+
+         A few years into my career, I discovered patterns. Erich Gamma, Richard
+      Helm, Ralph Johnson, and John Vlissides were just ﬁnishing the book Design
+      Patterns (Gamma et al. 1995), and the Hillside Group was organizing the ﬁrst
+      Pattern Languages of Programs (PLoP) conference. There is a lot of power in the
+      idea of patterns because they are about using the right solution at the right time
+      and because patterns are interdisciplinary; they are not just about domain- or
+      language-speciﬁc coding techniques but about how to build software from all
+      perspectives, from the code to the team. I presented a number of papers in work-
+      shops at the various PLoP conferences that dealt with patterns at the intersection
+      of design, coding, and conﬁguration management (Berczuk 1995, 1996a, 1996b;
+      Appleton et al. 1998; Cabrera et al. 1999; Berczuk and Appleton 2000).
+
+         At one PLoP conference, I met Brad Appleton, who is more an SCM
+      expert than I am. We coauthored a paper about branching patterns (Apple-
+      ton et al. 1998), just one aspect of SCM. After much encouragement from
+      our peers, we started working on this book.
+
+         I hope that this book helps you avoid some common mistakes, either by
+      making you aware of these approaches or by providing you with documenta-
+      tion you can use to explain methods that you already know about to others
+      in your organization.
+
+WHO SHOULD READ THIS BOOK
+
+      I hope that anyone who builds software and uses a conﬁguration manage-
+      ment system can learn from this book. The details of the conﬁguration
+      management problem change depending on the types of systems that you
+      are building, the size of the teams, and the environment that you work in.
+      Because it’s probably impossible to write a book that will address every-
+      one’s needs and keep everyone’s interest, I had to limit what I was talking
+      about. This book will be most valuable to someone who is building soft-
+      ware, or managing a software project, in a small to medium-size organiza-
+      tion where there is not a lot of deﬁned process. If you are in a small
+      company, a start-up, or a small project team in a larger organization, you
+      will beneﬁt most from the lessons in this book. Even if your organization
+      has a very well-deﬁned, heavy process that seems to be impeding progress,
+
+=== [p. 21] ===
+xx Preface
+
+      you’ll be able to use the patterns in this book to focus better on some of the
+      key tasks of SCM.
+
+HOW TO READ THIS BOOK
+
+      The introduction explains some basic concepts of software conﬁguration man-
+      agement and the notation that the diagrams use. Part I provides background
+      information about SCM and patterns. Chapter 1 introduces the software con-
+      ﬁguration management concepts used in this book. Chapter 2 talks about
+      some of the forces that inﬂuence the decisions you make about what sort of
+      SCM environment you have. Chapter 3 introduces the concept of patterns and
+      the patterns in this book and how they relate to each other. Part II consists of
+      patterns that illustrate problems and solutions to common SCM problems.
+      Chapters 1 and 2 also deﬁne the general problems that this book addresses. To
+      understand the how patterns ﬁt together, you should read Chapter 3 to get an
+      overview of the language.
+
+         After you have read the ﬁrst three chapters, you can browse the patterns in
+      Part II, starting with one you ﬁnd interesting and following with ones that
+      relate to your problem. Another approach is to read the patterns in order and
+      form a mental picture of the connections between them.
+
+         The references to the other patterns in the book appear in the introductory
+      paragraph for each chapter and in the Unresolved Issues section at the end of
+      each chapter, using a presentation like this: Active Development Line (5). The
+      number in parentheses is the chapter number that contains the pattern.
+
+         Because this is a large ﬁeld to cover, some of the context and Unresolved
+      Issues sections don’t refer to other patterns, either in the book or elsewhere,
+      because they haven’t been documented as of this writing. In this case, you
+      will see a description about what a pattern might cover.
+
+ORIGINS OF THIS MATERIAL
+
+      Much of the material in this book has its origins in papers written for various
+      Pattern Languages of Programs conferences by me, Brad Appleton, Ralph
+      Cabrera, and Robert Orenstein. The patterns have been greatly revised from
+      the original material, but it’s appropriate to mention these papers to
+
+=== [p. 22] ===
+                                                                  Preface xxi
+
+      acknowledge the roles of others in this work: “Streamed Lines: Branching
+      Patterns for Parallel Software Development” (Appleton et al. 1998), “Soft-
+      ware Reconstruction: Patterns for Reproducing the Build” (Cabrera et al.
+      1999), “Conﬁguration Management Patterns” (Berczuk 1996b).
+
+ABOUT THE PHOTOS
+
+      The photos that start all but two chapters are from the the Library of Con-
+      gress. All the photos are from the ﬁrst half of the twentieth century. With the
+      exception of two photos (the photos for Active Development Line (5) and Pri-
+      vate System Build (8)), they are from the collection Depression Era to World
+      War II ~ FSA/OWI ~ Photographs ~ 1935–1945: America from the Great Depres-
+      sion to World War II: Photographs from the FSA and OWI, ca. 1935–1945. I
+      chose these pictures because I wanted to provide a visual metaphor for the
+      patterns. Software is an abstract concept, but many of the problems we solve,
+      particularly the ones about teams, are similar to real-world problems. Also, I
+      have always had an interest in photography and history.
+
+      —Steve Berczuk,
+         Arlington, Massachusetts, June 2002
+         steve@berczuk.com
+         http://www.berczuk.com
+
+=== [p. 23] ===
+This page intentionally left blank
+
+=== [p. 24] ===
+            Contributor’s Preface
+
+WHY I COWROTE THIS BOOK WITH STEVE
+
+      I began my software development career in 1987 as a part-time software
+      tools developer to pay for my last year of college. Somehow it “stuck” because
+      I’ve been doing some form of tool development ever since (particularly SCM
+      tools), even when it wasn’t my primary job. I even worked (brieﬂy) for a
+      commercial SCM tool vendor, and part of my job was to stay current on the
+      competition. So I amassed as much knowledge as I could about other SCM
+      tools on the market. Even after I changed jobs, I continued my SCM pursuits
+      and frequented various tool user groups on the Internet.
+
+         At one time, I longed to advance the state of the art in SCM environments
+      and kept up with all the latest research. I soon became frustrated with the
+      vast gap between the “state of the art” and the “state of the practice.” I con-
+      cluded that I could do more good by helping advance the state of the practice
+      to use available tools better. Not long after that, I discovered software pat-
+      terns and the patterns community. It was clear that these folks were onto
+      something important in their combination of analysis and storytelling for
+      disseminating recurring best practices of software design.
+
+         At the time, hardly anyone in the design patterns community was
+      attempting to write SCM patterns. SCM is, after all, the “plumbing of soft-
+      ware development” to a lot of programmers: Everyone acknowledges that
+      they need it, but no one wants to have to dive into it too deeply and get their
+      hands entrenched in it. They just want it to work and not to have to bother
+      with it all that much.
+
+                                                                        xxiii
+
+=== [p. 25] ===
+xxiv Contributor’s Preface
+
+         It didn’t take long for me to hook up with Steve Berczuk. We wrote several
+      SCM patterns papers together (with Ralph Cabrera) as part of my ACME
+      project at http://acme.bradapp.net/ and later decided to work on this book.
+      We hope this small but cohesive set of core patterns about integration and
+      teamwork helps the unsuspecting developer-cum-project-lead survive and
+      thrive in successfully leading and coordinating their team’s collaborative
+      efforts and integrating the results into working software.
+
+         Thank you to my wife, Maria, for her unending love and support (and for
+      our daughter, Kaeley) and to my parents for their encouragement. Thanks
+      also to my former manager, Arbela, for her encouragement, support, and
+      friendship.
+
+      —Brad Appleton
+         Arlington Heights, Illinois, June 2002
+         brad@bradapp.net
+         http://www.bradapp.net
+
+=== [p. 26] ===
+             Acknowledgments
+
+If you have ever read acknowledgments pages, you know it takes many more
+people than just the authors to produce a book. While I knew this, working
+on this—my ﬁrst book—drove the point home very clearly. I’d like to thank
+our editor, Debbie Lafferty, for her patience and enthusiasm in guiding us
+through the process of writing our ﬁrst book. I also give thanks to Deborah
+English, the copy editor, whose thoroughness and skill helped me express the
+ideas in this book better than I thought possible. I would also like to thank
+some of the other people at Addison-Wesley who made the book possible by
+attending to the large amount of work that happens after the words are writ-
+ten down: Amy Fleischer, our production editor; Karin Hansen, who designed
+the cover; Dede Cummings, who designed the text of the book and was very
+patient with our requests to see variations on her design; Reuben Kantor, the
+compositor; Barbara Ames, the proofreader; Nancy Fulton, the indexer; and
+Chris Guzikowski and Kate Saliba, who handled all things marketing.
+
+   I also thank everyone who provided feedback on the manuscript, including
+Heini Aarela, Hisham Alzanoon, Bruce Angstadt, Stanley Barton, David Bella-
+gio, Phil Brooks, Kyle Brown, Frank Buschmann, Dave Thomas, Bernard Far-
+rell, Linda Fernandez, Jeff Fischer, William Hasling, Kirk Knoernschild, Dmitri
+Lapyguine, McDonald Michael, James Noble, Damon Poole, Linda Rising,
+Alan Shalloway, Eric Shaver, Michael Sheetz, Dave Spring, Marianne Tromp,
+Bob Ventimiglia, Ross Wetmore, and Farrero Xavier Verges.
+
+                                                                    xxv

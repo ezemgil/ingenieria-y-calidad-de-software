@@ -1,0 +1,655 @@
+# FUENTE: U3_Software_como_Producto/U3.1_SCM/PPT_01_SCM.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de Software
+Docentes: Judith Meles- Laura Covaro
+
+Software Configuration
+Management (SCM)
+
+ ▪ (o más allá del Commit, Update)
+
+=== [p. 2] ===
+Software en contexto
+
+                  PERSONAS
+
+=== [p. 3] ===
+¿Cuándo pensamos en Software… en qué pensamos?
+
+       Conjunto de:
+
+        • Programas
+        • Procedimientos
+        • Reglas
+        • Documentación
+        • Datos
+
+=== [p. 4] ===
+El Software
+
+          ▪ Información:
+            ▫ estructurada con propiedades lógicas y funcionales.
+            ▫ creada y mantenida en varias formas y representaciones.
+            ▫ confeccionada para ser procesada por computadora en su estado
+             más desarrollado
+
+4
+
+=== [p. 5] ===
+El software   Requerimientos
+                                     Diseño
+       Enero
+
+Fuente 1 Fuente 2 Fuente 3 Fuente 4 Fuente 5 Fuente 6
+
+              Objeto 2 Objeto 3              Objeto 5
+
+                                                       5
+
+=== [p. 6] ===
+La evolución del software
+
+                    Requerimientos     Enero
+                               Diseño
+
+Fuente 1  Fuente 2  Fuente 3 Fuente 4 Fuente 5 Fuente 6            Requerimientos
+
+          Objeto 2  Objeto 3                  Objeto 5                          Febrero
+
+                                                                              Diseño
+
+                                              Fuente 1   Fuente 2  Fuente 3 Fuente 4 Fuente 5 Fuente 6
+
+                                                         Objeto 2  Objeto 3              Objeto 5       6
+
+=== [p. 7] ===
+Problemas
+
+           Requerimientos
+
+                       Febrero
+
+                      Diseño
+
+Fuente 1 Fuente 2 Fuente 3 Fuente 4 Fuente 5 Fuente 6            Requerimientos
+
+Objeto 2 Objeto 3  Objeto 5                                                   ¿Febrero?
+
+                                                                            Diseño
+
+                                Fuente 1               Fuente 2  Fuente 3  Fuente 4  Fuente 5  Fuente 6
+
+                                                       Objeto 2  Objeto 3            Objeto 5            7
+
+=== [p. 8] ===
+Cambios en el Software
+
+      Tienen su origen en:
+      ❖ Cambios del negocio y nuevos requerimientos
+      ❖ Soporte de cambios de productos asociados
+      ❖ Reorganización de las prioridades de la empresa por crecimiento
+      ❖ Cambios en el presupuesto
+      ❖ Defectos encontrados a corregir
+      ❖ Oportunidades de mejora
+
+=== [p. 9] ===
+SCM como disciplina de soporte
+
+Es una actividad “paragüas”, transversal a todo el
+proyecto, relevante para el producto a lo largo de
+su ciclo de vida.
+
+=== [p. 10] ===
+Disciplinas de soporte del Software
+
+Administración de                      Control de
+Configuración de Software               Calidad
+                                            de
+                           Control de  Producto
+                            Calidad
+                                de
+                            Proceso
+
+                                       Prueba de
+                                        Software
+
+                            Aseguramiento de
+                           Calidad de Software
+
+=== [p. 11] ===
+Un poco de Historia
+
+                     Tiene su origen a mediados
+                     de 1950s, cuando CM (por
+                     Configuration
+                     Management)
+                     originalmente utilizado
+                     para desarrollo de
+                     hardware y control de
+                     producción, fue utilizado en
+                     el desarrollo de software.
+
+=== [p. 12] ===
+Definición
+
+    Una disciplina que aplica dirección y monitoreo administrativo y
+    técnico a: identificar y documentar las características funcionales y
+    técnicas de los ítems de configuración, controlar los cambios de
+    esas características, registrar y reportar los cambios y su estado
+    de implementación y verificar correspondencia con los
+    requerimientos
+
+                                     (ANSI/IEEE 828, 1990)
+
+=== [p. 13] ===
+  ¿Por qué deberíamos gestionar la
+     configuración del software?
+
+ Su propósito es establecer y mantener la integridad de los productos
+                  de software a lo largo de su ciclo de vida.
+
+Involucra para la configuración:
+❖ Identificarla en un momento dado
+❖ Controlar sistemáticamente sus cambios
+❖ Mantener su integridad y origen
+
+=== [p. 14] ===
+Integridad del Producto
+
+    ▪ satisface las necesidades del usuario
+
+    ▪ puede ser fácil y completamente rastreado durante su ciclo de vida
+
+    ▪ satisface criterios de performance
+
+    ▪ cumple con sus expectativas de costo   El software: un blanco móvil
+
+14
+
+=== [p. 15] ===
+Problemas en el manejo de componentes
+
+       ❖ Pérdida de un componente
+       ❖ Pérdida de cambios (el componente que tengo no es el último)
+       ❖ Sincronía fuente - objeto – ejecutable
+       ❖ Regresión de fallas
+       ❖ Doble mantenimiento
+       ❖ Superposición de cambios
+       ❖ Cambios no validados
+
+=== [p. 16] ===
+Algunos                Ítem de Configuración
+Conceptos Clave               Repositorio
+para la Gestión de            Línea Base
+Configuración de
+Software                   Ramas (Branch)
+                    Configuración del Software
+16
+
+=== [p. 17] ===
+    Ítem de Configuración de Software (SCI)
+
+   ✓Documentos de diseño, código fuente, código ejecutable, etc.
+
+       Se llama ítem de configuración (IC) a
+       todos y cada uno de los artefactos que
+       forman parte del producto o del proyecto,
+       que pueden sufrir cambios o necesitan
+       ser compartidos entre los miembros del
+       equipo y sobre los cuales necesitamos
+       conocer su estado y evolución.
+
+17
+
+=== [p. 18] ===
+Algunos ejemplos de Ítems de Configuración
+
+❖ Plan de CM                 ❖ Planes de Iteración
+❖ Propuestas de Cambio       ❖ Estándares de codificación
+❖ Visión                     ❖ Casos de prueba
+❖ Riesgos                    ❖ Código fuente
+❖ Plan de desarrollo         ❖ Gráficos, iconos, ...
+❖ Prototipo de Interfaz      ❖ Instructivo de ensamble
+❖ Guía de Estilo de IHM      ❖ Programa de instalación
+❖ Manual de Usuario          ❖ Documento de despliegue
+❖ Requerimientos             ❖ Lista de Control de entrega
+❖ Plan de Calidad            ❖ Formulario de aceptación
+❖ Arquitectura del Software  ❖ Registro del proyecto
+❖ Plan de Integración
+
+=== [p. 19] ===
+Versión
+
+       ▪ Una versión se define, desde el punto de vista de la evolución,
+            como la forma particular de un artefacto en un instante o
+            contexto dado.
+
+       ▪ El control de versiones se refiere a la evolución de un único ítem
+            de configuración (IC), o de cada IC por separado.
+
+       ▪ La evolución puede representarse gráficamente en forma de
+            grafo.
+
+                                                                           Evolución lineal de un ítem de configuración
+
+=== [p. 20] ===
+Variante
+
+ ❖ Una variante es una versión de un ítem de configuración (o de la
+      configuración) que evoluciona por separado.
+
+ ❖ Las variantes representan configuraciones alternativas.
+ ❖ Un producto de software puede adoptar distintas formas
+
+      (configuraciones) dependiendo del lugar donde se instale.
+ ❖ Por ejemplo, dependiendo de la plataforma (máquina + S.O.) que la
+
+      soporta, o de las funciones opcionales que haya de realizar o no.
+
+                                                                                                     Variante de un ítem de configuración
+
+=== [p. 21] ===
+La Configuración del Software
+
+       Un conjunto de ítems de configuración con su correspondiente
+       versión en un momento determinado
+
+=== [p. 22] ===
+    ¿Qué es un Repositorio?
+
+                             ❖ Un repositorio de información conteniendo
+                                los ítems de configuración (ICs)
+
+                             ❖ Mantiene la historia de cada IC con sus
+                                atributos y relaciones.
+
+                             ❖ Usado para hacer evaluaciones de impacto
+                                de los cambios propuestos.
+
+                             ❖ Pueden ser una o varias bases de datos
+
+22
+
+=== [p. 23] ===
+                                                                                                                                                                 23
+
+Ejemplo de Repositorio…
+
+=== [p. 24] ===
+Funcionamiento del Repositorio
+
+Repositorio de Fuentes   Extracción          A                 A.obj
+                        (Check out)               C                    C.obj
+A  B
+                         Devolución
+C  Secuencia              (Check in)         actualiza
+                                                      constru
+   construcción                tran                      ye
+                                    sfier
+                                          e
+
+                                                                              24
+
+=== [p. 25] ===
+Repositorios Centralizados
+
+                                                           ❖ Un servidor contiene todos los
+                                                               archivos con sus versiones.
+
+                                                           ❖ Los administradores tiene
+                                                               mayor control sobre el
+                                                               repositorio.
+
+                                                           ❖ Falla el servidor y "estamos al
+                                                               horno“.
+
+=== [p. 26] ===
+Repositorios Descentralizados
+
+                                                ❖ Cada cliente tiene una copia
+                                                    exactamente igual del repositorio
+                                                    completo.
+
+                                                ❖ Si un servidor falla sólo es cuestión de
+                                                    “copiar y pegar”.
+
+                                                ❖ Posibilita otros workflows no
+                                                    disponibles en el modelo centralizado.
+
+=== [p. 27] ===
+    Identificación de la Línea Base
+
+❖ Se utilizan etiquetas para “marcar” las baseline
+❖ No confundir con la versión del Producto
+
+=== [p. 28] ===
+Líneas Base
+
+                                      ❖ Una configuración que ha sido revisada
+                                         formalmente y sobre la que se ha llegado a un
+                                         acuerdo
+
+                                      ❖ Sirve como base para desarrollos posteriores
+                                         y puede cambiarse sólo a través de un
+                                         procedimiento formal de control de cambios
+
+                                      ❖ Permiten ir atrás en el tiempo y reproducir el
+                                         entorno de desarrollo en un momento dado
+                                         del proyecto
+
+=== [p. 29] ===
+Baseline (Línea Base)            Febrero   Componente
+                                                  Marzo
+                  Enero  A
+                         B                A
+        A                                 B
+        B                D
+        C                E                D
+        D                                 E
+
+Línea Base                                Cambio
+
+                                                                                 29
+
+=== [p. 30] ===
+Representación de Líneas Base
+
+ Pueden ser:
+ ▪ De especificación (Requerimientos, Diseño)
+ ▪ De productos que han pasado por un control de calidad definido previamente
+
+=== [p. 31] ===
+Evolución de una configuración
+
+=== [p. 32] ===
+Ramas
+
+=== [p. 33] ===
+Creación de ramas
+
+❖ Existe una rama principal (trunk, master)
+❖ Sirven para bifurcar el desarrollo
+❖ Pueden tener razones de creación con semántica
+❖ Permiten la experimentación
+❖ Pueden ser descartadas o integradas
+
+=== [p. 34] ===
+Integración de ramas  ❖ La operación se llama merge
+
+           d          ❖ Lleva los cambios a la rama
+                         principal
+
+                      ❖ Pueden surgir conflictos
+                         (resolvemos con diff)
+
+                      ❖ Todas las ramas deberían
+                         eventualmente integrarse a la
+                         principal o ser descartadas
+
+=== [p. 35] ===
+Definición de Gestión de Configuración de Software
+
+    Una disciplina que aplica dirección y monitoreo administrativo y
+    técnico a: identificar y documentar las características funcionales y
+    técnicas de los ítems de configuración, controlar los cambios de
+    esas características, registrar y reportar los cambios y su estado
+    de implementación y verificar correspondencia con los
+    requerimientos
+
+                                     (ANSI/IEEE 828, 1990)
+
+=== [p. 36] ===
+36
+
+   Actividades Fundamentales de la
+   Gestión de Configuración de Software
+
+                                                  Control de
+                                                   Cambios
+
+Informes de     SCM:        Identificación
+   Estado    Elementos         de Ítems
+             Principales
+
+             Auditorías de
+             Configuración
+
+=== [p. 37] ===
+▪ Identificación de ítems
+   de configuración
+
+=== [p. 38] ===
+Identificación de ítems de configuración
+
+      ❖ Identificación unívoca de cada ítem de configuración
+      ❖ Convenciones y reglas de nombrado
+      ❖ Definición de la Estructura del Repositorio
+      ❖ Ubicación dentro de la estructura del repositorio
+
+=== [p. 39] ===
+Ítems de Configuración para un proyecto de
+desarrollo de software
+
+Producto             Proyecto           Iteración
+
+     • ERS                • Plan de          • Plan de
+     • Arquitectura         Proyecto           Iteración
+     • Código
+     • Manual de          • Cronograma       • Reporte de
+                                               Defectos
+       Usuario
+
+=== [p. 40] ===
+▪ Control de
+  Cambios
+
+=== [p. 41] ===
+Proceso de Control de Cambios
+
+Desarrollo                                     Comité Control
+                                                 de Cambios
+
+            Revisión
+
+                                         A
+                                   Línea Base
+
+Propuesta     Análisis
+de Cambio   de Impacto
+
+                        Revisión   Aceptación
+                        de Partes  o Rechazo
+
+                                               Notificación
+                                                 a Partes
+
+                                                               41
+
+=== [p. 42] ===
+Control de Cambios                                     Necesidad
+                                                            de
+
+                                                        Cambios
+
+❖ Tiene su origen en un                                Generación de Petición    Aspectos Técnicos
+   Requerimiento de Cambio a                                   de cambios        Efectos colaterales
+   uno o varios ítems de                                                         Costos del proyecto
+   configuración que se                                           Evaluación
+   encuentran en una línea base.                                                   Impacto General
+
+❖ Es un Procedimiento formal                           Generación de Petición
+   que involucra diferentes                            de cambios
+   actores y una evaluación del
+   impacto del cambio                                  Decisión CCC
+
+                                  Informar al Cliente  Descripción de cambios    Generación de Orden
+                                                              Limitaciones           de Cambios de
+                                                                                        Ingeniería
+                                                       Criterios de auditoría y
+                                                               de revisión
+
+                                                                                 Ubicar en la cola de
+                                                                                        cambios
+
+                                                       Otras tareas
+                                                         de SCM
+
+=== [p. 43] ===
+El Comité de Control de Cambios
+
+                                                                           Está formado por representantes de
+                                                                           todas las áreas involucradas en el
+                                                                           desarrollo:
+
+                                                                             ❖ Análisis, Diseño
+                                                                             ❖ Implementación
+                                                                             ❖ Testing
+                                                                             ❖ Otros interesados
+
+=== [p. 44] ===
+         ▪ Auditorías de
+             Configuración de
+             Software
+
+44
+
+=== [p. 45] ===
+45
+
+  Auditoría de Gestión de Configuración
+
+Auditoría Funcional de Configuración
+
+                                                                            Auditoría Física de Configuración
+
+Requerimientos  Consistente con       Producto Construido  Consistente con  Documentación
+
+                                            Matriz de
+                                      rastreabilidad de
+                                       requerimientos
+
+=== [p. 46] ===
+Auditorías de Configuración
+
+   ❖ Auditoría física de configuración (PCA)
+       Asegura que lo que está indicado para cada ICS en la línea base o en la
+       actualización se ha alcanzado realmente.
+
+   ❖ Auditoría funcional de configuración (FCA)
+       Evaluación independiente de los productos de software, controlando que
+       la funcionalidad y performance reales de cada ítem de configuración sean
+       consistentes con la especificación de requerimientos.
+
+=== [p. 47] ===
+47
+
+ Auditoría de Gestión de Configuración y V&V
+
+      Sirve a dos procesos básicos: la validación y la verificación
+
+      ❖ Validación: el problema es resuelto de manera apropiada que el usuario obtenga el
+         producto correcto.
+
+      ❖ Verificación: asegura que un producto cumple con los objetivos preestablecidos,
+         definidos en la documentación de líneas base (línea base). Todas la funciones son
+         llevadas a cabo con éxito y los test cases tengan status “ok” o bien consten como
+         “problemas reportados” en la nota de release.
+
+=== [p. 48] ===
+▪ Informes de Estado
+
+=== [p. 49] ===
+Registro e Informe de Estado
+
+     ❖ Se ocupa de mantener los registros de la evolución del sistema.
+     ❖ Maneja mucha información y salidas por lo que se suele
+
+         implementar dentro de procesos automáticos.
+     ❖ Incluye reportes de rastreabilidad de todos los cambios realizados a
+
+         las líneas base durante el ciclo de vida.
+
+=== [p. 50] ===
+Algunas preguntas que podría responder
+
+     ❖ ¿Cuál es el estado del ítem?
+     ❖ ¿Un requerimiento de cambio ha sido aprobado o rechazado por el
+
+         CCB?
+     ❖ ¿Qué versión de ítem implementa un requerimiento de cambio
+
+         aprobado (saber cuál es el componente que contiene la mejora)?
+     ❖ ¿Cuál es la diferencia entre una versión y otra dada?
+
+=== [p. 51] ===
+
+=== [p. 52] ===
+Plan de Gestión de Configuración
+
+ ¡También se planifica! ¿Qué debería incluir el plan?
+ ❖ Reglas de nombrado de los CI
+ ❖ Herramientas a utilizar para SCM
+ ❖ Roles e integrantes del Comité
+ ❖ Procedimiento formal de cambios
+ ❖ Plantillas de formularios
+ ❖ Procesos de Auditoría
+
+=== [p. 53] ===
+▪ Gestión de Configuración
+   de Software en
+   ambientes Ágiles
+
+=== [p. 54] ===
+Recuerdan…
+Manifiesto
+Ágil
+
+=== [p. 55] ===
+SCM en Agile
+
+  ❖ Sirve a los practicantes (equipo de desarrollo) y no viceversa.
+  ❖ Hace seguimiento y coordina el desarrollo en lugar de controlar a
+
+     los desarrolladores.
+  ❖ Responde a los cambios en lugar de tratar de evitarlos.
+  ❖ Esforzarse por ser transparente y "sin fricción", automatizando
+
+     tanto como sea posible.
+  ❖ Coordinación y automatización frecuente y rápida.
+  ❖ Eliminar el desperdicio - no agregar nada más que valor.
+  ❖ Documentación Lean y Trazabilidad.
+  ❖ Feedback continuo y visible sobre calidad, estabilidad e integridad
+
+=== [p. 56] ===
+SCM en Agile, algunos tips….
+
+  ❖ Es responsabilidad de todo el equipo.
+  ❖ Automatizar lo más posible.
+  ❖ Educar al equipo.
+  ❖ Tareas de SCM embebidas en las demás tareas
+
+     requeridas para alcanzar el objetivo del Sprint.
+
+=== [p. 57] ===
+SCM en Agile, para debatir….
+
+  ❖ ¿Qué pasa con el Comité de Control de Cambios?
+  ❖ ¿Qué ítems de configuración podemos tener?
+  ❖ ¿Qué pasa con las auditorías?
+  ❖ ¿Qué pasa con los reportes de estado?
+
+=== [p. 58] ===
+Referencias
+
+                  ▪ Bersoff, E.H., “Elements of Software Configuration Management”,
+                  ▪ IEEE Transactions on Software Engineering, vol 10, nro. 1, enero 1984, pp
+
+                     79-87
+                  ▪ Little Book of Configuration Management – http://www.spmn.com
+                  ▪ SCM & the Agile Manifesto - http://www.scmpatterns.com/agilescm/
+                  ▪ Harness.io - https://harness.io/blog/continuous-verification/blue-green-
+
+                     canary-deployment-strategies/

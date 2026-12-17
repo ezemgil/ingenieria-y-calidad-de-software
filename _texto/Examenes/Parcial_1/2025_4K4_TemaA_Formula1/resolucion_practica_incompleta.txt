@@ -1,0 +1,24 @@
+# FUENTE: Examenes/Parcial_1/2025_4K4_TemaA_Formula1/resolucion_practica_incompleta.docx
+
+MVP
+Hipótesis: Los fanáticos y escuderías de la F1 quieren ver y tener a disposición información detallada de las carreras.
+Software que permita seguir las carreras en directo con información detallada, proporcionando la información detallada y avanzada de la carrera en tiempo real, para poder hacer un seguimiento exhaustivo de la competición.
+Historias de usuario incluídas en el MVP:
+Visualizar información básica de la carrera.
+Visualizar información avanzada de la carrera.
+Recibir notificación de incidente de carrera.
+Recibir notificación de entrada a boxes.
+Considero que estas user stories forman parte del MVP ya que forman parte de la principal funcionalidad de la hipótesis que se busca validar. Se le permitirá al aficionado al deporte tanto la visualización de información detallada en tiempo real (número de la vuelta actual, posiciones, distancia (en tiempo) entre pilotos y los neumáticos en uso), como la información avanzada (diferencia con el líder, tiempo de la última vuelta completada, cantidad de parada en boxes por piloto, tipo de neumático por parada).
+No incluye:
+Notificación sobre condiciones climáticas.
+Integración con redes sociales.
+Visualización de cámaras on board.
+Análisis e informes post-carrera.
+Funciones dedicadas a la escudería.
+Historia de Usuario canónica
+Frase verbal: Registrar escudería.
+Justificación:
+Complejidad:
+Incertidumbre:
+Esfuerzo:
+Total de Story Points (SP): 1

@@ -1,0 +1,76 @@
+# FUENTE: 00_Programa/Cronograma_4K2_2025-2C.xlsx
+=== [xl/worksheets/sheet1.xml] ===
+=== [xl/worksheets/sheet2.xml] ===
+=== [sharedStrings] ===
+Nro. de Semana
+Día
+Fecha
+Tema
+Tipo de Actividad
+Material asociado
+Observaciones
+Martes
+Presentación de la materia. Intro a la Ingeniería de SW
+Clase Magistral Participativa
+User Stories y Estimaciones (TP3)
+Viernes
+Feriado
+Asueto Día de la UTN
+Teórico de Gestión de Software
+Práctico de SCM (TP4)  
+Trabajo Práctico Grupal con Estudio de Casos
+Completar planilla de grupos antes de asistir a clase.
+Requerimientos en ambientes ágiles - User Stories
+User Stories
+TP1
+Asistir a  clase habiendo visto el video teórico/práctico de estimaciones: https://youtu.be/maKkwodDnDY 
+
+Explicar consigna TP6
+Estimaciones ágiles y Gestión de Productos
+User Stories, Estimaciones y MVP (TP2)
+TP2
+Componentes de un Proyectos de SW y Estimaciones tradicionales
+Implementación de User Story (TP6) / User Stories, Estimaciones y MVP
+User Stories, Estimaciones y MVP 
+TP3
+Planificación de release y sprint
+Tienen que asistir a la clase con el tema SCRUM leído
+Dinámica de Scrum (TP7) -Ejercicio de Aplicación
+Evaluación integradora
+TP7
+Asistir a clase con la Guía de Scrum leida y los materiales solicitados en el enunciado del TP
+Clase de Consulta
+Sábado
+Primer Parcial
+Día de San Jerónimo
+Scrum - Planificación de release y sprint (TP8)
+TDD teórico y práctico
+TDD práctico
+TP6
+Testing
+Testing - Caja negra (TP9)
+TP9
+Ver previamente videos de introducción al Testing y Caja Negra
+Parte 1:  Testing Caja Negra Parte 1
+Parte 2: Testing Caja Negra Parte 2
+Filosofía Lean y Kanban
+Testing - Caja negra (TP10)
+Entrega TP 6
+TP10
+Asistir a clase con los materiales necesarios para la consigna
+Métricas en diferentes enfoques 
+Testing - Caja negra (Ejecución)
+TP 11
+Filosofía Lean y Kanban - Ejercicio de Aplicación (TP12)
+TP 13
+Asistir a clase con los materiales requeridos para la consigna
+Segundo Parcial
+Dinámica de Design Thinking (TP14) / Evaluación - Uso de repositorio (TP 5)
+TP14 y TP5
+Trabajo de investigación grupal 1 - Póster Científico: Despliegue de producto. Estrategias para el despliegue de productos.
+
+Dinámica de Retrospectiva (TP13)
+Trabajo de investigación grupal 2 - Charla TED: Framework Cynefin
+Recuperatorios
+Inicio
+Fin

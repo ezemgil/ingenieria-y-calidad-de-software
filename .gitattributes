@@ -1,0 +1,2 @@
+# Mantener LF en el repo y en la copia de trabajo (los archivos se generan con LF)
+* text=auto eol=lf

@@ -1,0 +1,298 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_11_Metricas_en_los_Diferentes_Enfoques.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de Software
+Docentes: Judith Meles – Laura Covaro
+
+                MÉTRICAS DE SOFTWARE EN LOS
+             DIFERENTES ENFOQUES DE GESTIÓN
+
+                                                                                                                                                                                                                                                                                                   1
+
+                                                    Judith Meles
+
+=== [p. 2] ===
+MÉTRICAS DE
+SOFTWARE EN
+EL ENFOQUE
+TRADICIONAL
+
+BASADO EN PROCESOS
+DEFINIDOS
+
+=== [p. 3] ===
+ Métricas de software
+
+    El dominio de las métricas del software se divide en:
+
+         Métricas de proceso.
+         Métricas de proyecto.
+         Métricas de producto.
+
+    Las métricas del proyecto se consolidan para crear métricas
+    de proceso que sean públicas para toda la organización del software. 3
+
+3
+
+=== [p. 4] ===
+ Métricas básicas  Tamaño del producto
+ para un                  Esfuerzo
+ proyecto de
+ software          Tiempo (Calendario)
+                          Defectos
+4
+
+=== [p. 5] ===
+   EL SUEÑO DEL PIBE…
+
+   • Desarrollador                                             • Equipo de Desarrollo
+
+   1.  Esfuerzo                                                1.   Tamaño del producto
+
+   2.  Esfuerzo y duración estimada y actual de una tarea.     2.   Duración estimada y actual entre los
+
+   3.  % de cobertura por el unit test                              hitos más importantes.
+
+   4.  Número y tipo de defectos encontrados en el unit test.  3.   Niveles de staffing actuales y estimados.
+
+                                                               4.   Nro. de tareas planificadas y completadas.
+
+   5.  Número y tipo de defectos encontrados en revisión por        Distribución del esfuerzo
+
+       pares.                                                  5.
+
+                                                               6.   Status de requerimientos.
+
+   • Organización                                              7.   Volatilidad de requerimientos.
+
+   1.  Tiempo Calendario                                       8.   Nro. de defectos encontrados en la
+
+   2.  Performance actual y planificada de esfuerzo.                integración y prueba de sistemas.
+
+   3.  Performance actual y planificada de presupuesto         9.   Nro. de defectos encontrados en peer reviews.
+
+   4.  Precisión de estimaciones en Schedule y esfuerzo        10.  Status de distribución de defectos.
+
+5      Defectos en Release                                     11.  % de test ejecutados
+
+   5.
+
+=== [p. 6] ===
+ MANTÉNGALO SIMPLE…
+
+      Si estás a millas de distancia de tu destino… no tiene sentido medir en milímetros.
+
+      Preguntas:
+
+        ¿Nos da más información que la que tenemos ahora?
+        ¿Es esta información de beneficio práctico?
+        ¿Nos dice lo que queremos saber?
+
+6
+
+=== [p. 7] ===
+ALGO MÁS SOBRE LAS MÉTRICAS…
+
+ Necesidades   Balancear               Calidad
+ Expectativas                         Alcance
+                          Restricciones
+Necesidades
+Expectativas
+
+                          Proceso
+
+=== [p. 8] ===
+MÉTRICAS DE
+SOFTWARE EN
+AMBIENTES
+ÁGILES
+
+PARA PROCESOS EMPÍRICOS
+
+=== [p. 9] ===
+     REGLA DE ORO ÁGIL SOBRE MÉTRICAS
+        La medición es una salida, no una actividad
+
+      Una filosofía minimalista sobre las Métricas:
+
+                Medir la que sea necesario
+
+                              y nada más.
+
+9
+
+=== [p. 10] ===
+                           DOS PRINCIPIOS ÁGILES
+               QUE GUÍAN LA ELECCIÓN DE LAS MÉTRICAS
+
+  “Nuestra mayor prioridad es satisfacer al cliente por medio de
+  entregas tempranas y continuas de software valioso, funcionando."
+
+  “El Software funcionando es la principal medida de progreso."
+
+10
+
+=== [p. 11] ===
+VELOCIDAD
+
+=== [p. 12] ===
+CAPACIDAD
+
+Sprint                   1         2         3         4         5         6         7 Total
+Horas
+Puntos de Historia       240       240       480       480       420       420     480 2760
+
+               600       30        30        45        60        58        52        60  335
+               500
+               400                      Capacidad
+
+                                        480       480                           480
+
+                                                            420       420
+
+300                 240       240
+
+200
+
+100
+
+0
+
+                    1         2         3         4         5         6         7
+
+=== [p. 13] ===
+Running Tested Features (RTF)
+
+                                                                Running Tested Features
+
+          12
+
+          10
+
+          8
+
+Features  6                                                                                                    RTF
+
+          4
+
+          2
+
+          0
+                                                                                                    Iteration
+
+=== [p. 14] ===
+   RESUMIENDO…             Velocidad
+                        Capacidad
+              Métricas
+                Ágiles     RTF
+
+14
+
+=== [p. 15] ===
+MÉTRICAS EN
+KANBAN
+
+PARA PROCESOS EMPÍRICOS CON
+ENFOQUE LEAN
+
+=== [p. 16] ===
+KANBAN: Métricas Clave
+
+  Lead Time = Vista del Cliente
+           Cycle Time = Vista Interna
+
+                                                                                                                                                                                                                     16
+
+=== [p. 17] ===
+KANBAN: MÉTRICAS CLAVE
+
+                  Cycle Time (Tiempo de ciclo)
+
+        Es la métrica que registra el tiempo que sucede entre el inicio y el final
+          del proceso, para un ítem de trabajo dado. Se suele medir en días de
+          trabajo o esfuerzo.
+
+        Medición más mecánica de la capacidad del proceso
+        Ritmo de Terminación
+
+                  Lead Time (Tiempo de entrega)
+
+        Es la métrica que registra el tiempo que sucede entre el momento en el
+           cual se está pidiendo un ítem de trabajo y el momento de su entrega
+           (el final del proceso). Se suele medir en días de trabajo.
+
+        Ritmo de entrega
+
+=== [p. 18] ===
+KANBAN: MÉTRICAS CLAVE
+Touch Time (Tiempo de Tocado)
+
+       El tiempo en el cual un ítem de trabajo fue realmente trabajado (o "tocado") por el
+         equipo.
+
+       Cuántos días hábiles pasó este ítem en columnas de "trabajo en curso", en oposición
+         con columnas de cola / buffer y estado bloqueado o sin trabajo del equipo sobre el
+         mismo.
+
+ Eficiencia del Ciclo de Proceso
+
+    % Eficiencia ciclo proceso = Touch Time / Elapsed Time. 18
+
+=== [p. 19] ===
+                         MÉTRICAS ORIENTADAS A SERVICIO
+
+   Expectativa de nivel de servicio que los clientes esperan
+
+   Capacidad del nivel de servicio al que el sistema puede entregar.
+
+   Acuerdo de nivel de servicio que es acordado con el cliente.
+   Umbral de la adecuación del servicio el nivel por debajo del cual este es
+   inaceptable para el cliente.
+
+19
+
+=== [p. 20] ===
+RESUMIENDO MÉTRICAS EN CADA ENFOQUE
+
+ Tradicionales   Ágiles             Lean
+   Esfuerzo        Velocidad          Lead Time
+   Tiempo          Capacidad          Cycle Time
+   Costos          Running Tested     Touch Time
+   Defectos          Features          Eficiencia Proceso
+
+                                                             20
+
+=== [p. 21] ===
+¿Y PARA EL PRODUCTO SOFTWARE, QUÉ MÉTRICAS ?
+
+             Métricas para  TAMAÑO        Líneas de   Casos de Uso
+               Producto     DEFECTOS       código
+                                                         Features
+21                                    Requerimientos
+                                                          Clases
+                                         Cobertura      Puntos de
+                                                         Historia
+                                       Defectos por
+                                         severidad
+
+                                        Densidad de
+                                          defectos
+
+=== [p. 22] ===
+   PARA PENSAR…
+
+       Compara herramientas para
+          entender no para juzgar.
+
+       ¿Cuál es mejor?
+
+22 22
+
+=== [p. 23] ===
+GRACIAS POR
+SU ATENCIÓN
+
+DUDAS, PREGUNTAS,
+CONSULTAS?????

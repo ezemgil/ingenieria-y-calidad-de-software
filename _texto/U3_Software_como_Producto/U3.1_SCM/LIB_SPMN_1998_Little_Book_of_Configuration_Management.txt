@@ -1,0 +1,976 @@
+# FUENTE: U3_Software_como_Producto/U3.1_SCM/LIB_SPMN_1998_Little_Book_of_Configuration_Management.pdf
+
+=== [p. 1] ===
+                     AIRLIE                                                                                LITTLE BOOK
+
+                                                                                       SOFTWARE COUNCIL             OF
+
+For additional information please contact the                                                            CONFIGURATION
+    Software Program Managers Network                                                                      MANAGEMENT
+     (703) 521-5231 • Fax (703) 521-2603
+              E-Mail: spmn@aol.com                                                                       NOVEMBER 1998
+              http://www.spmn.com
+
+=== [p. 2] ===
+            THE AIRLIE SOFTWARE COUNCIL                        This guidebook is one in a series of guidebooks
+                                                               published by the Software Program Managers Network
+This publication was prepared for the                          (SPMN). Our purpose is to identify best management
+Software Program Managers Network                              and technical practices for software development and
+4600 North Fairfax Drive, Suite 302                            maintenance from the commercial software sector and to
+Arlington, VA 22203                                            convey these practices to busy program managers and
+                                                               practitioners. Our goal is to improve the bottom-line
+The ideas and findings in this publication should not be       drivers of software development and maintenance—cost,
+construed as an official DoD position. It is published in the  productivity, schedule, quality, predictability, and user
+interest of scientific and technical information exchange.     satisfaction.
+
+Norm Brown                                                     The Airlie Software Council was convened by a
+Director, Software Program Managers Network                    Department of the Navy contractor in 1994 as a focus
+Copyright © 1998 by Computers & Concepts Associates            group of software industry gurus supporting the SPMN
+This work was created by Computers & Concepts Associates,      and its challenge of improving software across the many
+a division of Integrated Computer Engineering, Inc., in the    large-scale, software-intensive systems within the Army,
+performance of Federal Systems Integration and                 Navy, Marine Corps, and Air Force. Council members
+Management Center (FEDSIM) Contract Number                     have identified principal best practices that are essential
+GSOOT98AJD0047 for the operation of the Software               to managing large-scale software development and
+Program Managers Network (SPMN).                               maintenance projects. The Council, which meets
+                                                               quarterly in Airlie,Virginia, is comprised of some 20 of
+                                                               the nation’s leading software experts. These little
+                                                               guidebooks are written, reviewed, generally approved
+                                                               and, if needed, updated by Council members through the
+                                                               intermediary of the contractor. Your suggestions
+                                                               regarding this guidebook, or others that you think should
+                                                               exist, would be much appreciated.
+
+                                                                                                                                            i
+
+=== [p. 3] ===
+THE PURPOSE OF    A project’s success is highly dependent on effective
+THIS LITTLE BOOK  Configuration Management (CM). CM becomes essential
+                  as the size of the software increases. CM is necessary to
+                  enable a large team to work together in a stable
+                  environment, yet still have the flexibility that’s needed to
+                  do creative work. All too often, CM is viewed only as a
+                  costly and time-consuming effort to be either ignored or
+                  thrown together at the last minute. However, not doing
+                  CM guarantees a project will be plagued by chaos, errors,
+                  permanent damage, low productivity, and unmanageable
+                  software evolution.
+
+                  CM can be defined as stabilizing the evolution of software
+                  products at key points and then controlling change. The
+                  project that implements good CM can reap enormous
+                  benefits. CM can actually enhance productivity by
+                  substantially reducing the largest consumer of labor—
+                  rework. CM enables visibility into the status of fixing
+                  problems and implementing changes. That’s all essential
+                  information for better forecasting those ever slippery
+                  release dates.
+
+                  There are numerous industry and military standards (i.e.,
+                  MIL-STD-973 or MIL-STD-2549) that can be referenced as
+                  guides for establishing an effective and efficient CM
+                  process. These standards should be examined and tailored
+                  to the project’s specific requirements. Instituting CM best
+                  practices is essential to the successful development and
+                  maintenance of a software product. The principles and
+                  guidelines described in this guidebook will assist you in
+                  developing a solid Configuration Management program.
+
+                                            Norm Brown
+                                            Executive Director
+
+                                                                                                  1
+
+=== [p. 4] ===
+                   INTRODUCTION                                              THE CM PROCESS
+
+Configuration Management is the means by which the         The fundamental purpose of Configuration Management
+content, change, or status of shared information within    (CM) is to establish and maintain the integrity and control
+a project is managed and controlled. A project’s success   of software products throughout a project’s life cycle.
+is highly dependent on good CM, and the way CM is          This includes products such as performance requirements,
+performed can make or break a project. By following        functional and physical attributes, and design and
+the straightforward guidelines and disciplines in this     operation information. CM is a discipline applying both
+book, establishing good CM processes and procedures        technical and administrative direction for the control of
+early in your project, and getting buy-in from all         change and integrity of the product data and
+affected parties, you will put your project firmly on the  documentation. CM involves identifying the configuration
+road to success.                                           of the software (i.e., software work products) at given
+                                                           points in time, systematically controlling changes to the
+    Michael W. Evans                                       configuration, and maintaining the integrity and
+    President, Integrated Computer Engineering, Inc.       traceability of the configuration throughout the project’s
+                                                           life cycle.
+    Jeannine Gathmann-Hobbs                                The Software Configuration Management process is
+    Manager, Configuration Management                      comprised of the following integrated activities:
+    Lockheed Martin Corporation                            • Configuration identification of artifacts/work products
+
+                                                              used or developed by a project
+                                                           • Configuration change control of information, including
+
+                                                              the impact of changes to organizations, management
+                                                              practices, schedules, budgets, technical or assurance
+                                                              activities, testing or retest requirements, or
+                                                              project status
+                                                           • Status accounting of artifacts/work products used in the
+                                                              development, release, and maintenance of a project
+                                                           • Configuration reviews and audits that assess the status
+                                                              and acceptability of products controlled or released
+                                                              by CM
+
+                                                                                                                                          3
+
+=== [p. 5] ===
+                            THE CM PROCESS                                                                           CM BASICS
+                                   (cont.)
+                                                                                              Configuration Management is the basic project control
+• Project delivery and release management procedures,                                         mechanism that establishes and maintains the integrity
+   and the capability to monitor the status of project                                        of software products through the project’s life cycle.
+   information                                                                                CM provides:
+
+• Establishment of a Software Development Library                                             • Configuration Identification—The ability to
+   (SDL) and maintaining the integrity of the work                                               identify what information has been approved for
+   products placed under CM control to ensure                                                    concurrent use in the project, who owns the
+   repeatability of the products and baselines                                                   information, how the information was approved for
+                                                                                                 CM control, and the latest approved release.
+                           Specification,       Change Control
+                         Design, Drawing,   Procedures, including                             • Configuration Control—The configuration control
+                       Test Documentation,  Verification of Change                               process and procedures designating the level of
+                        and Data Revisions                                                       control through which each work product must pass
+                                                Implementation                                   (for example, author control, project-level control,
+                                                                                                 acquirer control); identifying the persons or groups
+                            Change                   Change Control                              with authority to authorize changes and to make
+                            Criteria                    and Review                               changes at each level (for example, the
+                                                                                                 programmer/analyst, the software lead, the project
+                                                      Organizations                              manager, the acquirer); and the steps to be followed
+                                                                                                 to obtain required authorization for changes, to
+                 Product              Configuration           Product                            process change requests, to track changes, to
+               Description                Change          Configuration                          distribute changes, and to maintain past versions.
+                                          Control                                                Change control provides the mechanism to build
+                 Records                                     Identifiers                         software systems for tests that have a known
+                                                     (names and numbers)                         configuration and can be exactly reproduced.
+Change                                                                    Identification of
+ Status                                                                         Product       • Status Accounting—Formalized recording and
+Records                                                                                          reporting of the established configuration
+                                                                             Acceptance          documents, the status of proposed changes, and the
+                                                                           Requirements          status of the implementation of approved changes.
+                                                                                                 Status record information provides an accessible and
+Configuration              Status     Major Elements of  Configuration        Identification
+ Verification          Accounting        Configuration         Item             of Changes                                                                                 5
+    Records                              Management                            to Data Items
+                                                         Identification
+                                                                              Baselines
+          Files of
+Change Authorizations                                                     Specifications
+                                                                          and Drawings
+     and Approvals
+
+                                      Configuration                 Data Release
+                                           Audits                   Identification
+                                                                    Requirements
+
+                           Formal         Physical     Functional
+                       Qualification  Configuration  Configuration
+
+                          Reviews          Audits         Audits
+
+Figure 1. Major Elements of Configuration Management
+
+=== [p. 6] ===
+                       CM BASICS                                                       WHY CM
+
+                         (cont.)                                                    IS ESSENTIAL
+
+   current record of the status of each controlled piece      CM is essential to program and software project success
+   of information that is planned to be used, the content     for the following reasons:
+   of each release from CM, and who has checked out           1. CM is the means by which shared information (whether
+   or is working on a piece of information that the test
+   organization plans on accessing                               it is produced, used by, or released from a software
+   through CM.                                                   development or support activity) is controlled and
+                                                                 maintained.
+• Reviews and Audits—Frequent evaluation of the               2. CM methods provide a means to identify, track, and
+   content, baseline integrity, and release integrity of all     control system development from the inception of the
+   controlled products to ensure they conform to their           concept for the system until it is replaced or retired.
+   configuration documents.                                   3. Management of baselines and engineering products
+                                                                 through CM provides a sustained control of the
+Information to be controlled includes software and its           information as the engineering functions work their
+associated documentation; interface requirements and             way through the process.
+documentation; engineering artifacts resulting from the       4. CM provides visibility into project control change
+methods and tools used by the project; trade studies             indicators, including CM churn per month, requirements
+and user requirements, needs, and expectations;                  change per month, and number of defects that are open
+management plans; information and reports; project               and closed.
+tools and users’ manuals; project records and history;        Application of CM to a project environment provides the
+test plans, procedures, cases, scenarios, and data; and       discipline needed to ensure that the system operational
+test tools (anything concurrently used across project         concept is consistent with the capability that results.
+organizations or approved for sharing).                       CM also provides constant control over changes to
+                                                              managed information. An engineer made the comment:
+                                                              “Why is this necessary? After all, as an engineer,
+                                                              aren’t I most qualified to know how to fix a
+                                                              problem? I’ve got schedules and technical
+                                                              obligations to meet. I do not have the time to deal
+                                                              with this bureaucratic delay. I’ve got important
+
+                                                                                                                                           7
+
+=== [p. 7] ===
+                      WHY CM IS                                            PRIMARY CM ACTIVITIES
+
+                  ESSENTIAL (cont.)                          CM applies technical and administrative direction and
+                                                             surveillance to:
+work to do. The change is just five lines of code            • Identify and document the functional and physical
+that I can patch. If I just change this interface
+slightly, the program will run twice as fast.”                  characteristics of a system, software, hardware, or
+                                                                operational component so that these relationships
+This represents the frustration of dedicated engineers          may be managed, maintained, controlled, and assured
+forced to slow down because of a requirement to have         • Control changes to those characteristics
+proposed changes approved before they may be                 • Record and report the status of proposed changes,
+implemented. However, this discipline is essential if the       and the status of the implementation of approved
+integrity of the project environment is to be retained.         changes
+The individual engineer cannot know the impact on            • Disseminate baseline information to the project
+testing, documentation, or agreed-to user and support           personnel, and establish and maintain a status
+interfaces that may be experienced if that change is            accounting and reporting system that records the
+applied to an operational configuration. The software           baseline, authorized changes to the baseline, and
+engineer cannot anticipate the system impacts of just           verification of changes incorporated into the
+slightly changing an interface or the operational               documentation and/or product
+implications of a system failure caused by a patch that      • Review and audit the CM process to assure the
+is incomplete or which has not followed established             process and the adequacy of control
+quality assurance procedures. Although appearing to be       • Establish a specific hierarchy of information for both
+a burden, change control is the key discipline that ties        nondeliverables and deliverables
+the project together as information is modified to           • Establish CM metrics, and trend and alert indicators
+reflect project realities. This can be summarized as:           to support quality evolution of the software product
+
+The Fundamental Law of Configuration Management                                                                                           9
+
+Configuration Management is the foundation of a software
+project. Without it, no matter how talented the staff, how
+large the budget, how robust the development and test
+processes, or how technically superior the development
+tools, project discipline will collapse and success will be
+left to chance. Do Configuration Management right, or
+forget about improving your development process.
+
+=== [p. 8] ===
+                   SETTING UP CM                                     configuration identifiers associated with each
+                                                                     artifact/work product
+Setting up CM requires an orderly planned sequence of
+activities and tasks. The following are key elements to         • Status of proposed engineering changes from
+establishing a successful CM program:                                initiation to implementation
+
+   1. Plan and document the software CM                         • Traceability of changes for baselined
+       requirements, activities, and responsibilities.               documentation for each CI
+
+   2. Establish a generic software development process          • Effectivity and installation status of
+       and identify points at which quality gates will               configuration changes to all CIs at all locations
+       assess product integrity. Provide uniform format
+       and content of engineering information,                  • Defect identification and reporting from the
+       documentation, and review requirements.                       CM problem reporting/corrective action
+                                                                     system
+   3. Survey and select tools that can, without major
+       modification, support the needs of the software          • Methods of access to information in
+       process.                                                      configuration status accounting systems and
+                                                                     frequency of reporting and distribution,
+   4. Establish the configuration identification scheme              including real-time, on-line access by all team
+       to be used for all software work products placed              members
+       under configuration control. Configuration
+       identification activities include the determination  6. Provide a framework for assessing the integrity of
+       of the product structure, selection of                   the development process and sharing
+       Configuration Items (CIs), documenting the CIs,          information, and establish a means to integrate,
+       and allocating identification characters or              qualify, and accept diverse components of a
+       numbers to the CIs and their documents.                  system.
+
+   5. Document and implement a method for                   7. Provide discrete points at which the schedule,
+       collecting, recording, processing, and maintaining       budget, and quality of development may be
+       data necessary to provide configuration status           evaluated. These are key items integral to the
+       accounting information. The process or                   Project Control Panel.
+       procedure should include:
+       • Identification of current approved                 8. Establish and implement configuration control
+            configuration documentation and                     procedures, designating: the level of control each
+
+                                                                                                                                     11
+
+=== [p. 9] ===
+             SETTING UP CM                                     resolution is achieved, status is tracked, and
+                                                               records of the problems are maintained for the
+                   (cont.)                                     life of the project.
+
+work product must pass through; those with                • Establish a Change Control Board/Engineering
+authority to authorize or make changes at each                 Review Board with the authority for managing
+level; and the steps to be followed to obtain                  the project’s software baselines. Products from
+authorization for changes, to process change                   the SDL are created, and their release is
+requests, to track changes, to distribute changes,             controlled through the CCB/ERB according to a
+and to maintain past versions. Change control                  documented procedure.
+activities should be documented and be used to:
+                                                          • Document the procedure/process, including
+• Establish a Software Development Library                     roles and responsibilities, to be followed to
+    (SDL) and change control process to establish              request authorization for changes, process
+    baselines and to maintain the integrity and                change requests, track changes, distribute
+    traceability of the configuration.                         changes, and maintain past versions. Changes
+                                                               that affect an entity already under configuration
+• Manage program baselines and ensure proper                   control will be proposed to the affected
+    authorization of changes to those items                    organizations (i.e., customer/subcontractor) in
+    selected for both internal and formal release              accordance with contractually established
+    from the SDL.                                              forms and procedures, as applicable.
+
+• Release and submit configuration                    9. Establish and document the configuration
+    documentation in relation to program events           identification scheme to be used
+    (i.e., technical reviews and design reviews).         for all artifacts/work products placed under
+                                                          configuration control. The identification scheme
+• Establish internal development configuration            should include the following types of items to
+    and contractual baselines.                            identify artifacts/work products:
+
+• Establish implementation and timing of                  • Both developmental and formal configuration
+    internal and customer configuration control.               baselines, including documents, SDLs, and
+                                                               corrective action process. The identification
+• Define the roles and responsibilities of the
+    configuration control boards.                                                                                              13
+
+• Establish a problem reporting/change control
+    process that is closed-looped to ensure that all
+    detected problems are reported and entered
+    into the system, action is initiated on them,
+
+=== [p. 10] ===
+              SETTING UP CM                            10. Through configuration auditing, establish and
+                                                           document the plans and procedures for
+                    (cont.)                                periodically auditing and evaluating the software
+                                                           products. In addition to specific audit
+    scheme will be at the level at which entities          requirements, a configuration evaluation/audit
+    such as computer files, electronic media,              should be conducted to determine:
+    documents, software units, Configuration Items         • If the quality of the product meets both
+    (CIs) will actually be controlled.                          functional and physical requirements
+                                                           • If the work products are stored in a controlled
+• Configuration identification activities, including            library corresponding to the CM records
+    determining the product structure, selecting           • If the work products and baseline CIs are
+    CIs, documenting the CIs, and allocating                    complete and available with respect to the
+    identification characters or numbers to the CIs             status of the work products and approved
+    and their documents. The selection of work                  modifications from which they are built
+    products placed under CM includes the
+    software products that are delivered to the        11. Establish and implement procedures for the
+    customer (for example, the code/build scripts,         packaging, storage, handling, backup,
+    software requirements, software design, and            restore/recovery, and delivery of deliverable
+    software test procedures and documents) and            software products.
+    the items that are identified with or required to
+    create these software products (for example,       12. Establish sound subcontractor monitoring and
+    the compiler, vendor-supplied/government-              auditing. Identification and re-creatability of
+    furnished information, and so on).                     artifacts or work products are required prior to
+                                                           acceptance from subcontractors.
+• Configuration identifiers, including document
+    numbers and software identifiers for both                                                                                   15
+    software and firmware. The identification
+    scheme should include the version/revision/
+    release status of each entity.
+
+=== [p. 11] ===
+                  BEST PRACTICE #1                        In many instances, catastrophic engineering problems
+                                                          occur because of inadequate information management
+Best Practice #1: Make Configuration Management           and control—the problem solved by CM. The CM
+Everyone’s Job                                            disciplines are prime risk reducers in a project
+From the inception of the project, create an              environment. CM is vital to the success of any software
+environment where adherence to the established            effort.
+CM process is the only acceptable way of doing
+business.                                                                                                                             17
+
+Software engineering applications must be developed
+and maintained in an environment that enables
+communication and ensures a smooth, controlled flow
+of information and insight to development changes that
+affect the product. Many different organizations, often
+distributed across rooms, buildings, sites, or even
+continents, must work together to satisfy a requirement
+within a predetermined cost and schedule.
+Experimentation, rework due to poor control of
+information, and uncontrolled change cannot be
+allowed if the project is to succeed.
+
+Symptoms of inadequate CM are not always obvious;
+they are often difficult to address and easy to
+misdiagnose. Problems such as nontraceability, inability
+to re-create a software product, interfaces and
+operational requirements that are poorly satisfied, or
+components that will not integrate because of interface
+inconsistencies are often blamed on technical rather
+than information management problems.
+
+=== [p. 12] ===
+                  BEST PRACTICE #2                         At the lowest level of the software engineering
+                                                           planning process, the requirements for software CM
+Best Practice #2: Create an Environment and                and specific procedures for managing and controlling
+Engineering Process That Enables Configuration             the process are documented. The CM planning and
+Management                                                 process should be defined during the first stages of a
+Make every aspect of your development process              proposal effort. This relationship is critical to the
+help your people adhere to the CM discipline.              success of the software project and the quality of the
+Define the engineering/CM process first, and               products that are produced. If software is produced in
+refine the process as necessary throughout the             a program environment that is unclear, inconsistent, or
+project’s life cycle. Find those areas that cause          ineffective, the quality of the software will be
+developers and testers difficulty in maintaining           questionable despite the rigor of the software
+CM, and make changes.                                      development and the effectiveness of the software
+                                                           engineering process.
+In examining the software development environment,
+the task is not simply to find ways to make it easier for                                                                              19
+software engineers to design and write code or testers
+to run tests. It is to apply the right controls at each
+phase of the development, so that baseline control is
+maintained and change control is airtight.
+
+The CM planning structure should define an integrated
+CM environment. The software CM planning activities
+are hierarchical; requirements branch downward from a
+set of system development and control requirements.
+From these requirements, a software engineering
+structure is defined that satisfies the program goals and
+objectives and is consistent with system program
+constraints, limitations, and essential program
+relationships.
+
+=== [p. 13] ===
+                  BEST PRACTICE #3                                      BEST PRACTICE #4
+
+Best Practice #3: Define and Document the             Best Practice #4: The CM Staffing Should Consist of
+CM/Engineering Process, Then Select the Tool Set      Individuals with Technical Expertise to Support the
+(Automation) to Support the Process.                  Development and Maintenance of the Product.
+CM and engineering must define the process,           When staffing the CM area, be sure the
+then the tools must be selected to support it.        individuals have the technical expertise to
+The tool set, including the automated and manual      develop and implement sound processes and
+components, must produce the products needed for      procedures.
+baseline and change control, and auditing, without    CM should be staffed with technically skilled individuals
+off-line work. The engineering CM and organizations   who can develop methodologies for control, re-creation
+must use the output of the CM tool set and must not   and release of models, product build/compile
+require re-entering or manipulating data to perform   structures, subcontractor monitoring and managing, and
+required management activities. If the tool set       authoring of CM-related documentation (including, CM
+cannot support this, the project will quickly become  Plan, Software Product Specifications, Software Version
+buried in data.                                       Description (SVD) information, and so on.)
+                                                      Be cautious when evaluating the staffing required to
+                                                      administer the CM system. While a mature system
+                                                      doesn’t require a large staff, the project should not cut
+                                                      CM staff simply because things appear to be going well.
+                                                      The CM process must be institutionalized, not just
+                                                      written down. The tool set must be complete, in use,
+                                                      and no longer in need of constant maintenance. Several
+                                                      milestones—major deliveries to system integration,
+                                                      large test events, or audits—all become successful when
+                                                      supported by a fully utilized and reliable CM process.
+
+                                                                                                                                  21
+
+=== [p. 14] ===
+                  BEST PRACTICE #5                           • Interface Management—Describes the procedures
+                                                                for identification of interface requirements,
+Best Practice #5: The CM Plan and Procedures Need               establishment of both internal and external interface
+to Be Developed and Documented in the Same Way a                agreement processes and procedures, and how the
+Software Development Plan Is Created at the Initial             project will participate in the interface control
+Stages of a Project.                                            working groups.
+CM planning begins during the initial stages of a
+project. Staffing, budget, schedule, process, and            • Status Accounting—Sets down how and when
+procedures should be planned and included in                    status accounting information will be recorded and
+the overall project’s strategy.                                 released for the project. Information contained in
+The following are items to be included in a CM Plan:            status accounting includes the current release of
+• Introduction—Sets down the purpose, scope, and                work products and status of change.
+
+   applicability of the CM Plan to the overall project.      • Configuration Audits—Describes the plans and
+• Organization—Describes the relationship and                   procedures for performing audits and verification of a
+                                                                product.
+   integration of CM with all organizations on the
+   project (including, Quality, Engineering, Customer,       • Subcontractor Management—Describes the
+   Management, and so on.)                                      process and procedures to be used to ensure the
+• Project Phases and Milestones—Describes the                   subcontractors’ compliance with project
+   evolution of the project with regard to CM and the           requirements.
+   establishment of both developmental and formal
+   baselines.                                                                                                                            23
+• Configuration Identification—Discusses the
+   selection of artifacts or work products, configuration
+   identifiers, establishment of the project libraries, and
+   naming or numbering conventions.
+
+=== [p. 15] ===
+                        CM RULES                         RULE 9: It is essential that CM be continually aware of
+                                                         the exact status of products under control, the
+RULE 1: CM must manage the ownership of                  relationships between these products, problems, and
+information and bring work products under control        open issues, and who is using the products.
+in a timely manner.                                      RULE 10: The worst way to establish a CM system is to
+RULE 2: Early identification and change control of       purchase a tool set and then devise a process to fit the
+artifacts and work products is integral to a project.    tools. Establish the CM process that fits your project and
+RULE 3: The change management process must be            culture, then find a tool set that supports that process.
+simple, consistent with the culture and requirements of  COROLLARY 1: Artifacts used for evaluating CM
+the project, and supported by the methods and tools of   effectiveness must be products of the system. If the CM
+the project.                                             tool set (manual, automated, or some combination of
+RULE 4: The actions, roles, and responsibilities of the  both) does not produce the records necessary to verify
+Engineering Review Board (ERB) and the Change            CM integrity, the tool set is flawed.
+Control Board (CCB) should be documented.                COROLLARY 2: Only the most trivial development can
+RULE 5: Change control must be a primary focus of        survive without automated tools.
+the program and must be integrated into the culture of   COROLLARY 3: A mature, stable CM system (process,
+the project.                                             procedures, and supporting tool set) does not require an
+RULE 6: All information that is placed under CM          army to administer it. A few good staff members should
+control or promoted in the CM hierarchy must be          be able to run any development.
+promoted based on successful completion of a
+quality gate.                                                                                                                        25
+RULE 7: All proposed changes to CM-controlled
+products should be properly classified.
+RULE 8: All CM library structures or releases from the
+CM library must be recorded in a Software Version
+Description (SVD) document or comparable document.
+
+=== [p. 16] ===
+                                            RULE 1
+
+RULE 1: CM Must Manage the Ownership of                                                            For CM to work efficiently and effectively, clear
+Information and Bring Work Products under                                                          responsibility for information ownership must be
+Control in a Timely Manner.                                                                        defined upon the level of maturity and timing of control
+                                                                                                   as defined in the project’s CM Plan. The assignment of
+One critical aspect for control of work products is the                                            this responsibility should be used to partition the control
+proper timing for when they enter into CM. The timing                                              of information. An example of how ownership is defined
+for entering into CM should be synchronized with the                                               is shown in the figure below:
+project phases. The following table provides an
+example of the types of project phases, including the                                                             CM Workspace
+input, output, and resulting type of baseline.
+
+REVIEW/AUDIT     INPUT                          OUTPUT                         RESULTS/BASELINE
+                                                                               Functional
+System           Updated System Specification   Final System Specifications    Baseline
+Requirements
+Review           Preliminary performance        Traceability of system         Allocated Baseline
+                 budget allocations             requirements
+                                                                               Preliminary
+                                                Performance/error budgets      Product Baseline
+                                                                               or Detail Design
+System Design    Software Requirements          SRSs/IRSs update               Baseline            Engineering   Baselined Data           Baselined Data               Customer–
+Review (SDR)     Specifications (SRSs)                                                             Workspace    ERB/CCB–approved updates  Status Accounting            Controlled
+or Preliminary                                  Update of requirements         System                                                                                  Workspace
+Design Review    Interface Requirement          traceability to SRSs/IRSs and  Performance Test
+(PDR)            Specifications (IRSs)          Software Development           Baselinet           Change
+                                                Description budgets                                         Authoriz
+                 SRSs/IRSs traceability                                        Product Baseline                        ation  Change
+                                                                                                                              Control     Controlled
+Critical Design  Detailed design                Detailed design updates                                                                     Project
+Review (CDR)     Detailed interface design      Updated interface definitions                                                                Area
+                 Test procedures                Updated traceability
+                 CI test plan
+                                                                                                                                                       Baselined Data
+Test Readiness   Establishment of               Detailed design approval to                        Problem Reports                        e
+Review           configuration baseline, test   start testing                                       (from any and
+(TRR)/Site       documentation adequacy,                                                                all users)                      sur
+Acceptance       compatibility with             Baselined software and test                                                          Clo
+Test             requirements, demonstration    equipment                                                                          m
+                 of performance in relation to                                                                                  ble
+                 system requirements            Traceability of tests to                                                      Pro
+                                                requirements
+                                                                                                                                              Test
+                                                                                                                                          Workspace
+
+Configuration Verification of all CIs against Configuration Controller
+
+Audit            system documentation           Product Baseline
+
+Figure 2. Milestone and Baseline Timing                                                            Figure 3. Configuration Control Flow 27
+
+=== [p. 17] ===
+                          RULE 1                         • Controlled Project Area
+
+                          (cont.)                           - Holds all information or documentation that has
+                                                                been accepted for release inside the program but
+Configuration Control of Information                            has not yet been accepted by the customer or
+• Engineering Workspace                                         owner of the information at a higher-level life cycle
+                                                                for inclusion in a baseline
+   - Holds all information that is under development
+       or being changed, that has not been approved for     - Includes information approved for internal release
+       program use or release                                   through passing of a quality gate
+
+   - The information may be changed by the                  - Requires that the program establish a process for
+       individual responsible for the product as the            CM of evolving information that is shared within
+       approving agent                                          the project by different organizations
+
+   - The content is controlled by the individual            - This information cannot be updated unless the
+       responsible for the information                          change is authorized by an established project
+                                                                board
+   - Workspace is owned by the engineer doing the
+       work                                                 - Project area is owned by CM, with read-only
+                                                                privileges to all other organizations
+• CM Workspace
+   - Stages of documentation and software re-creating    • Test Area
+       (compiling) and releases
+   - Holds tools and files used by the project, or          - Holds all test documentation and versions of
+       needed to build or control project information           software released for test from CM
+       and/or deliverables
+       - Project plans, procedures, and reports                 - Test scenarios, data, and results
+       - Schedules, budgets, and CM records
+       - Audit trails, records, and lessons-learned             - Test configurations
+            information essential for certification,
+            approval, or acceptance                             - Test cases
+   - Workspace is owned by CM, with read-only
+       privileges to all other organizations                    - Software configurations under test and
+                                                                     configuration documentation
+
+                                                                - Special test data, records, and audit trails
+
+                                                            - Test area is owned by test manager
+                                                                                                                                     29
+
+=== [p. 18] ===
+                         RULE 1                                                  RULE 2
+                         (cont.)
+                                                       RULE 2: Early Identification and Change Control
+• Customer-Controlled Workspace                        of Artifacts and Work Products Is Integral to a
+   - Holds all customer-approved baselined and         Project.
+       approved information                            The project needs to fully identify and control changes
+       - Functional                                    to all work products required to re-create and maintain
+       - Allocated                                     the software product. Work products encompass more
+       - Product                                       than just deliverables. All support tools, test drivers,
+       - Records and reports                           Commercial Off-the-Shelf (COTS), and development
+       - Other approved or delivered information       environment items should be considered. The following
+   - This area cannot be updated unless the change is  provides a list of the types of artifacts and work
+       authorized by the customer                      products to consider:
+   - Workspace is owned by the customer                • Plans
+
+                                                          - Systems Engineering Management Plan
+                                                          - Software Development Plan
+                                                          - Software Standards and Procedures Manual
+                                                          - Software Configuration Management Plan
+                                                       • System Specification
+                                                       • Software Requirements Specification
+                                                          - Graphical analysis modes
+                                                          - Process specification
+                                                          - Interface specification
+                                                          - Prototype(s)
+                                                          - Mathematical specification
+
+                                                                                                                                   31
+
+=== [p. 19] ===
+                         RULE 2                        • Database Description
+                         (cont.)                          - Schema and file structure
+                                                          - Initial content
+• Design Specification
+   - Data design description                           • Software Description Document/Version Description
+   - Architectural design description                     Document
+   - Module design description                            - Compile and build instructions
+   - Interface design description                         - Compiler(s) or network environment
+   - Software design folder
+   - Objects description (object-oriented)             • COTS products
+                                                          - Compilers
+• Source Code                                             - Computer-Aided Software Engineering (CASE)
+   - Source code                                              products
+   - Build scripts                                        - Models
+   - Source code listings                                 - Simulation software
+   - Executable programs
+   - Module executable code                                                                                                        33
+   - Linked modules
+   - Legacy code (i.e., COTS, Government-Furnished
+       Information (GFI), Non-Development Item (NDI),
+       and so forth)
+
+• Operation and Installation Manuals
+• Test Specification
+
+   - Test plan and procedure
+   - Test cases and recorded results
+
+=== [p. 20] ===
+                         RULE 3                            • Every suspected or observed problem or program
+                                                              issue, no matter how small, must be processed
+RULE 3: The Change Management Process Must                    through the problem reporting/corrective action
+Be Simple, Consistent with the Culture and                    system.
+Requirements of the Project, and Supported by
+the Methods and Tools of the Project.                      • All trace information between project
+• The process starts with a program stakeholder,              documentation, deliverable documentation and
+                                                              engineering artifacts, and test cases and the
+   engineer, user, or any other individual identifying,       information being tested must be CM-controlled
+   documenting, and prioritizing a problem and then           information that has been approved through a quality
+   assessing, if possible, the impact of the problem and      gate.
+   the recommended correction, cost, and schedule
+   impact of the change, essential resources to correct,   • The proposed Software Problem Report (SPR) is
+   and the effects if not corrected.                          reviewed by the submitters’ or proper Engineering
+                                                              Review Board/Change Control Board (ERB/CCB) and
+• The CM process must be adapted to, and be                   is either sent back for revision or approved for
+   consistent with, the cultural aspects and realities of     release to the CM library. The CCB/ERB evaluates
+   the project, or it will prove ineffective and will be      each fix, assessing the process used to make it against
+   resisted by the project staff.                             the documented project process, program plans and
+                                                              constraints, and assurance requirements and
+• CM must be a centralized activity integrated into the       standards; and then assesses whether the fix is
+   engineering process, but it should remain                  consistent with the standards for the product as
+   independent from both engineering and quality              required by the customer.
+   assurance organizations.
+                                                           • All formal test builds must be managed by, controlled
+• CM activities must be planned and tightly coupled to        by, and the responsibility of CM.
+   the test schedule. The work products released from
+   CM become the lifeline for the testing of a software    • All releases from CM must be accompanied by a
+   product.                                                   current, complete, and accurate Software Version
+                                                              Description (SVD) document or comparable
+• CM can never be bypassed for any reason, including          document.
+   the need to recover budget or schedule.
+                                                                                                                                       35
+• Suspected and confirmed problems must be reported
+   through CM change control, and impacts must be
+   assessed prior to authorizing a change.
+
+=== [p. 21] ===
+                          RULE 3                                                         RULE 4
+                           (cont.)
+                                                               RULE 4: The Actions, Roles, and Responsibilities
+• All product releases should be regression-tested prior to    of the Engineering Review Board (ERB) and the
+   deployment or release to the customer.                      Change Control Board (CCB) Should Be
+                                                               Documented.
+• Engineering changes that do not follow the CM process        Actions that may result from the ERB/CCB are:
+   cannot be used by, or shared within, the software project.  • Reject—Reject the Software Problem Report (SPR).
+                                                               • Assign for Study—Assign the SPR to the technical
+
+                                                                  organization for analysis.
+                                                               • Assign for Correction—Assign the SPR for
+
+                                                                  correction, authorizing update.
+                                                               • Append to Open SPR—Block the SPR with another
+
+                                                                  problem under analysis.
+                                                               • Reanalysis—Send the SPR back for further analysis.
+                                                               • Table—Defer analysis, but don’t redefine suspense
+
+                                                                  date.
+                                                               • Defer—Defer analysis and assign suspense date.
+                                                               • Identify Testing and Retest Requirements.
+                                                               • Build System and Release—Authorize a software
+
+                                                                  build and release.
+                                                               • Close—Close the SPR. Problem is resolved.
+
+                                                               37
+
+=== [p. 22] ===
+                         RULE 4                         • Keeping higher management advised of significant
+                          (cont.)                          changes in design, cost, and/or schedules
+
+                  ERB/CCB RESPONSIBILITIES              • Establishing criteria for the acceptability of proposed
+                                                           changes
+General ERB/CCB Responsibilities
+The primary functions of the ERB/CCB are to:            • Determining the needed reviewers of a change
+• Ensure that proposed changes to hardware, software,   • Assigning action items, as required
+                                                        ERB/CCB Reviewer Responsibilities
+   and documentation are systematically evaluated with  • Each reviewer of a change should obtain all the
+   respect to their impact on other related program
+   elements                                                information needed to assess any impact of the
+• Review and approve/disapprove all proposed               change.
+   changes to controlled hardware, software, and        • Each reviewer should be prepared to negotiate for
+   documentation                                           the component represented and have authority to
+• Ensure that only necessary changes are approved          commit the organization to take action on changes
+• Ensure that only approved changes are implemented        being reviewed.
+• Ensure that proposed changes are properly classified  • Each reviewer should complete an impact analysis
+• Determine urgency for incorporating the changes          detailing the impact to the organization he/she is
+   and establish effectivity points                        representing.
+                                                           - This impact analysis should be performed within
+Chairperson’s Responsibilities
+The chairperson is responsible for resolving disputes          the review time allocated by the ERB/CCB.
+regarding proposed changes and for implementing
+the ERB/CCB aspects of the CM Plan. As required,                                                                                    39
+duties include:
+• Requesting and evaluating an impact analysis
+• Making a decision on changes
+• Giving final approval on all changes within his/her
+
+   jurisdiction
+
+=== [p. 23] ===
+                         RULE 5                                                     RULE 6
+
+RULE 5: Change Control Must Be a Primary Focus            RULE 6: All Information That Is Placed under CM
+of the Program and Must Be Integrated into the            Control or Promoted in the CM Hierarchy Must
+Culture of the Project.                                   Be Promoted Based on Successful Completion of
+• The project has to have a mechanism to                  a Quality Gate.
+                                                          • All products controlled by the program must be built
+   introduce change: Change is very often a function of
+   time—the longer the duration of the program, the more     in accordance with established project standards and
+   change. There must be a controlled, disciplined           standards of workmanship unique to the product
+   process for presenting changes to the program             requirements, essential characteristics, and
+   community.                                                operational needs.
+                                                          • Quality gates used to approve information for
+• Establish criteria by which to classify changes:           increasing levels of CM control must be structured
+   Not all changes are equal, and there must be a method     inspections, walkthroughs, successful completion of
+   to determine importance and priority to allocate          planned testing activities, project reviews, or
+   resources.                                                independent product analyses based on the
+                                                             characteristics, contractual status, use, and risk
+• Consistency across products: The impact of a               associated with the product.
+   change must be assessed by all disciplines within a    • For each quality gate conducted, a threshold below
+   program. All products must be appropriately modified      which the specific product will not be approved
+   to reflect the change.                                    must be defined. These thresholds serve as quality
+                                                             targets, by product, that must be met by the product.
+• Timely and comprehensive visibility of change           • Product standards must identify what the
+   status: Timely and comprehensive visibility of all        documentation, engineering products, and hardware
+   changes is needed through the ERB or CCB.                 and software products look like, what they should
+                                                             contain, and how they should be structured, tied
+• A historical record of all changes: This record, or        together, and packaged for release.
+   audit trail, should be consistent with the tracking,   • Engineering Review Boards and Change Control
+   reporting, and certification requirements of the          Boards play a critical role in technical and
+   program.                                                  management reviews of proposed changes and in
+
+• Changes must be adjudicated before they are                                                                                         41
+   made: The project should have a process to evaluate
+   project input and a forum through which to adjudicate
+   the implementation of a change before it is made.
+
+=== [p. 24] ===
+                          RULE 6                                                      RULE 7
+
+                          (cont.)                           RULE 7: All Proposed Changes to CM-Controlled
+                                                            Products Should Be Properly Classified.
+   the implementation of changes. It is essential that      Classes of changes to CM-controlled products include:
+   these boards continually ensure that what is under       • Class I Changes—Changes that affect the
+   control is actually what was placed under CM and
+   approved through a quality gate.                            functionality or performance requirements, such as
+• CM must monitor library content, assessing release           form, fit, function, or contractual cost, schedule,
+   level, content, applied changes, and the approval level     delivery, contract guarantees or warranties, or other
+   of controlled information.                                  contractually agreed-to factors. This includes
+• CM must ensure that all products approved for                memoranda of agreement or agreed-to work packages
+   control have required approvals and that quality            between in-house organizations.
+   assurance has confirmed the products meet required       • Class II Changes—Minor documentation changes
+   standards.                                                  that do not affect factors associated with Class I.
+• CM must ensure that change requests are processed         • External Changes—Changes to jointly owned or
+   correctly before a change to a controlled library           managed information (for example, interfaces), where
+   is made.                                                    the organizations owning the information do not
+• CM must audit sites that have received a release to          have a contractual relationship.
+   ensure that the approved and released configuration      • Internal Changes—Changes that affect information
+   is used.                                                    owned or used by someone else within an
+                                                               organization, but which have not been approved or
+                                                               delivered to the acquirer. These changes must be
+                                                               capable of implementation and must be within
+                                                               budget and schedule constraints.
+
+                                                                                                                                        43
+
+=== [p. 25] ===
+                         RULE 8                                                      RULE 9
+
+RULE 8: All CM Library Structures or Releases               RULE 9: It Is Essential That CM Be Continually
+from the CM Library Must Be Recorded in a                   Aware of the Exact Status of Products under
+Software Version Description (SVD) or                       Control, the Relationships between these Products,
+Comparable Document.                                        Problems, and Open Issues, and Who Is Using the
+• The SVD documents the CM library structure stock          Products.
+                                                            • All library structures should contain a current index of
+   list by product version ID; open problems; product
+   included in the structure; closed problems resolved         the exact content of all products, version ID, release
+   by this product release; differences between this           status, and who is using the products. The index
+   version of the CM structure and previous release; and       should be hierarchical, treeing down to the lowest-
+   notes, limitations, assumptions, and any other critical     controlled product.
+   information related to the partition.                    • Each library structure should include all traceability
+• The SVD should include the environment necessary             matrices that identify relationships between products
+   to maintain or re-create the product: compiler name         and the products and activities that assure them.
+   and version, operating system and version, command       • The CM library should maintain a cross-reference of
+   or build files, and compile instructions.                   open SPRs and affected products.
+• All information released from CM, whether it be           • The CM library should maintain records of who has
+   documentation, software, or full customer releases,         checked products out for change, and should lock the
+   should be documented through an SVD provided as             product against change until it is checked back in.
+   part of the release.
+• The SVD should be comprehensive, documenting                                                                                          45
+   specific content to the lowest-level controlled item,
+   and should be built and maintained as part of the
+   automated CM tool.
+• SVDs should be available electronically to all users
+   and stakeholders associated with the information.
+• All individuals affecting or affected by a release
+   should be notified of the availability of the new SVD.
+
+=== [p. 26] ===
+                         RULE 10                           Corollary 1: Artifacts Used for Evaluating CM
+                                                           Effectiveness Must Be Products of the System. If
+RULE 10: The Worst Way to Establish a CM                   the CM Tool Set (Manual, Automated, or Some
+System Is to Purchase a Tool Set and then Devise           Combination of Both) Does Not Produce the
+a Process to Fit the Tools. Establish the CM               Records Necessary to Verify CM Integrity, the
+Process That Fits Your Project and Culture, then           Tool Set Is Flawed.
+Find a Tool Set That Supports That Process.                Corollary 2: Only the Most Trivial Development
+                                                           Can Survive without Automated Tools.
+Questions to ask when selecting CM methods or tools:       Corollary 3: A Mature, Stable CM System
+                                                           (Process and Supporting Tool Set) Does Not
+1. Does a process exist for CM from which the              Require an Army to Administer It. A Few Good
+   requirements for an automated tool may be derived?      People Should Be Able to Run Any Development.
+                                                           • Monitor the output of the CM process—the reports,
+2. Have the proposed CM techniques or tools been
+   proven in applications of similar size and complexity      reviews, and audits created or carried out in the
+   with similar environments and characteristics?             course of day-to-day business. If no one reads or uses
+                                                              the reports, eliminate them. If the reviews and audits
+3. Are the proposed CM techniques or tools consistent         don’t produce measurable improvement in the
+   with the documentation and review requirements of          product, stop performing them.
+   the customer or contract, and can the products that
+   result be used without modification in other phases                                                                                 47
+   of development?
+
+4. Is there clear traceability between requirements
+   specified by the CM process or tools and those
+   needed by related methodologies or tools? This is
+   essential since the CM tool is the basic integrator of
+   information and, as such, must link to all components
+   of the project.
+
+5. Is it possible to plan the overall information and
+   organizational flow of the project, interfaces, and
+   relationships between project segments and to define
+   a schedule that integrates specific requirements of
+   the selected methodologies into a consistent and
+   effective project structure for test?
+
+=== [p. 27] ===
+                   INDICATORS OF                                  and assurance impacts of a change to baselined
+                                                                  information, and are these impacts considered
+           CONFIGURATION CONTROL                                  before a change is approved?
+                                                              c. Does the program maintain records and audit
+                   EFFECTIVENESS                                  trails on the status of proposed changes that
+                                                                  are pending or have been approved for
+Answers to the following questions provide indicators             implementation?
+of the effectiveness of a program’s configuration control  3. Status Accounting Process:
+process. The indicators provide a "quick look" at how         a. Does the program have a documented and
+well configuration control supports program                       agreed-to understanding of the configuration
+requirements.                                                     control requirements for delivery, and is a process
+                                                                  in place to implement it?
+1. Configuration Identification Process:                      b. Does the program have in place a means to
+                                                                  monitor and document the status and currency of
+   a. Does the program have in place a documented                 all information that it controls, and does it
+       process for uniquely identifying each baselined            document this status when a release is made
+       document or approved management, engineering               through the configuration control process?
+       assurance, or reporting product, and are these         c. Does the program document all releases through
+       controlled items current (at the most recent               a Version Description Document (VDD), and does
+       release level)?                                            this VDD contain a stock list of what is in the
+                                                                  release by version, the problems closed by the
+   b. Has the program partitioned this information into           release, problems still open with this release, and
+       Functional, Allocated, Design, and Product                 limitations and restrictions of the release?
+       Baselines, and does it maintain traceability and
+       control among them?                                                                                                             49
+
+   c. Is there a documented and approved process in
+       place to accept information into the configuration
+       control process and to update it once it's been
+       baselined?
+
+2. Change Control Process:
+
+   a. Does the program have in place an approved
+       process for proposing changes to baselined
+       information and for evaluating and approving
+       these changes prior to implementation?
+
+   b. Does the program have in place a documented
+       process for evaluating the management, technical,
+
+=== [p. 28] ===
+                   INDICATORS OF                           THE AIRLIE SOFTWARE COUNCIL
+
+           CONFIGURATION CONTROL                           Victor Basili     University of Maryland
+                                                           Grady Booch       Rational
+               EFFECTIVENESS (cont.)                       Norm Brown        Software Program Managers Network
+                                                           Peter Chen        Chen & Associates, Inc.
+4. Configuration Control Review and Audit Process:         Christine Davis   Texas Instruments
+   a. Does the program conduct regular reviews and/or      Tom DeMarco       The Atlantic Systems Guild
+       audits of information against approved standards,   Mike Dyer         Lockheed Martin Corporation
+       expected delivery content, and/or currency and      Mike Evans        Integrated Computer Engineering, Inc.
+       completeness of baselines?                          Bill Hetzel       Qware
+   b. Is the configuration control process an integral     Capers Jones      Software Productivity Research, Inc.
+       part of the program acceptance and release          Tim Lister        The Atlantic Systems Guild
+       process, and is CM responsible for Physical and     John Manzo        3Com
+       Functional Audits in support of this requirement?   Lou Mazzucchelli  Gerard Klauer Mattison & Co., Inc.
+   c. Can configuration control tell the status of all     Tom McCabe        McCabe & Associates
+       baselined information, and does the CM              Frank McGrath     Software Focus, Inc.
+       organization regularly conduct reviews or audits    Roger Pressman    R.S. Pressman & Associates, Inc.
+       to verify the status of items under its control?    Larry Putnam      Quantitative Software Management
+                                                           Howard Rubin      Hunter College, CUNY
+5. Configuration Control Planning:                         Ed Yourdon        American Programmer
+   a. Does the approved configuration control plan
+       accurately reflect the process being followed, and
+       is it current and approved?
+   b. Is the configuration control process adequately
+       supported by effective tools, and are there
+       sufficient resources and organizational support
+       and discipline to support the requirement?
+   c. Is there a process improvement plan in place to
+       upgrade the configuration control process, and is
+       this plan implemented and adequately supported?
+
+                                                                                        51

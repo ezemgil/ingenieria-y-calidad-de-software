@@ -1,0 +1,1019 @@
+# FUENTE: U4_Aseguramiento_Calidad/U4.1_Calidad_SQA/PPT_12_PPQA_Intro.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de Software
+Docentes: Laura Covaro & Judith Meles
+
+    Aseguramiento de Calidad de
+         Proceso y de Producto
+
+                                                  Judith Meles
+
+=== [p. 2] ===
+Aseguramiento de Calidad de Proceso y de
+
+Producto (PPQA): Cobertura
+
+                     Definición
+
+       Calidad    Calidad en el Desarrollo
+                          de Software
+       Calidad
+          de        Principios de Calidad
+
+      Producto     Visiones y Perspectivas
+
+                     Estándares de Calidad
+
+PPQA  Calidad de     Modelos de Calidad     CMMI
+       Proceso            de Proceso        IDEAL
+
+                     Modelos de Mejora
+
+      Aseguramiento        Auditorías
+         de Calidad  Revisiones Técnicas
+
+         CMMI vs             Testing
+           AGILE
+
+=== [p. 3] ===
+            ¿Qué es la calidad?
+
+      Todos los aspectos y características de un
+    producto o servicio que se relacionan con su
+ habilidad de alcanzar las necesidades manifiestas
+
+                       o implícitas
+
+3
+
+=== [p. 4] ===
+La calidad es relativa a las personas, a su edad, a
+las circunstancias de trabajo, el tiempo…
+
+                                                                  El tiempo varía las percepciones
+
+=== [p. 5] ===
+¿Qué cosas ocurren frecuentemente en los
+proyectos de desarrollo de software?
+
+    • Atrasos en las entregas
+    • Costos Excedidos
+    • Falta cumplimiento de los compromisos
+    • No están claros los requerimientos
+    • El software no hace lo que tiene que hacer
+    • Trabajo fuera de hora
+    • Fenómeno del 90-90
+    • ¿Dónde está ese componente?
+
+=== [p. 6] ===
+Situación de Proyectos de Software
+
+100%   Retrasados
+ 80%   en Tiempo
+ 60%
+ 40%         Excedidos en           No alcanzan
+ 20%         Presupuestos           los Objetivos
+   0%
+                                                    Cancelados o
+                                                      Abortados
+
+       90 %  50 %  50 %
+
+                                    30 %
+
+=== [p. 7] ===
+Un Software de Calidad satisface…
+
+▫ Las expectativas del Cliente
+▫ Las expectativas del Usuario
+▫ Las necesidades de la gerencia
+▫ Las necesidades del equipo de desarrollo y mantenimiento
+▫ Otros interesados…
+
+=== [p. 8] ===
+Principios
+
+        La calidad no se ‘inyecta’ ni se compra, debe estar embebida.
+        Es un esfuerzo de todos
+        Las personas son la clave para lograrlo
+
+              Capacitación
+        Se necesita sponsor a nivel gerencial
+
+              Pero se puede empezar por uno
+        Se debe liderar con el ejemplo
+        No se puede controlar lo que no se mide
+        Simplicidad, empezar por lo básico
+        El aseguramiento de la calidad debe planificarse
+        El aumento de las pruebas no aumenta la calidad
+   8  Debe ser razonable para mi negocio
+
+=== [p. 9] ===
+    ¿Calidad para quién?
+
+                  Visión
+               Del Usuario
+
+    Visión De  Visión          Visión Del
+                                Producto
+    Manufactura Trascendental
+
+                   Visión
+               Basada en el
+
+                    valor
+
+9
+
+=== [p. 10] ===
+                                                                                                                10
+
+Todo lo que este fuera de dicha coincidencia será
+desperdicio o insatisfacción.
+
+                                                GESTIÓN
+                                                  DE LA
+
+                                                CALIDAD
+
+=== [p. 11] ===
+Calidad en el Software
+
+ Modelos para crearlos   Proceso
+Modelos para mejorarlos
+Modelos para evaluarlos
+
+                                     Técnicas y  Revisiones Técnicas
+                                   Herramientas       Auditorías
+
+Modelos para medirlos    Proyecto    Técnicas y         Para            Revisiones
+                         Producto  Herramientas  Aseguramiento            Técnicas
+
+                                                    de Calidad        Auditorías (De
+                                                                      Configuración)
+                                                 Para Control de
+                                                      Calidad              Testing
+
+=== [p. 12] ===
+       Calidad de Producto
+
+12
+
+=== [p. 13] ===
+     ISO/IEC 25000: Modelos
+
+▣ Calidad en Uso (ISO 25010: 2011)
+▣ Calidad de producto (ISO 25010:2011)
+▣ Calidad de Datos (ISO 25012:2008)
+
+                                                     Calidad
+                                                     de
+                                                     Producto
+
+Calidad   Calidad
+en uso   de Datos
+
+=== [p. 14] ===
+                                                            Calidad de
+                                                            Producto
+
+Adecuación   Eficiencia de   Compatibilidad     Usabilidad          Fiabilidad           Seguridad         Mantenibilidad    Portabilidad
+ Funcional   Desempeño
+                                                                                                                                    Adaptabilidad
+Completitud  Comportamiento  Coexistencia       Reconocimiento de       Madurez          Confidencialidad  Modularidad
+ Funcional       Temporal                            corrección                                                                      Facilidad de
+                                                                                                                                     instalación
+Corrección   Utilización de  Interoperabilidad  Aprendizaje             Disponibilidad   Integridad        Reusabilidad
+Funcional      Recursos                                                                                                          Capacidad de ser
+                                                                                                                                    reemplazado
+Pertinencia  Capacidad                          Operabilidad        Tolerancia a fallos  No repudio        Analizabilidad
+ Funcional
+
+                                                Protección frente       Capacidad de     Autenticidad      Capacidad de ser
+                                                errores de usuario      Recuperación                           modificado
+
+                                                Estética                                 Responsabilidad   Capacidad de ser
+                                                                                                                 probado
+
+                                                Accesibilidad
+
+             Modelo de Calidad de Producto (En uso) – ISO 25010
+
+=== [p. 15] ===
+Modelos de Calidad de Producto
+
+Modelo de Barbacci / SEI
+
+    Performance
+
+                                       Seguridad
+
+                 Confiabilidad
+
+    Local (único atributo) óptimo
+
+15  Global (múltiple atributo) óptimo
+
+=== [p. 16] ===
+    Modelos de Calidad de Producto
+
+CALIDAD DEL SOFTWARE (MCCALL)
+
+    Facilidad de               Portabilidad
+    Mantenimiento              Reusabilidad
+    Flexibilidad               Interoperatividad
+    Facilidad de Prueba
+
+    Revisión del               Transición del
+      Producto                 Producto
+
+    Corrección - Fiabilidad   Operación del
+    Integridad - Eficiencia      Producto
+
+                             - Usabilidad (facilidad de manejo) -
+
+16
+
+=== [p. 17] ===
+Calidad y Proceso de Desarrollo
+
+17
+
+=== [p. 18] ===
+Lo que sirve a unos...
+
+                            puede no servir a otros...
+
+=== [p. 19] ===
+El proceso es el único factor <<controlable>> al mejorar la
+ calidad del software y su rendimiento como organización
+
+                                              Producto
+
+Características                        Condiciones del
+  del Cliente                          negocio
+
+                           Proceso
+
+                 Personas  Entorno de  Tecnología
+19                         desarrollo
+
+=== [p. 20] ===
+Proceso sin definir
+
+=== [p. 21] ===
+      Definición                de un  Proceso de Software
+
+Proceso: La secuencia de pasos      A  B
+ejecutados para un propósito
+dado (IEEE)                               D  Procedimientos y métodos
+
+Proceso de Software: Un                C
+conjunto de actividades,
+métodos, prácticas, y
+transformaciones que la gente
+usa para desarrollar o
+mantener software y sus
+productos asociados (Sw-CMM)
+
+ Personas con                   PROCESO
+  habilidades,
+entrenamiento y                              Herramientas y
+   motivación                                    Equipos
+
+=== [p. 22] ===
+¿Cómo lo definimos?
+
+                                Un proceso sin definir
+
+           Etapa 1    Etapa 2    Etapa 3                Etapa 4
+
+Tarea 1.1  Tarea 1.2  Tarea 1.4  Tarea 1.5  •¿Quiénes deben participar ?
+           Tarea 1.3                        •¿Qué deben hacer ?
+                                            •¿Cuándo lo deben hacer?
+                                            •¿Cómo lo deben hacer ?
+
+=== [p. 23] ===
+¿Cómo es un proceso para Construir Software?
+
+                                                                                                                      <<include>>  Validar Socio
+
+                                                   Empleado de                 Registrar Alquiler de
+                                                          Video                           Película
+
+                                                                                              <<extend>>
+
+                                                                               Registrar Socio          Validar Socio por          Validar Socio con Tarjeta
+                                                                                                                T eclado
+
+                                                                                                                                                              Cliente
+
+                                                                               Registrar Devolución de                             Brindar Consulta de
+                                                                                              Película                                        Película
+
+         MODELOS                                                                                                                                                       SISTEMA                                   SISTEMA PROBADO
+
+Ingeniería                                                                                          Implementación                                                              Prueba                                       Despliegue
+
+                                                                                                                                                                                1.  1. Depósito $ 100.-  Boleta  Crédito en la cuenta corriente en pesos.
+
+                                                                                                                                                                                    2. Depósito $ 150.-  2345    Crédito en la caja de ahorros en pesos
+
+                                                                                                                                                                                    3. Depósito $ 200.-  Boleta  Crédito a cuenta única en pesos
+                                                                                                                                                                                                         2347
+
+                                                                                                                                                                                                         Boleta
+                                                                                                                                                                                                         2352
+
+                                                                                                                                                                                2.  Idem variación 1.1   Boleta  Crédito a cuenta corriente en dólares
+
+MODELOS                                                                                                                                                                             Idem variación 1.2.  2351    Crédito a caja de ahorros en dólares
+
+                                                                                                                                                                                                         Boleta
+
+                                                                                                                                                                                                         2349
+
+                                                                                                                                       Plan                            CASOS DE PRUEBA                                                                     SISTEMA
+                                                                                                                                    de Prueba                                                                                                              FUNCIONANDO
+                                                                  <<include>>  Validar Socio
+                                                                                                                                   Cliente
+            Empleado de   Registrar Alquiler de
+                   Video             Película
+
+                                         <<extend>>
+
+                          Registrar Socio          Validar Socio por           Validar Socio con Tarjeta
+                                                           T eclado
+
+                          Registrar Devolución de                              Brindar Consulta de
+                                         Película                                         Película
+
+                                                                                                                                   Planificación y Seguimiento de Proyectos
+                                                                                                                                      Administración de Configuraciones
+                                                                                                                                          Aseguramiento de la Calidad
+
+=== [p. 24] ===
+Aseguramiento de Calidad de Software
+
+                  “Lo que no está controlado no está hecho”
+                                                 Watts Humphrey
+
+2
+4
+
+=== [p. 25] ===
+ Administración de la Calidad del Software
+
+• Concerniente con asegurar que se alcancen los niveles
+  requeridos de calidad para el producto de software.
+
+• Implica la definición de estándares y procesos de calidad
+  apropiados y asegurar que los mismos sean respetados.
+
+• Debería ayudar a desarrollar una “cultura de calidad” donde
+  la calidad es vista como una responsabilidad de todos y cada
+  uno.
+
+=== [p. 26] ===
+   Reporte del Grupo de Aseguramiento de Calidad
+                                 (GAC)
+
+• No debería reportar al Gerente de Proyectos.
+• No debería haber más de una posición entre la
+
+  Gerencia de Primer Nivel y el GAC.
+• Cuando sea posible, el GAC debería reportar alguien
+
+  realmente interesado en la calidad del software.
+
+=== [p. 27] ===
+      Actividades de la Administración de
+                  Calidad de Software
+
+• Aseguramiento de Calidad
+   ▫ Establecer estándares y procedimientos organizacionales de
+      calidad.
+
+• Planificación de Calidad
+   ▫ Selecciona los procedimientos y estándares aplicables para
+      un proyecto en particular y los modifica si fuera necesario.
+
+• Control de Calidad
+   ▫ Asegura que los procedimientos y estándares son respectados
+      por el equipo de desarrollo de software.
+
+=== [p. 28] ===
+Funciones del Aseguramiento de Calidad de Software
+
+ • Prácticas de Aseguramiento de Calidad
+
+     ▫ Desarrollo de herramientas adecuadas, técnicas, métodos y estándares
+        que estén disponibles para realizar las revisiones de Aseguramiento de
+        Calidad.
+
+ • Evaluación de la planificación del Proyecto de Software
+ • Evaluación de Requerimientos
+ • Evaluación del Proceso de Diseño
+ • Evaluación de las prácticas de programación
+ • Evaluación del proceso de integración y prueba de software
+ • Evaluación de los procesos de planificación y control de proyectos
+ • Adaptación de los procedimientos de Aseguramiento de calidad para
+
+    cada proyecto.
+
+=== [p. 29] ===
+            La Administración de Calidad y
+                el Desarrollo de Software
+
+ Proceso de Desarrollo de
+ Software
+
+Proceso de Administración
+de Calidad
+
+Estándares y    Plan de Calidad  Informes de Revisión de Calidad
+procedimientos
+
+=== [p. 30] ===
+Procesos basados en calidad
+
+ Definir  Desarrollar      Evaluar calidad
+Procesos   Producto         del Producto
+
+          Mejorar      NO  Calida  SI Estandarizar
+
+          Procesos         d OK? Procesos
+
+=== [p. 31] ===
+   Calidad de Procesos en la Práctica
+
+• Definir procesos estándares tales como:
+
+   ▫ Cómo deberían conducirse revisiones
+   ▫ Cómo debería realizarse la administración de configuración, etc.
+
+• Monitorear el proceso de desarrollo para asegurar que los
+  estándares sean respetados.
+
+• Reportar en el proceso a la Administración de Proyectos y al
+  responsable del software.
+
+• No use prácticas inapropiadas simplemente porque se han
+  establecido los estándares.
+
+=== [p. 32] ===
+   Estándares y Aseguramiento de Calidad
+
+• Los estándares son la clave para la administración de
+  calidad efectiva.
+
+• Pueden ser estándares internacionales, nacionales,
+  organizacionales o de proyecto.
+
+• Estándares de Producto definen las características que todos
+  componentes deberían exhibir, ej. estilos de programación
+  común.
+
+• Estándares de Procesos definen cómo deberían ser
+  implementados los procesos de software.
+
+=== [p. 33] ===
+      Planificación de la Calidad
+
+• Un plan de calidad define los productos de
+  calidad deseados y como serán evaluados , y
+  define los atributos de calidad más significativos.
+
+• El plan de calidad debería definir el proceso de
+  evaluación de la calidad.
+
+• Define cuales estándares organizacionales
+  deberían ser aplicados , como así también si es
+  necesario utilizar nuevos estándares.
+
+=== [p. 34] ===
+Control de Calidad
+
+• Este implica el control del proceso de desarrollo
+  para asegurar que se siguen los estándares y
+  procedimientos .
+
+• Existen dos enfoques para el control de
+  calidad:
+
+   ▫ Revisiones de Calidad;
+   ▫ Evaluaciones de Software Automáticas y
+
+     mediciones.
+
+=== [p. 35] ===
+Revisiones de Calidad
+
+   • Este es el principal método de validación de la calidad de
+     un proceso o un producto.
+
+   • Un grupo examina parte de un proceso o producto y su
+     documentación para encontrar potenciales problemas.
+
+   • Existen diferentes tipos de revisiones con diferentes
+     objetivos
+
+       ▫ Inspecciones para remoción de defectos (producto);
+       ▫ Revisiones para evaluación de progreso (producto y proceso);
+       ▫ Revisiones de Calidad (producto y estándares).
+
+=== [p. 36] ===
+Calidad en el Software
+
+ Modelos para crearlos   Proceso
+Modelos para mejorarlos
+Modelos para evaluarlos
+
+                                     Técnicas y  Revisiones Técnicas
+                                   Herramientas       Auditorías
+
+Modelos para medirlos    Proyecto    Técnicas y         Para            Revisiones
+                         Producto  Herramientas  Aseguramiento            Técnicas
+
+                                                    de Calidad        Auditorías (De
+                                                                      Configuración)
+                                                 Para Control de
+                                                      Calidad              Testing
+
+=== [p. 37] ===
+Modelos de Mejora
+
+3
+7
+
+=== [p. 38] ===
+Mejora de Procesos
+
+  • Algunos modelos para la Mejora de Procesos son:
+
+      ▫ SPICE: Software Process Improvment Capability
+         Evaluation.
+
+      ▫ IDEAL: Initiating, Diagnosing, Establishing,
+         Acting, Leveraging.
+
+3
+8
+
+=== [p. 39] ===
+   Modelo IDEAL
+
+                                              Learning
+
+                                              Revise          Document    Define
+                                              Organizational  & Analyze
+                                              Approach        Lessons     & Measures Processes Acting
+
+   Stimulus for  Set Context  Establish                                   Plan &
+   Improvement   & Establish  Improvement                                 Execute
+                 Sponsorship  Infrastructure                              Pilots
+
+   Initiating Appraise & Characterize                     Set Priorities         Plan,
+                                                          & Strategies           Execute,
+                                Current                                          & Track
+                                Practice                                         Installation
+                                                                          Establish Process
+                                         Develop                          Action Teams
+                                         Recommendations
+                                         & Document                       Plan Actions
+                                         Phase Results
+
+3 Diagnosing Establishing
+
+9
+
+=== [p. 40] ===
+Modelos, Estándares y
+Normas de Calidad
+
+4
+0
+
+=== [p. 41] ===
+
+=== [p. 42] ===
+Modelo de Calidad
+CMMI ® (Capability Maturity Model Integration)
+
+   ▫ Es la evolución del SW_CMM ®
+   ▫ Lo emite el Software Engineering Institute – SEI, que es una
+
+      entidad fundada por el DoD de USA en conjunto con la
+      universidad de Carnegie Mellon.
+   ▫ Este instituto se funda en 1984.
+   ▫ La versión vigente es la 1.3 y fue liberada en Noviembre del
+      2010
+   ▫ ISACA ® compra el CMMI Institute, desde este año 2020, la
+      versión vigente es Versión 2.0 de ISACA®
+
+=== [p. 43] ===
+• Uno de los modelos más implementado en
+   todo el mundo.
+
+• No es una norma, y no se “certifica”, sólo se
+  evalúa a través de profesionales reconocidos
+  por el SEI como Lead Appraisers
+
+=== [p. 44] ===
+CMMI: Constelaciones
+
+CMMI-DEV provee la
+
+guía para medir,                       CMMI-SVC provee la
+
+monitorear y                           guía para entregar
+
+administrar los     CMMI-SVC           servicios , internos o
+ procesos de                                   externos
+
+desarrollo                                                                                            CMMI-ACQ provee
+
+                                                                                                      la guía para
+
+                                                                                                      permitir
+
+                    CMMI-DEV CMMI-ACQ                                                                 seleccionar y
+                                                                                                       administrar
+
+                                                                                                      adquirir
+
+                                                                                                      productos y
+
+                                                                                                      servicios
+
+            16 Áreas de Proceso fundacionales, comunes a
+
+                    todas
+
+              77% % de inversión es potencialmente reusable! % de PA´S de CMMI-DEV son reutilizadas;
+
+=== [p. 45] ===
+CMMI: Representaciones
+
+Por Etapas                                   6          Continua
+                                             5
+                                                                                                                      Serie2
+                                             4
+
+                                             3
+
+                                             2
+
+                                             1
+
+                                                  0  1  AP AP AP AP AP23456
+
+                                             AP
+
+5 Niveles, de 1 a 5                          6 Niveles de 0 a 5
+Definidos por un conjunto de Áreas de        Definidos por cada Áreas de Proceso.
+Proceso.                                     Niveles indican “Capacidad” de un
+Niveles indican “Madurez Organizacional”     Área de Proceso.
+Similar al SW-CMM                            Similar al EIA/IS-731
+Provee una única clasificación que facilita  Permite comparaciones sobre la base
+comparaciones entre organizaciones.          de cada AP.
+Provee una secuencia probada de mejoras.     Permite elegir el orden de las mejoras.
+
+=== [p. 46] ===
+                 CMMI - Roles - Grupos
+
+                             Tamaño de la Organización
+                                                 Rol
+
+                                     Grupo
+
+Lo importante es que exista alguien responsable de cubrir las
+actividades de cada uno de los roles o grupos.
+
+=== [p. 47] ===
+CMMI – Representación por Etapas
+
+=== [p. 48] ===
+CMMI: Niveles de la Representación por Etapas
+
+   5 Optimizado • foco en la mejora de procesos          Productividad
+                                                            y Calidad
+
+   4 Cuantita-      • procesos medidos y controlados
+         tivamente
+   Administrado
+                    • procesos caracterizados por la organización
+   3 Definido • son proactivos
+
+2  Administrado • procesos caracterizados por proyectos
+                    • es a menudo reactiva
+
+1 Inicial  • procesos impredecibles                      Riesgo
+           • pobremente controlado
+           • reactivo
+
+=== [p. 49] ===
+Áreas de Proceso por Nivel para CMMI V 1.3
+
+                                     Optimizado                      ➢ Administración de Performance Organizacional
+
+                                                                     ➢Análisis Causal y Resolución.
+
+              Cuantitativamente                                         ➢ Performance del Proceso Organizacional
+              Administrado
+                                 ➢ Desarrollo de Requerimientos ➢ Gestión Cuantitativa del Proyecto
+                                 ➢ Solución Técnica
+
+                                 ➢ Integración de Producto
+
+                                 ➢ Verificación
+
+                                 ➢ Validación
+
+Definido                         ➢ Foco en el Proceso Organizacional
+                                 ➢ Definición del Proceso Organizacional
+
+                                 ➢ Capacitación Organizacional
+
+                                 ➢ Administración Integrada de Proyectos
+
+                                 ➢ Administración de Riesgos
+
+                                 ➢ Análisis y Resolución de Decisiones
+
+              ➢ Administración de Requerimientos.
+
+              ➢ Planeamiento de Proyectos.
+
+Administrado  ➢ Monitoreo y Control de Proyectos.
+              ➢ Administración de Acuerdo con el Proveedor.
+
+              ➢ Medición y Análisis
+
+              ➢Aseguramiento de Calidad del Proceso y del Producto.
+
+              ➢ Administración de Configuración.
+
+=== [p. 50] ===
+CMMI – DEV V1.3
+
+Nivel                                                                               Categoría
+
+                   Administración de Proyectos    Soporte                                     Administración de Procesos                  Ingeniería
+
+      5                                           ▪ Análisis y Causal y Resolución    ▪ Administración de                 • Desarrollo de
+                                                  (CAR)                               Performance Organizacional            Requerimientos (RD)
+    Optimizado                                                                        (OID)
+                   ▪ Administración Cuantitativa                                                                          • Solución Técnica (TD)
+      4            del Proyecto (QPM)                                                 ▪ Performance del Proceso           • Integración de Producto (PI)
+                                                                                      Organizacional (OPP)                • Verificación (VER)
+Cuantitativamente  ▪ Administración de                                                                                    • Validación (VAL)
+   Administrado      Riesgos (RSKM)               ▪Análisis y Resolución de Decisión  ▪ Definición del Proceso
+                                                  (DAR)                               Organizacional (OPD)
+      3            ▪Administración                                                    ▪ Foco en el Proceso
+                    Integrada de                                                      Organizacional (OPF)
+      Definido      Proyectos (IPM)                                                   ▪ Capacitación Organizacional
+                                                                                      (OT)
+
+    2              ▪Administración                ▪ Aseguramiento de calidad de
+                    de Requerimientos             Proceso y de Producto (PPQA)
+Administrado        (REQM)                        ▪ Administración de
+                   ▪Planificación de              Configuración (CM)
+    1                Proyectos (PP)               ▪ Medición y Análisis (MA)
+                   ▪ Monitoreo y
+    Inicial         Control de                                        Procesos sin definir o improvisados
+                    Proyectos (PMC)
+                   ▪ Administración de
+                    Acuerdo con el
+                    Proveedor (SAM)
+
+=== [p. 51] ===
+Calidad en el Software
+
+ Modelos para crearlos   Proceso
+Modelos para mejorarlos
+Modelos para evaluarlos
+
+                                     Técnicas y  Revisiones Técnicas
+                                   Herramientas       Auditorías
+
+Modelos para medirlos    Proyecto    Técnicas y         Para            Revisiones
+                         Producto  Herramientas  Aseguramiento            Técnicas
+
+                                                    de Calidad        Auditorías (De
+                                                                      Configuración)
+                                                 Para Control de
+                                                      Calidad              Testing
+
+=== [p. 52] ===
+Puntos Claves
+
+  El software puede analizarse desde varias perspectivas: como
+proceso, como producto … la calidad también.
+
+   La calidad del software es difícil de medir.
+  El software como proceso es el fundamento para mejorar la
+calidad.
+   Trabajar con calidad es más barato que hacerlo sin calidad.
+
+ 5
+ 2
+
+=== [p. 53] ===
+Puntos Claves
+
+• La mejora de procesos exitosa requiere compromiso
+  organizacional y cambio organizacional.
+
+• Existen varios modelos disponibles para dar soporte a
+  los esfuerzos de mejora.
+
+• La mejora de procesos en el software ha demostrado
+  retornos de inversión sustanciales.
+
+  5
+  3
+
+=== [p. 54] ===
+Y lo Ágil ???
+
+=== [p. 55] ===
+  Uniendo los dos
+mundos…se puede?
+
+   CMMI
+Ágil
+
+=== [p. 56] ===
+CMMI cara a cara con Ágil                    Referencias:
+                                             Verde : Da soporte,
+  • “Nivel 1”                                Negro: Neutral,
+       ▫ Identificar el alcance del trabajo  Rojo: Desigual
+       ▫ Realizar el trabajo
+
+• “Nivel 2”
+     ▫ Política Organizacional para planear y ejecutar
+     ▫ Requerimientos, objetivos o planes
+     ▫ Recursos adecuados
+     ▫ Asignar responsabilidad y autoridad
+     ▫ Capacitar a las personas
+     ▫ Administración de Configuración para productos de trabajo elegidos
+     ▫ Identificar y participar involucrados
+     ▫ Monitorear y controlar el plan y tomar acciones correctivas si es necesario
+     ▫ Objetivamente monitorear adherencia a lo procesos y QA de productos y/o servicios
+     ▫ Revisar y resolver aspectos con el nivel de administración más álto
+
+=== [p. 57] ===
+CMMI cara a cara con Ágil                Referencias:
+                                         Verde : Da soporte,
+• “Nivel 3”                              Negro: Neutral,
+     ▫ Mantener un proceso definido      Rojo: Desigual
+     ▫ Medir la performance del proceso
+
+• “Nivel 4”
+    ▫ Establecer y mantener objetivos cuantitativos para el proceso
+    ▫ Estabilizar la performance para uno o más subprocesos para determinar su
+        habilidad para alcanzar logros
+
+• “Nivel 5”
+    ▫ Asegurar mejora continua para dar soporte a los objetivos
+    ▫ Identificar y corregir causa raíz de los defectos
+
+=== [p. 58] ===
+Hipótesis
+
+• Tolerancia de CMMI a Ágil
+
+   ▫ Hay áreas de proceso que:
+
+        Hay soporte,
+        Otras Neutrales,
+        Otras en conflicto
+
+   ▫ Soporte a evaluación en un ambiente Ágil
+
+• Tolerancia de Agile a CMMI
+
+   ▫ Está la puerta abierta???
+   ▫ Es posible???
+
+                                      “CAOS”         “LEY”
+                                “CREATIVIDAD”  “DISCIPLINA”
+
+=== [p. 59] ===
+• “ValoresDiferencias                                                                          MÉTODOS ÁGILES
+   esenciales”
+                                                                CMMI                 →→ Respuestas a clientes
+                                                                                     →→ Mínima sobrecarga
+                                                →→ Medir y mejorar el proceso        →→ Refinamiento de Requerimientos
+                                                     [Mejores Procesos
+                                                                                              - Metáforas
+                                                     Mejor Producto]                           - Casos de negocio
+
+                                                →→ Características de las personas   →→ Características de las personas
+                                                           - Disciplinados                     - Comfortable
+                                                           - Siguen reglas                     - Creative
+                                                           - Aversión al riesgo                - Risk Takers
+
+                                                →→ Comunicación                      →→ Comunicación
+                                                           - Organizacional                    - Person to Person
+                                                           - Macro                             - Micro
+
+                                                →→ Gestión de Conocimiento          →→ Gestión de Conocimiento
+                                                           - Activos de proceso                - Personas
+
+=== [p. 60] ===
+• “Características”Diferencias                                                                             MÉTODOS ÁGILES
+   •-
+                                                            CMMI                        →→ Mejora en el Proyecto
+                                                 →→ Mejora Organizacionalmente
+                                                                                                  - Tradición Oral
+                                                           -Uniformidad                           - Innovación
+                                                           -Nivelación
+                                                 →→ Capacidad/Madurez                   →→ Capacidad/Madurez
+                                                           - Éxito por Predictibilidad
+                                                 →→ Cuerpo de Conocimiento                    - Éxito por darse cuenta de oportunidades
+                                                           - Cruzando dimensiones
+                                                           - Estandarizado               →→ Cuerpo de Conocimiento
+                                                                                                  - Personal
+                                                 →→ Reglas de Atajo                               - Evolucionando
+                                                           - Desalentadas                         - Temporal
+
+                                                                                        →→ Reglas de Atajo
+
+                                                                                                  - Alentadas
+
+=== [p. 61] ===
+• Características”Diferencias                                                                                    MÉTODOS ÁGILES
+                                                                                                   →→ Individuos
+                                                                      CMMI                        →→ Confianza del Cliente
+
+                                                       →→ Comités                                            - Sw funcionando, Participantes
+                                                                                                   →→ Conducido por Pruebas
+                                                       →→ Confianza del Cliente
+                                                                                                             - Mover a la izquierda
+                                                             - En la Infraestructura del Proceso  →→ Alcance de la vista
+
+                                                       →→ Cargado al frente                            [Involucrado, Producto]
+                                                                                                             - Pequeño
+                                                                 - Mover a la derecha                        - Focalizado
+
+                                                       →→ Alcance de la vista                      →→ Nivel de Discusión
+                                                           [Involucrado, Producto]                           - Trabajo en mano
+
+                                                                 - Amplio
+                                                                 - Inclusivo
+                                                                 - Organziacional
+
+                                                       →→ Nivel de Discusión
+
+                                                                 - Palabras
+                                                                 - Definiciones
+                                                                 - Duradero
+                                                                 - Exhaustivo
+
+=== [p. 62] ===
+Diferencias                    CMMI                 MÉTODOS ÁGILES
+             →→ Descriptivo                         →→ Prescriptivo
+• Enfoque
+             →→ Cuantitativo                        →→ Cualitativo
+                      - Número científicos y duros          - Conocimiento tácito
+
+             →→ Universalidad                       →→ Situacional
+             →→ Actividades                         →→ Producto
+             →→ Estratégico                         →→ Táctico
+             →→ “¿Cómo lo llamaremos?”              →→ “Sólo hazlo!”
+             →→ Gestión de Riesgos                  →→ Gestión de Riesgos
+
+                      - Proactiva                                 - Reactiva
+
+=== [p. 63] ===
+Diferencias              CMMI       MÉTODOS ÁGILES
+
+    • “Foco”  →→ Foco de Negocio  →→ Foco de Negocio
+                  - Interna           - Externo
+                  - Reglas            - Innovación
+
+              →→ Predictibilidad  →→ Performance
+              →→ Estabilidad      →→ Velocidad
+
+=== [p. 64] ===
+Similitudes
+
+     • Meta: Organizaciones de alto desempeño
+     • Ambas planean
+     • Ambas son CMMs (Consultant Money Makers)
+     • Ambas tienen reglas [Reglas = Requerimientos del proceso]
+
+         ▪ La violación tiene serias repercusiones
+         ▪ ‘SEPG’ (Grupo de proceso de ingeniería de software) & ‘Política
+
+            de Proceso’
+     • Ninguno es completo
+     • No nuevas ideas
+
+         ▪ Basadas en la experiencia
+     • Ninguno es aplicable a “cualquier proyecto”

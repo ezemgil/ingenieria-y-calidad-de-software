@@ -1,0 +1,490 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf
+
+=== [p. 1] ===
+         1
+
+Cultura
+  Ágil
+
+=== [p. 2] ===
+PROCESO                                                                          Ágil está
+EMPÍRICO                                                                        basado en
+                                                                                un proceso
+                                                                             2  de control
+                                                                                 empírico
+
+=== [p. 3] ===
+Pilares del EmpirismoAdaptación
+             3Inspección
+                                                                                                                            3Transparencia
+
+=== [p. 4] ===
+            4
+
+Manifiesto
+    Ágil
+
+=== [p. 5] ===
+
+=== [p. 6] ===
+Los 12 principios del Manifiesto Ágil
+
+=== [p. 7] ===
+SCRUM
+
+=== [p. 8] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de
+Software
+Docentes: Judith Meles – Laura Covaro
+
+                                       JUDITH MELES
+
+SCRUM 2020
+
+=== [p. 9] ===
+ Scrum: El framework 2020
+
+Scrum es un marco de trabajo liviano
+que ayuda a las personas, equipos y
+organizaciones a generar valor a
+través de soluciones adaptativas para
+problemas complejos.
+
+                                                                                                                                                                                                9
+
+=== [p. 10] ===
+
+=== [p. 11] ===
+EL FRAMEWORK
+SCRUM 2020…
+
+=== [p. 12] ===
+Resumiendo el
+Framework
+SCRUM 2020…
+
+                                                                                                                                                                                                             12
+
+=== [p. 13] ===
+Artefactos de Scrum
+
+                     Product Backlog
+                     → Objetivo del
+                     Producto
+
+Cada Artefacto       Sprint Backlog →
+     con su          Objetivo del Sprint
+
+ compromiso                Product
+                           Increment
+                           → DoD
+
+=== [p. 14] ===
+Timebox       Timebox en Scrum
+
+                             Sprint: 1 mes o menos
+           Sprint Planning: 8 horas máximo para un Sprint de 1
+
+                                        mes
+                          Daily Meeting: 15 minutos
+
+         Sprint Review: 4 horas máximo para un Sprint de 1 mes
+         Sprint Retrospective: 3 horas máximo para un Sprint de
+
+                                       1 mes
+              Refinamiento del PB: 10% del tiempo de Sprint
+
+                                                                                                                                                                   14
+
+=== [p. 15] ===
+El framework SCRUM  15
+
+DoR
+
+                    DoD
+
+=== [p. 16] ===
+Definición de “Listo” (Ready)
+
+❑ Valor de negocio claramente expresada.                                       16
+
+❑ Detalles suficientemente comprendidos por el Equipo de forma tal que
+        puedan tomar una decisión informada sobre si pueden completar el ítem
+        del product Backlog (PBI).
+
+❑ Dependencias identificadas y no hay dependencias externas que puedan
+        impedir que el PBI se complete.
+
+❑ El equipo ha sido asignado adecuadamente para completar el PBI.
+
+❑ El PBI ha sido debidamente estimado y es lo suficientemente pequeño
+        para ser completado en un Sprint.
+
+❑ Los criterios de aceptación son claros y testeables.
+❑ Los criterios de performance si hay, son claros y testeables.
+❑ El equipo comprende como mostrar el PBI en la Sprint Review.
+
+=== [p. 17] ===
+                   Definición de Hecho (DONE)
+
+❑ Diseño revisado
+
+❑ Código Completo
+
+❑  Código refactorizado
+
+❑  Código con formato estándar
+
+❑  Código Comentado
+
+❑  Código en el repositorio
+
+❑  Código Inspeccionado
+
+❑ Documentación de Usuario actualizada
+
+❑ Probado
+
+❑  Prueba de unidad hecha
+
+❑  Prueba de integración hecha
+
+❑  Prueba de sistema hecha
+
+❑ Cero defectos conocidos
+
+❑ Prueba de Aceptación realizada
+
+❑ En los servidores de producción              17
+
+=== [p. 18] ===
+Capacidad del Equipo en un Sprint
+
+                                                                                                                                                                    18
+
+                                                       Buffer del Sprint
+
+Capacidad total  Capacidad de trabajo en los PBI´s
+   del SPRINT
+                  Tiempo fuera del personal
+                  Otros compromisos externos: soporte,
+                  mantenimiento, trabajo en otros proyectos
+                 Otras actividades del sprint: sprint Planning,
+                 sprint Review, retrospective, grooming
+
+=== [p. 19] ===
+Cálculo de Capacidad del Equipo en un Sprint 19
+
+Persona  Días         Días para otras  Horas por día Horas de Esfuerzo
+         disponibles  actividades                         disponibles
+Jorge    (sin tiempo  Scrum
+Betty    personal)
+Simón                 2                4-7  32-56
+Pedro    10
+Raúl                  2                5-6  30-36
+Total    8
+                      2                4-6  24-36
+         8
+                      2                2-3  14-21
+         9
+                      2                5-6  40-48
+         10
+
+                                            140-197
+
+=== [p. 20] ===
+Ambiente de trabajo
+
+• Abierto
+
+   • El silencio absoluto es un mal signo
+
+• Pizarrones
+• El equipo define sus horarios
+
+                                                                                                                                                                                                        20
+
+=== [p. 21] ===
+Herramientas de Scrum
+
+=== [p. 22] ===
+Taskboard
+
+                                                                                                                                                                                                            22
+
+=== [p. 23] ===
+Taskboard
+
+                                                                                                                                                                                                            23
+
+=== [p. 24] ===
+     BUENA
+GRANULARIDAD
+
+                    MALA
+              GRANULARIDAD
+
+                                                                                       24
+
+=== [p. 25] ===
+Sprint Burndown Charts                                        25
+
+                          A tiempo  Adelantado Atrasado
+
+Días dentro de un Sprint            Días dentro de un Sprint
+
+=== [p. 26] ===
+Gráficos de Seguimiento del Producto
+
+                                                                                                                                                                                                             26
+
+=== [p. 27] ===
+
+=== [p. 28] ===
+Múltiples niveles de planificación
+
+                                       Estrategia
+                                        Portfolio
+                                        Producto
+                                         Release
+                                        Iteración
+
+                                           Día
+
+                                                                                                                                                                         28
+
+=== [p. 29] ===
+    Nivel         Horizonte              Quién                    Foco                    Entregable
+Portfolio  1 año o más           Stakeholders y    Administración de un           Backlog de Portfolio
+Producto                         Product Owners    Portfolio de Producto
+           Arriba de varios      Product Owner y   Visión y evolución del         Visión de Producto,
+Release    meses o más           Stakeholders      producto a través del tiempo   Roadmap y
+                                                                                  características de alto
+Iteración  3 (o menos) a 9       Equipo Scrum,     Balancear continuamente el     nivel
+Día        meses                 Stakeholders      valor de cliente y la calidad  Plan de Release
+                                                   global con las restricciones
+           Cada iteración (de 1  Equipo Scrum      de alcance, cronograma y       Objetivo del Sprint y
+           semana a 1 mes)                         presupuesto                    Sprint Backlog
+                                 Equipo Scrum (al  Que aspectos entregar en el    Inspección del progreso
+           Diaria                menos los que     siguiente sprint               actual y adaptación a la
+                                 trabajan en IPB)  Cómo completar lo              mejor forma de
+                                                   comprometido                   organizar el siguiente
+                                                                                  día de trabajo
+
+                                                                                                                       29
+
+=== [p. 30] ===
+¿Qué y Cuándo estimar?
+
+                                                                                                                                              30
+
+=== [p. 31] ===
+Planificación de Portfolio
+
+                                                                                                                                                        31
+
+=== [p. 32] ===
+Planificación de Producto
+
+                                                                                                                                                     32
+
+=== [p. 33] ===
+33
+
+=== [p. 34] ===
+Planificación
+de Producto
+
+                                                                                                                                                                                                                      34
+
+=== [p. 35] ===
+Planificación
+de Release
+
+                                                                                                                                                                                                                      35
+
+=== [p. 36] ===
+Meses    Niveles de granularidad distintos… 36
+Semanas
+Días                                                         Más grande que un release
+Horas
+                                                                            Más grande que
+                                                                            un sprint
+
+                                                                                     Listo para un
+                                                                                     Sprint
+
+                                                                                     Tareas
+
+=== [p. 37] ===
+Planificación de Release
+
+                                                                                                                                                          37
+
+=== [p. 38] ===
+Releases y Sprints
+
+                                                                                                                                                 38
+
+=== [p. 39] ===
+Cadencia de los Sprints
+
+                                           Release luego de múltiples sprints
+
+                                         Release luego de cada sprint
+
+                                         Release luego de cada feature
+
+                                                                                                                                                       39
+
+=== [p. 40] ===
+Planificación de Iteración: Sprint Planning
+
+                              Planificación del Sprint
+
+Product Backlog                                         Sprint Backlog
+
+            Característica A                                            Tareas =
+                                                                        cómo hacerlo
+Qué hacer?  Característica B
+            Característica C
+
+                              Refinamiento
+                              del PB
+
+                                              La planificación del Sprint
+                                              es la primera actividad
+                                              de cada Sprint
+
+                                                                                                                                                                                       40
+
+=== [p. 41] ===
+Planificación Diaria: Daily Scrum
+
+                                                                                                                                                                  41
+
+Cada 24 horas  Daily Scrum
+
+               Ejecución del
+               Sprint
+
+=== [p. 42] ===
+Métricas en ambientes ágiles
+
+                                                                                                                                                                                                42
+
+=== [p. 43] ===
+Regla de Oro Ágil sobre Métricas
+
+      La medición es una salida, no una actividad
+
+       Una filosofía minimalista
+         sobre las Métricas:
+
+              Medir la que sea necesario
+
+                        y nada más.
+
+=== [p. 44] ===
+       Dos principios ágiles que guían
+          la elección de las Métricas
+
+“Nuestra mayor prioridad es satisfacer al cliente
+por medio de entregas tempranas y continuas
+de software valioso."
+
+                              y
+
+“El Software trabajando es la principal medida
+de progreso."
+
+=== [p. 45] ===
+          Running Tested Features (RTF)
+
+Features                                                                     Running Tested Features                                   RTF
+
+          12
+
+          10
+            8
+            6
+            4
+            2
+
+            0
+                                                                                                                            Iteration
+
+=== [p. 46] ===
+Capacidad
+
+• Horas de Trabajo Disponibles por día (WH) X Días
+  Disponibles Iteración (DA) = Capacidad
+                    WH x DA = Capacidad
+
+• Ejemplo:
+
+   • Equipo de 8 miembros
+   • 4 miembros disponibles los 2 primeros sprints.
+   • 1 miembro se casa en sprints 5 y 6
+   • 6 horas de trabajo
+
+=== [p. 47] ===
+                                        Capacidad
+
+Sprint              1                   2       3         4          5        6         7 Total
+
+Horas               240                 240     480       480       420       420       480 2760
+
+Puntos de Historia  30                  30      45        60         58       52        60       335
+
+                                                          Capacidad
+
+                    600                              480       480                          480
+
+                    500                                                  420       420
+
+                    400                 240
+
+                    300                      2       3         4         5         6        7
+                                   240
+
+                    200
+
+                    100
+
+                       0
+                                     1
+
+=== [p. 48] ===
+  Velocidad (Velocity)
+
+• Velocidad/ Velocity es una medida
+  (métrica) del progreso de un equipo. Se
+  calcula sumando el número de story points
+  (asignados a cada user story) que el equipo
+  completa durante la iteración.
+
+• Se cuentan los story points de las users
+  Stories que están completas, no
+  parcialmente completas.
+
+• La Velocidad corrige los errores de
+  estimación.
+
+                                                                                                                                                                                                             48
+
+=== [p. 49] ===
+Recordemos…. ¿Dónde está la Agilidad?
+
+=== [p. 50] ===
+Bibliografía
+
+              Un agradecimiento
+                especial por los
+
+              gráficos que son de
+                 este libro ☺!!!
+
+                                                                 50

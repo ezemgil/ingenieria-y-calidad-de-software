@@ -1,0 +1,202 @@
+# FUENTE: U4_Aseguramiento_Calidad/U4.4_Testing/PPT_09_Testing_Estrategias_Caja_Negra.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería y Calidad de Software
+Docentes: Judith Meles & Laura Covaro
+
+         TESTING DE SOFTWARE
+
+                                                                         Colaboración de: Consuelo López
+
+=== [p. 2] ===
+¿Qué es el testing?
+
+                                                                                                                                                                                                                        2
+
+=== [p. 3] ===
+¿Cuánto testing es suficiente?
+
+                                                             Promedio, 3 menus
+                                                             4 opciones
+
+                                        Promedio, 10 campos por
+                                        pantalla
+
+Sistema con 20                          Numero de dos dígitos, 101
+pantallas                               valores posibles
+
+Total de testing exhaustivo:       Suponiendo 1 seg por prueba:
+• 20 x 3 x 4 x 10 x 100 = 240.000  4000 minutos -> 67 horas -> 8,5 días
+
+10 seg -> 17 semanas 1 min -> 1,4 años  10 min -> 13,7 años                     3
+
+=== [p. 4] ===
+La Psicología del testing:
+
+Desarrolladores vs Testers
+
+                                                                                                                                                                                                         4
+
+=== [p. 5] ===
+Conceptos: Error vs Defecto
+
+                                                                                                                                                                                                            5
+
+=== [p. 6] ===
+Proceso del Testing
+
+Planificación  Análisis y  Ejecución  Evaluación y
+  y Control     Diseño                  Reportes
+
+                                      6
+
+=== [p. 7] ===
+Niveles de Testing
+
+                                                                                                                                                                                                         7
+
+=== [p. 8] ===
+Niveles de Testing: Testing Unitario
+
+                                                                      Bernardino Rivadavia
+
+                                                                                                                                                                                                         8
+
+=== [p. 9] ===
+Niveles de Testing: Testing de Integración
+
+                                                                                                                                                                                                         9
+
+=== [p. 10] ===
+Niveles de Testing: Testing de Sistema
+
+                                                                                                                                                                                                        10
+
+=== [p. 11] ===
+Niveles de Testing: Testing de Aceptación
+
+                                                                                                                                                                                                        11
+
+=== [p. 12] ===
+Estrategias
+
+                                                                                                                                                                                                        12
+
+=== [p. 13] ===
+Métodos: Quick Quiz
+
+• Unir todos los puntos usando solamente 4 trazos
+
+                                Think out of
+                                the box!!
+
+                                                                                                                                                                                                        13
+
+=== [p. 14] ===
+Métodos
+
+• Para qué usarlos? El tiempo y el presupuesto es
+ limitado
+• Hay que pasar por la mayor cantidad de
+ funcionalidades con la menor cantidad de pruebas
+
+                                                                                                                                                                                                        14
+
+=== [p. 15] ===
+Caja Negra
+
+• Basado en especificaciones
+
+   • Partición de Equivalencias
+   • Análisis de valores límites
+   • Etc.
+
+• Basados en la experiencia
+
+   • Adivinanza de Defectos
+   • Testing Exploratorio
+
+                                                                                                                                                                                                        15
+
+=== [p. 16] ===
+Caja Negra: Partición de Equivalencias
+
+                                                                                                                                                                                                        16
+
+=== [p. 17] ===
+Caja Negra: Partición de Equivalencias
+
+Dos Pasos
+1. Identificar las clases de equivalencia (Válidas y no Válidas)
+
+    • Rango de valores continuos
+    • Valores Discretos
+    • Selección simple
+    • Selección múltiple
+
+2. Identificar los casos de prueba
+                                                                                                                                                                                                        17
+
+=== [p. 18] ===
+Caja Negra: Partición de Equivalencias
+
+1. Un empleado puede percibir hasta $4000 sin pagar impuestos
+2. Para los siguientes $1500, el impuesto es del 10% del total.
+3. Para los próximos $2000, el impuesto aplicado es del 22%
+4. Cualquier monto superior percibirá un 40% de deducciones sobre
+
+     el total.
+
+                                                                                                                                                                                                        18
+
+=== [p. 19] ===
+Caja Negra: Partición de Equivalencias
+
+1. Solución!!!
+
+                                                                                                                                                                                                        19
+
+=== [p. 20] ===
+Caja Negra: Análisis de Valores límites
+
+• Es una variante de la partición de equivalencias, en vez de
+ seleccionar cualquier elemento como representativo de una clase de
+ equivalencia, se seleccionan los bordes de una clase.
+
+                                                                                                                                                                                                        20
+
+=== [p. 21] ===
+Caja Negra: Análisis de Valores límites
+
+• Plantear los Casos de Prueba anteriormente descriptos para el
+ método de Análisis de Valores Límites.
+
+                                                                                                                                                                                                        21
+
+=== [p. 22] ===
+Caja Negra: Análisis de Valores límites
+
+• Solución!
+
+                                                                                                                                                                                                        22
+
+=== [p. 23] ===
+Caja Negra: Basados en la experiencia
+
+   • Adivinanza de Defectos • Testing Exploratorio
+
+                                                                                                                                                                                                        23
+
+=== [p. 24] ===
+Elegir un método
+
+• Cada uno tiene fortalezas y debilidades particulares: un
+ método puede ser bueno para algunas cosas, y no para
+ otras cosas
+
+• El mejor método es no usar un único método. Usar una
+ variedad de técnicas ayudará a un testing efectivo.
+
+                                                                                                                                                                                                        24

@@ -1,0 +1,12 @@
+# FUENTE: Examenes/Final/Bolilla_10005_Procesos_de_Desarrollo_y_Ciclos_de_Vida.pdf
+
+=== [p. 1] ===
+      Universidad Tecnológica Nacional
+      Facultad Regional Córdoba
+     Dpto. Ing. en Sistemas de Información
+
+Ingeniería de Software
+
+TEMA PARA EL EXAMEN
+
+10005 Procesos de Desarrollo y Ciclos de Vida

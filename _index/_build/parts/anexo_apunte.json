@@ -1,0 +1,25 @@
+{
+  "documents": [
+    {
+      "path": "_Transversal/ANEXO_Apunte_extenso_ISW_correcciones_y_huecos.md",
+      "type": "RES",
+      "title": "Anexo al Apunte extenso ISW: correcciones y huecos",
+      "author": "Claude (elaborado en sesión)",
+      "year": "2026",
+      "pages": 0,
+      "lang": "es",
+      "primary_topic": "U3.1",
+      "summary": "Corrige el Apunte_extenso_ISW.pdf (Escritorio) contra las PPT y cubre huecos del programa: SCM con Git, CI/CD, plan de pruebas, ejemplos de partición, proyectos fallidos, trampas del final.",
+      "quality_notes": "Algunas secciones son inferencia o conocimiento general y están marcadas así en el texto: D2 auditoría al grupo de calidad, D3, nombres de niveles CMMI, Lean UX, B4 ramas. Los ejemplos numéricos de C3, C4 y D6 son propios, no de la cátedra. Las correcciones A1 a A4 están verificadas contra PPT_10 p.46, PPT_01 p.45-47 y PPT_11 p.11-14."
+    }
+  ],
+  "sections": [
+    {"path": "_Transversal/ANEXO_Apunte_extenso_ISW_correcciones_y_huecos.md", "loc": "§ A. Correcciones: donde el apunte contradice a las PPT", "topics": ["U2.6", "U3.1", "U2.5", "U2.4", "U2.1", "U4.6", "U4.3"], "label": "12 correcciones del apunte extenso: eficiencia Kanban touch/elapsed, PCA/FCA, Planning Poker, capacidad vs velocidad, refinamiento, Daily vs Review, spike", "concepts": ["Eficiencia del ciclo de proceso", "Auditoría física de configuración (PCA)", "Auditoría funcional de configuración (FCA)", "Velocidad (Velocity)", "Capacidad"]},
+    {"path": "_Transversal/ANEXO_Apunte_extenso_ISW_correcciones_y_huecos.md", "loc": "§ B. SCM, CI/CD y despliegue", "topics": ["U3.1", "U3.2", "U3.3", "U3.4"], "label": "Línea base con Git, flujo completo de un cambio, contenido del Plan de SCM, estrategias de ramas, CI/CD, build vs deploy, Blue-Green y Canary", "concepts": ["Línea base", "Plan de gestión de configuración", "Comité de Control de Cambios", "Integración continua", "Entrega continua", "Despliegue continuo", "Blue-Green", "Canary"]},
+    {"path": "_Transversal/ANEXO_Apunte_extenso_ISW_correcciones_y_huecos.md", "loc": "§ C. Testing", "topics": ["U4.4", "U4.6"], "label": "Proceso y plan de pruebas (PPT_08 p.41-46), regresión, smoke test, regla del 50%, casos derivados del código, TDD no es técnica de testing, ejemplos de partición/valores límite y complejidad ciclomática", "concepts": ["Plan de pruebas", "Prueba de regresión", "Smoke test", "Partición de equivalencias", "Análisis de valores límite", "Complejidad ciclomática"]},
+    {"path": "_Transversal/ANEXO_Apunte_extenso_ISW_correcciones_y_huecos.md", "loc": "§ D. Huecos del programa oficial", "topics": ["U1.1", "U4.3", "U4.1", "U4.2", "U2.7", "U2.1"], "label": "Proyectos fallidos/exitosos (Ariane 5, Linux, Firefox, Apache), auditoría al grupo de calidad, ventajas/desventajas de la calidad, CMMI/SPICE, Lean UX, estimación tradicional", "concepts": ["Proyectos fallidos y exitosos", "Auditoría al grupo de calidad", "Estimación de tres puntos (PERT)"]},
+    {"path": "_Transversal/ANEXO_Apunte_extenso_ISW_correcciones_y_huecos.md", "loc": "§ E. Trampas del final", "topics": ["U2.5", "U2.6", "U3.1", "U4.5", "U4.6"], "label": "Respuestas cortas a las preguntas trampa recurrentes del final", "concepts": []}
+  ],
+  "concepts": [],
+  "questions": []
+}

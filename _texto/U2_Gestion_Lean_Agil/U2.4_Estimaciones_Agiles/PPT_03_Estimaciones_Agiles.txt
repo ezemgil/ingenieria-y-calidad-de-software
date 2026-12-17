@@ -1,0 +1,271 @@
+# FUENTE: U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf
+
+=== [p. 1] ===
+
+=== [p. 2] ===
+No ser dogmático sobre nada.
+Ser pragmático es la clave del éxito en casi todo.
+
+=== [p. 3] ===
+Tips respecto de las estimaciones…
+
+         Si las estimaciones se utilizan como compromisos son muy peligrosas y
+         perjudiciales para cualquier organización.
+
+         Lo más beneficioso en las estimaciones es el “proceso de hacerlas”.
+
+         La estimación podría servir como una gran respuesta temprana sobre si el
+         trabajo planificado es factible o no.
+
+         La estimación puede servir como una gran protección para el equipo.
+
+=== [p. 4] ===
+Estimaciones Ágiles
+
+• Las features/stories son estimadas
+   usando una medida de tamaño
+   relativo conocida como story points
+   (SP)
+
+• Las medidas relativas no son
+   absolutas.
+
+• Story Points no es una medida
+   basada en tiempo
+
+=== [p. 5] ===
+Estimación Relativa
+
+• Las personas no saben estimar en
+ términos absolutos
+
+• Somos buenos comparando cosas
+• Comparar es generalmente más
+
+ rápido.
+• Se obtiene una mejor dinámica grupal
+
+ y pensamiento de equipo más que
+ individual
+• Se emplea mejor el tiempo de análisis
+ de las storys
+
+=== [p. 6] ===
+y…pero, el tamaño?
+
+• “La palabra tamaño refiere a cuan grande o pequeño es
+   algo”
+
+• El tamaño es una medida de la cantidad de trabajo
+   necesaria para producir una feature/story.
+
+• El tamaño indica:
+
+      Cuán compleja es una feature/story
+      Cuánto trabajo es requerido para hacer o completar una
+
+         feature/story
+      Y cuán grande es una feature/story
+
+=== [p. 7] ===
+Por favor, “dé tamaño”
+de estos perros
+
+=== [p. 8] ===
+Descripción del Trabajo vs. Esfuerzo
+
+=== [p. 9] ===
+Tamaño Vs. Esfuerzo
+
+                                 Las estimaciones basadas
+                                 en tiempo son más
+                                 propensas a errores debido
+                                 a varias razones.
+
+                                              Habilidades
+                                              Conocimiento
+                                              Asunciones
+                                              Experiencia
+                                              Familiaridad con los
+
+                                                  dominios de
+                                                  aplicación/negocio
+
+       Tamaño NO ES esfuerzo
+
+=== [p. 10] ===
+Y qué hacemos con el tamaño!?????
+
+ Tamaño por números: 1 a 10
+ Talles de remeras: S, M, L, XL, XXL
+ Serie 2n : 1, 2,4, 8, 16, 32, 64, etc.
+ Fibonacci: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, etc.
+
+   Una vez elegida la escala no se cambia! Si se cambia
+                  cambiamos el metro patrón
+
+=== [p. 11] ===
+Y qué es un Story Point? (una de muchas
+definiciones)
+
+• Es una unidad de medida específica (del equipo) de, complejidad,
+ riesgo y esfuerzo, es lo que “el kilo” a la unidad de nuestro sistema
+ de medición de peso
+
+• Story point da idea del “peso” de cada story y decide cuan grande
+ (compleja) es
+
+• La complejidad de una
+
+    • feature/story tiende a
+    • incrementarse
+
+      exponencialmente.
+
+=== [p. 12] ===
+3 Stories que queremos estimar
+
+Story 1  Compleji-                                Esfuer-  Duda
+         dad                                      zo
+
+Story 2 dad Esfuerzo Compleji- Duda
+
+Story 3  Complejidad                                       Esfuerzo  Duda
+
+“Bubbles” Example courtesy of Rachel Weston, CST
+
+=== [p. 13] ===
+“tamaño” de las Stories                            Story 1
+
+             Story 3
+
+Complexity         Effort  M Complexity Effort
+
+            XL                              Doubt
+
+            Doubt                                  Effort
+
+                                    Complexity     M
+
+                                                         Doubt
+
+                           Story 2
+
+=== [p. 14] ===
+Y si usamos números?                                                       Story 1
+
+             Story 3                                                            Story 2
+
+Complexity         Effort  5 Complexity Effort                              Effort
+
+            13                              Doubt                          5
+
+            Doubt                                              Complexity   Doubt
+
+=== [p. 15] ===
+Velocidad (Velocity)
+
+• Velocidad/ Velocity es una medida (métrica) del progreso de un
+ equipo. Se calcula sumando el número de story points (asignados a
+ cada user story) que el equipo completa durante la iteración.
+
+• Se cuentan los story poins de las Users Storys que están completas,
+ no parcialmente completas.
+
+• La Velocidad corrige los errores de estimación.
+
+=== [p. 16] ===
+Una Propuesta de método de
+estimación
+
+=== [p. 17] ===
+Poker estimation
+
+• Popular entre los Agile practicioners, publicado por Mike Cohn
+
+• Combina opinión de experto, analogía y desegregación.
+
+• Participantes en “planning poker”
+ son desarrolladores
+
+    • “Las personas más competentes en resolver
+      una tarea deben ser quienes las estiman”
+
+=== [p. 18] ===
+   Fibonacci (se acuerdan?)
+
+• La secuencia empieza en 1 y cada numero subsecuente es la suma de los
+ dos precedentes. (1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144….)
+
+=== [p. 19] ===
+Poker Planning
+
+                                  http://www.planningpoker.com/detail.html
+
+=== [p. 20] ===
+¿Cómo “decodificar” las estimaciones?
+
+                                                   0: Quizás ud. no tenga idea de su producto o
+                                                     funcionalidad en este punto.
+
+                                                   1/2, 1: funcionalidad pequeña (usualmente cosmética).
+
+                                                   2-3: funcionalidad pequeña a mediana. Es lo que
+                                                     queremos. 
+
+                                                   5: Funcionalidad media. Es lo que queremos 
+
+                                                   8: Funcionalidad grande, de todas formas lo podemos
+                                                     hacer, pero hay que preguntarse sino se puede partir o
+                                                     dividir en algo más pequeño. No es lo mejor, pero
+                                                     todavía 
+
+                                                   13: Alguien puede explicar por que no lo podemos
+                                                     dividir?
+
+                                                   20: Cuál es la razón de negocio que justifica semejante
+                                                     story y más fuerte aún, por qué no se puede dividir?.
+
+                                                   40: no hay forma de hacer esto en un sprint.
+
+                                                   100: confirmación de que está algo muy mal. Mejor ni
+                                                     arrancar.
+
+=== [p. 21] ===
+ Poker Planning
+
+  Prerrequisitos:
+      Lista de features/stories a ser estimadas
+      Cada estimador tiene un mazo de cartas.
+
+   Pasos:
+     1. Determine la base story ( la canónica) que será usada para comprar con las otras stories. Digamos, Story Z.
+         1.1 La story a ser estimada se lee a todo el equipo.
+         1.2 Los estimadores discuten la story, haciendo preguntas al product owner (las que se necesiten).
+         1.3 Cada estimador selecciona una carta y pone la carta boca abajo en la mesa.
+         1.4 Cuando todos pusieron las cartas, las mismas se exponen al mismo tiempo.
+         1.5 Si todos los estimadores selecciona el mismo valor, ese es el estimado. Sino, los estimadores discuten
+              sus resultados, poniendo especial atención en los más altos y los más bajos. Después de la charla,
+              GOTO to 1.3.
+     2. Se toma la próxima story, se discute con el product owner.
+     3. Cada estimador asigna a la story un valor por comparación contra la base story. “Cuan grande/pequeña,
+
+22 compleja, riesgosa es esta story comparada con Story Z?”. GOTO to 1.3
+
+=== [p. 22] ===
+Agile es empírico,
+Inspeccionar y adaptar
+es mandatorio!
+
+=== [p. 23] ===
+Bibliografía
+
+• Software Estimation: Demystifying the Black Art
+
+ by Steve McConnell
+ Microsoft Press 2006 ISBN:0735605351
+• Agile Estimating and Planning, Mike Cohn,
+  Pearson Education, ISBN: 9780137126347
+• http://www.planningpoker.com/detail.html
+
+                                                                                                                                                                                                        24

@@ -1,0 +1,117 @@
+# FUENTE: U4_Aseguramiento_Calidad/U4.6_Testing_Agil/PPT_17_TDD_Lineamientos_Taxi_Mobile.pdf
+
+=== [p. 1] ===
+Universidad Tecnológica Nacional
+Facultad Regional Córdoba
+Cátedra de Ingeniería de Software
+Docentes: Judith Meles & Laura Covaro
+
+   Test Driven
+  Development
+
+  (TDD)
+
+                                       Cecilia Massano
+
+=== [p. 2] ===
+Práctico de
+    TDD
+
+Taxi Mobile
+
+=== [p. 3] ===
+                  // PRECONDICIONES                    Ejemplo-Taxi Mobile:
+
+                         Establecen el estado inicial  Taxis Libres (identificador verde) con chapa válida para un Barrio
+                        necesario para ejecutar        existente
+                        correctamente los pasos de
+                        prueba.                        def test_mostrar_mapa_taxis_libres_en_barrio ():
+                                                                 // PRECONDICIONES
+def: Es una palabra clave que define                             usuario = {'nombre': 'Franco', 'apellido':
+una función. En este caso, la función                            'Colapinto', 'permisos': 'Administrador de la
+llamada                                                          Central'}
+                                                                 usuario = iniciar_sesion('admin','clave_admin')
+                                                                 configurar_software('Ciudad de Córdoba')
+                                                                 taxis = [{'chapa': 'ABC123', 'estado': 'Libre',
+                                                                 'barrio': 'Nueva Córdoba', 'ubicacion': (10, 20)}]
+
+=== [p. 4] ===
+               // PASOS DEL CASO DE PRUEBA            Ejemplo-Taxi Mobile:
+
+                  Estos pasos reflejan interacciones  Taxis Libres (identificador verde) con chapa válida para un Barrio
+                  del usuario con el sistema y        existente
+                  realizan el llamado a la US
+                                                      // PASOS DEL CASO DE PRUEBA
+mostrar_mapa(...): Llama a la
+funcionalidad principal de la Historia de                      seleccionar_opcion_menu('Ver mapa de taxis')
+Usuario (US) y envía los parametros,
+busca mostrar taxis en el mapa filtrados por                    // Llamado a la US
+estado y barrio.
+                                                               mostrar_mapa (opcion = ‘Mostrar taxis por
+                                                               estado y por barrio’, barrio = ‘Nueva
+                                                               Córdoba’, chapa = [], estado = ‘Libre’)
+
+=== [p. 5] ===
+                  // RESULTADOS                   Ejemplo-Taxi Mobile:
+
+                     Define qué debe devolver el  Taxis Libres (identificador verde) con chapa válida para un Barrio
+                     sistema y valida que el      existente
+                     comportamiento es correcto.
+                                                  // RESULTADOS
+assert: Es una palabra clave que se usa                    mapa_mostrado = mostrar_mapa()
+para verificar condiciones en las pruebas. Si              assert mapa_mostrado['ciudad'] == 'Córdoba',
+la condición dentro del assert es falsa, la                "El mapa mostrado no corresponde a la ciudad
+prueba fallará.                                            de Córdoba"
+                                                           assert all(taxi['estado'] == 'Libre' for taxi
+assert all: Implica que se deben cumplir                   in mapa_mostrado['taxis']), "No todos los
+todas las condiciones para que cumpla la                   taxis están en estado 'Libre'"
+prueba                                                     assert all(taxi['icono'] == 'verde' for taxi
+                                                           in mapa_mostrado['taxis']), "No todos los
+                                                           taxis tienen el ícono verde"
+
+=== [p. 6] ===
+                   Mensaje final            Ejemplo-Taxi Mobile:
+
+Si todas las verificaciones anteriores con  Taxis Libres (identificador verde) con chapa válida para un Barrio
+assert son verdaderas, se imprimirá este    existente
+mensaje, indicando que la prueba ha sido
+exitosa.                                    //Este print sale si todos los casos son
+                                            verdaderos
+
+                                                     print("La prueba para mostrar taxis libres en
+                                                     el barrio 'Nueva Córdoba' ha pasado.")
+
+=== [p. 7] ===
+                PSEUDOCÓDIGO DE LA US        Ejemplo-Taxi Mobile:
+
+       El método mostrar_mapa recibe cuatro  Taxis Libres (identificador verde) con chapa válida para un Barrio existente
+       parámetros: opcion, barrio, chapa,
+       estado y ubicación, y luego toma      def mostrar_mapa(opcion, barrio, chapa, estado, ubicación):
+       decisiones basadas en las diferentes        // Caso de prueba taxis desconectados
+       opciones para mostrar los taxis.            if (opcion == ‘Mostrar todos los taxis’)
+                                                   taxis = buscarTaxiEnBarrio(barrio)
+Ver mapa de taxis                                  (ubicación == None)
+                                                   taxis = buscarTaxiDesconectado (ubicacion)
+
+                                                   // Caso de prueba mostrar taxis en distintos estados en
+                                                       un barrio
+
+                                                   if (opcion == ‘Mostrar taxis por estado y por barrio’)
+                                                   taxis = buscarTaxiPorEstadoYPorBarrio (barrio, estado)
+
+Como Administrador de la Central quiero ver la ubicación de todos los taxis de la central   // Caso de prueba mostrar taxis por chapa
+                                                                                            if (opcion == ‘Mostrar taxis por chapa’)
+y si tienen viajes en curso para saber la disponibilidad actual.                            taxis = buscarTaxiPorChapa (chapa)
+
+ 1. Probar visualizar un conjunto de taxis libres con una chapa válida para un barrio       // Caso de prueba mostrar taxis por barrio y datos de viaje
+         en particular(pasa)
+                                                                                            /if (opcion == ‘Mostrar taxis por barrio’)
+ 2. Probar visualizar un conjunto de taxis libres, solicitados, fuera de servicio y             taxis = buscarTaxiEnBarrio (barrio)
+         ocupados, de un barrio en particular(pasa)
+                                                                                            /if (taxis[i].getEstado() == ‘Ocupado’ && opcion ==
+ 3. Probar visualizar un taxi conectado al sistema por número de chapa (pasa)                   ‘Mostrar datos viaje’)
+ 4. Probar visualizar un conjunto de taxis ocupados (pasa)
+ 5. Probar visualizar los datos de un taxi solicitado y el pasajero que lo solicitó (pasa)   taxis[i].getChapa()
+ 6. Probar visualizar un taxi en un Barrio inexistente (falla)                               taxis[i].getViajeActual().getPasajero().getNombre()
+ 7. Probar visualizar el conjunto de taxis fuera de servicio (pasa)                          taxis[i].getViajeActual().getPasajero().getTelefono()
+ 8. Probar visualizar los datos de un taxi ocupado y el pasajero que lo solicitó (pasa)      taxis[i].getViajeActual().getFechaYHora()

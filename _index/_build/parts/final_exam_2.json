@@ -1,0 +1,1083 @@
+{
+ "questions": [
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 133 (fila 22/06/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Procesos definidos y empíricos — solo pudo dar la definición y lo cortaron. Nota: 7.",
+   "topics": [
+    "U1.2"
+   ],
+   "concepts": [
+    "Proceso definido",
+    "Proceso empírico"
+   ],
+   "exam_id": "CSV-L133",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "22/06/2026",
+   "date_iso": "2026-06-22",
+   "year_inferred": false,
+   "drawn_topic": "Procesos Definidos vs Procesos Empíricos",
+   "drawn_topic_as_written": "Procesos definidos y empiricos",
+   "examiners": [
+    "Ceci"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 133 (fila 22/06/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Cómo se aplica el plan de despliegue en procesos definidos y en empíricos (no supo responder).",
+   "topics": [
+    "U3.4",
+    "U1.2"
+   ],
+   "concepts": [
+    "Estrategias de despliegue",
+    "Proceso definido",
+    "Proceso empírico"
+   ],
+   "exam_id": "CSV-L133",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "22/06/2026",
+   "date_iso": "2026-06-22",
+   "year_inferred": false,
+   "drawn_topic": "Procesos Definidos vs Procesos Empíricos",
+   "drawn_topic_as_written": "Procesos definidos y empiricos",
+   "examiners": [
+    "Ceci"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 133 (fila 22/06/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Prácticas continuas (derivado de la pregunta anterior).",
+   "topics": [
+    "U3.3"
+   ],
+   "concepts": [
+    "Prácticas continuas"
+   ],
+   "exam_id": "CSV-L133",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "22/06/2026",
+   "date_iso": "2026-06-22",
+   "year_inferred": false,
+   "drawn_topic": "Procesos Definidos vs Procesos Empíricos",
+   "drawn_topic_as_written": "Procesos definidos y empiricos",
+   "examiners": [
+    "Ceci"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 133 (fila 22/06/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Actividades de SCM.",
+   "topics": [
+    "U3.1"
+   ],
+   "concepts": [
+    "Actividades de SCM"
+   ],
+   "exam_id": "CSV-L133",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "22/06/2026",
+   "date_iso": "2026-06-22",
+   "year_inferred": false,
+   "drawn_topic": "Procesos Definidos vs Procesos Empíricos",
+   "drawn_topic_as_written": "Procesos definidos y empiricos",
+   "examiners": [
+    "Ceci"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 134 (fila 22/07/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Filosofía Lean y Kanban — primero preguntaron cuáles son los marcos ligeros de las filosofías Lean y Ágil; el alumno describió Kanban y Scrum (prácticas, principios, pilares del empirismo, valores).",
+   "topics": [
+    "U2.6",
+    "U2.2",
+    "U2.5"
+   ],
+   "concepts": [
+    "Lean",
+    "Kanban",
+    "Scrum",
+    "Pilares del empirismo"
+   ],
+   "exam_id": "CSV-L134",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía lean y kanban",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 134 (fila 22/07/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Similitudes entre Scrum y Kanban.",
+   "topics": [
+    "U2.5",
+    "U2.6"
+   ],
+   "concepts": [
+    "Scrum",
+    "Kanban"
+   ],
+   "exam_id": "CSV-L134",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía lean y kanban",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 134 (fila 22/07/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué son los story points; estimación ágil con Planning Poker (qué se considera: complejidad, incertidumbre, esfuerzo).",
+   "topics": [
+    "U2.4"
+   ],
+   "concepts": [
+    "Story Points",
+    "Planning Poker"
+   ],
+   "exam_id": "CSV-L134",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía lean y kanban",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 134 (fila 22/07/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "De qué se trata el testing ágil y el cuadrante ágil (el que contiene todos los tipos de pruebas).",
+   "topics": [
+    "U4.6"
+   ],
+   "concepts": [
+    "Testing ágil",
+    "Cuadrantes del testing ágil"
+   ],
+   "exam_id": "CSV-L134",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía lean y kanban",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 138 (fila 22/07/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Testing ágil — lo dejaron desarrollar hasta los cuadrantes de testing ágil, donde lo frenaron.",
+   "topics": [
+    "U4.6"
+   ],
+   "concepts": [
+    "Testing ágil",
+    "Cuadrantes del testing ágil"
+   ],
+   "exam_id": "CSV-L138",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes agiles",
+   "examiners": [
+    "Valeria",
+    "una ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 138 (fila 22/07/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "User Stories y sus partes (cada componente en detalle); ampliar sobre story points: qué son y cómo se estiman.",
+   "topics": [
+    "U2.3",
+    "U2.4"
+   ],
+   "concepts": [
+    "User Story",
+    "Story Points"
+   ],
+   "exam_id": "CSV-L138",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes agiles",
+   "examiners": [
+    "Valeria",
+    "una ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 138 (fila 22/07/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Diferencia entre estimación y métrica.",
+   "topics": [
+    "U2.1"
+   ],
+   "concepts": [
+    "Métrica vs estimación"
+   ],
+   "exam_id": "CSV-L138",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes agiles",
+   "examiners": [
+    "Valeria",
+    "una ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 138 (fila 22/07/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Diferencia entre un spike y una user story.",
+   "topics": [
+    "U2.3"
+   ],
+   "concepts": [
+    "Spikes",
+    "User Story"
+   ],
+   "exam_id": "CSV-L138",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes agiles",
+   "examiners": [
+    "Valeria",
+    "una ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 138 (fila 22/07/2026) / 5",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Métricas en ambientes tradicionales (solo mencionarlas) y cómo se estima en ese tipo de entornos.",
+   "topics": [
+    "U2.1"
+   ],
+   "concepts": [
+    "Métricas básicas tradicionales (tamaño, esfuerzo, calendario, defectos)",
+    "Estimación de software"
+   ],
+   "exam_id": "CSV-L138",
+   "role": "repregunta_tribunal",
+   "order": 5,
+   "date": "22/07/2026",
+   "date_iso": "2026-07-22",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes agiles",
+   "examiners": [
+    "Valeria",
+    "una ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 159 (fila 05/08/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Prácticas continuas — las 3 principales, relación con SCM y mejora continua, citando autores de la bibliografía; lo pararon antes de las estrategias de despliegue.",
+   "topics": [
+    "U3.3",
+    "U3.4"
+   ],
+   "concepts": [
+    "Integración continua",
+    "Entrega continua",
+    "Despliegue continuo"
+   ],
+   "exam_id": "CSV-L159",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Prácticas continuas en el desarrollo de software",
+   "drawn_topic_as_written": "Prácticas continuas en el desarrollo de Software",
+   "examiners": [
+    "Meles",
+    "un ayudante"
+   ],
+   "notes": "Relato muy parecido al testimonio WA 6 (también Meles + ayudante, CMMI, Nexus/LeSS, 05/08/2026): podría ser el mismo coloquio contado por otra persona o un duplicado; se conserva por las preguntas adicionales (capacidad/velocidad)."
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 159 (fila 05/08/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Relación de las prácticas continuas con el testing: CI con nivel de integración, entrega continua con sistema, despliegue continuo con aceptación.",
+   "topics": [
+    "U3.3",
+    "U4.4"
+   ],
+   "concepts": [
+    "Prácticas continuas",
+    "Niveles de testing"
+   ],
+   "exam_id": "CSV-L159",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Prácticas continuas en el desarrollo de software",
+   "drawn_topic_as_written": "Prácticas continuas en el desarrollo de Software",
+   "examiners": [
+    "Meles",
+    "un ayudante"
+   ],
+   "notes": "Relato muy parecido al testimonio WA 6 (también Meles + ayudante, CMMI, Nexus/LeSS, 05/08/2026): podría ser el mismo coloquio contado por otra persona o un duplicado; se conserva por las preguntas adicionales (capacidad/velocidad)."
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 159 (fila 05/08/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "CMMI: definirlo, qué es, para qué sirve.",
+   "topics": [
+    "U4.2"
+   ],
+   "concepts": [
+    "CMMI"
+   ],
+   "exam_id": "CSV-L159",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Prácticas continuas en el desarrollo de software",
+   "drawn_topic_as_written": "Prácticas continuas en el desarrollo de Software",
+   "examiners": [
+    "Meles",
+    "un ayudante"
+   ],
+   "notes": "Relato muy parecido al testimonio WA 6 (también Meles + ayudante, CMMI, Nexus/LeSS, 05/08/2026): podría ser el mismo coloquio contado por otra persona o un duplicado; se conserva por las preguntas adicionales (capacidad/velocidad)."
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 159 (fila 05/08/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Cómo se estima la capacidad (horas en equipos poco maduros, story points en más experimentados) y para qué sirve la velocidad (aproximar la capacidad de los próximos sprints).",
+   "topics": [
+    "U2.5",
+    "U2.4"
+   ],
+   "concepts": [
+    "Capacidad",
+    "Velocidad (Velocity)"
+   ],
+   "exam_id": "CSV-L159",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Prácticas continuas en el desarrollo de software",
+   "drawn_topic_as_written": "Prácticas continuas en el desarrollo de Software",
+   "examiners": [
+    "Meles",
+    "un ayudante"
+   ],
+   "notes": "Relato muy parecido al testimonio WA 6 (también Meles + ayudante, CMMI, Nexus/LeSS, 05/08/2026): podría ser el mismo coloquio contado por otra persona o un duplicado; se conserva por las preguntas adicionales (capacidad/velocidad)."
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 159 (fila 05/08/2026) / 5",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Nexus y LeSS: por qué se escala, diferencias entre ambos y con Scrum.",
+   "topics": [
+    "U2.5"
+   ],
+   "concepts": [
+    "Nexus",
+    "LeSS"
+   ],
+   "exam_id": "CSV-L159",
+   "role": "repregunta_tribunal",
+   "order": 5,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Prácticas continuas en el desarrollo de software",
+   "drawn_topic_as_written": "Prácticas continuas en el desarrollo de Software",
+   "examiners": [
+    "Meles",
+    "un ayudante"
+   ],
+   "notes": "Relato muy parecido al testimonio WA 6 (también Meles + ayudante, CMMI, Nexus/LeSS, 05/08/2026): podría ser el mismo coloquio contado por otra persona o un duplicado; se conserva por las preguntas adicionales (capacidad/velocidad)."
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 160 (fila 05/08/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Métricas — \"¿Qué se mide?\"; el alumno expandió con énfasis en dominios y métricas en ágil.",
+   "topics": [
+    "U2.1",
+    "U2.5"
+   ],
+   "concepts": [
+    "Métricas de software",
+    "Dominios de métricas (proceso, producto, proyecto)",
+    "Métricas ágiles"
+   ],
+   "exam_id": "CSV-L160",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Métricas de Software",
+   "drawn_topic_as_written": "Metricas de software",
+   "examiners": [
+    "Massano"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 160 (fila 05/08/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "SCM: explicar las actividades (foco en auditorías y control de cambios) y ramas.",
+   "topics": [
+    "U3.1"
+   ],
+   "concepts": [
+    "Actividades de SCM",
+    "Auditorías de SCM",
+    "Rama"
+   ],
+   "exam_id": "CSV-L160",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Métricas de Software",
+   "drawn_topic_as_written": "Metricas de software",
+   "examiners": [
+    "Massano"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 160 (fila 05/08/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué relación hay entre las prácticas continuas y SCM (SCM en ágil tiene como base las prácticas continuas).",
+   "topics": [
+    "U3.3",
+    "U3.2"
+   ],
+   "concepts": [
+    "Prácticas continuas",
+    "SCM en ambientes ágiles"
+   ],
+   "exam_id": "CSV-L160",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Métricas de Software",
+   "drawn_topic_as_written": "Metricas de software",
+   "examiners": [
+    "Massano"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 164 (fila 05/08/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Testing ágil — valores y principios del manifiesto de testing ágil, y cuadrantes.",
+   "topics": [
+    "U4.6"
+   ],
+   "concepts": [
+    "Testing ágil",
+    "Cuadrantes del testing ágil"
+   ],
+   "exam_id": "CSV-L164",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en Ambientes Ágiles",
+   "examiners": [
+    "Massano"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 164 (fila 05/08/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Relación del testing ágil con las prácticas continuas y otra pregunta sobre prácticas continuas.",
+   "topics": [
+    "U3.3",
+    "U4.6"
+   ],
+   "concepts": [
+    "Prácticas continuas",
+    "Testing ágil"
+   ],
+   "exam_id": "CSV-L164",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en Ambientes Ágiles",
+   "examiners": [
+    "Massano"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 164 (fila 05/08/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "En qué parte de la user story están los criterios de aceptación y cómo se relacionan con las reglas de negocio.",
+   "topics": [
+    "U2.3"
+   ],
+   "concepts": [
+    "Criterios de aceptación",
+    "User Story"
+   ],
+   "exam_id": "CSV-L164",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "05/08/2026",
+   "date_iso": "2026-08-05",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en Ambientes Ágiles",
+   "examiners": [
+    "Massano"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 165 (fila 02/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Testing en ambientes ágiles (lo expuso como tema sorteado). Nota: 9.",
+   "topics": [
+    "U4.6"
+   ],
+   "concepts": [
+    "Testing ágil"
+   ],
+   "exam_id": "CSV-L165",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en Ambientes Ágiles",
+   "examiners": [
+    "Micaela Crespo y el ayudante Ezequiel"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 165 (fila 02/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Estrategias de testing: caja negra y caja blanca; cada método de caja negra (valor límite, partición de equivalencias, adivinanza de efectos, exploratorias).",
+   "topics": [
+    "U4.4"
+   ],
+   "concepts": [
+    "Caja negra",
+    "Caja blanca",
+    "Análisis de valores límite",
+    "Partición de equivalencias",
+    "Pruebas exploratorias"
+   ],
+   "exam_id": "CSV-L165",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en Ambientes Ágiles",
+   "examiners": [
+    "Micaela Crespo y el ayudante Ezequiel"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 165 (fila 02/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Cuáles son las prácticas continuas y para qué sirven.",
+   "topics": [
+    "U3.3"
+   ],
+   "concepts": [
+    "Prácticas continuas"
+   ],
+   "exam_id": "CSV-L165",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Testing de Software en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en Ambientes Ágiles",
+   "examiners": [
+    "Micaela Crespo y el ayudante Ezequiel"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 168 (fila 02/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Planificación de productos: MVP, características, hipótesis, cómo se construye, diferencias con MMP y MMF, dinosaurio ágil.",
+   "topics": [
+    "U2.7"
+   ],
+   "concepts": [
+    "MVP (Producto Mínimo Viable)",
+    "MMP (Producto Mínimo Comercializable)",
+    "MMF"
+   ],
+   "exam_id": "CSV-L168",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de Productos en ambientes Lean-Ágiles",
+   "drawn_topic_as_written": "Planificación de Productos en ambientes ágiles",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 168 (fila 02/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Planificación de release y niveles de planificación; product backlog.",
+   "topics": [
+    "U2.7",
+    "U2.4"
+   ],
+   "concepts": [
+    "Planificación de release",
+    "Product Backlog"
+   ],
+   "exam_id": "CSV-L168",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de Productos en ambientes Lean-Ágiles",
+   "drawn_topic_as_written": "Planificación de Productos en ambientes ágiles",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 168 (fila 02/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "User stories: modelo INVEST, DoR y DoD.",
+   "topics": [
+    "U2.3"
+   ],
+   "concepts": [
+    "INVEST",
+    "DoR",
+    "DoD",
+    "User Story"
+   ],
+   "exam_id": "CSV-L168",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de Productos en ambientes Lean-Ágiles",
+   "drawn_topic_as_written": "Planificación de Productos en ambientes ágiles",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 168 (fila 02/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Estimaciones: tradicional y en qué se diferencia de la ágil.",
+   "topics": [
+    "U2.1",
+    "U2.4"
+   ],
+   "concepts": [
+    "Estimaciones tradicionales",
+    "Estimaciones ágiles"
+   ],
+   "exam_id": "CSV-L168",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de Productos en ambientes Lean-Ágiles",
+   "drawn_topic_as_written": "Planificación de Productos en ambientes ágiles",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 168 (fila 02/12/2026) / 5",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué es un elevator pitch.",
+   "topics": [
+    "U2.7"
+   ],
+   "concepts": [
+    "Elevator pitch"
+   ],
+   "exam_id": "CSV-L168",
+   "role": "repregunta_tribunal",
+   "order": 5,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de Productos en ambientes Lean-Ágiles",
+   "drawn_topic_as_written": "Planificación de Productos en ambientes ágiles",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 175 (fila 02/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Frameworks para escalar Scrum: por qué se escala (citó a Brooks), Nexus, qué agrega, cambios en eventos y artefactos. Nota: 10.",
+   "topics": [
+    "U2.5"
+   ],
+   "concepts": [
+    "Nexus"
+   ],
+   "exam_id": "CSV-L175",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Frameworks para escalar Scrum / Nexus",
+   "drawn_topic_as_written": "Frameworks para escalar Scrum / Nexus",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 175 (fila 02/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Requerimientos ágiles: product backlog y por qué tiene granularidad.",
+   "topics": [
+    "U2.3"
+   ],
+   "concepts": [
+    "Product Backlog"
+   ],
+   "exam_id": "CSV-L175",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Frameworks para escalar Scrum / Nexus",
+   "drawn_topic_as_written": "Frameworks para escalar Scrum / Nexus",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 175 (fila 02/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "INVEST: qué significa cada letra, con un ejemplo.",
+   "topics": [
+    "U2.3"
+   ],
+   "concepts": [
+    "INVEST"
+   ],
+   "exam_id": "CSV-L175",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Frameworks para escalar Scrum / Nexus",
+   "drawn_topic_as_written": "Frameworks para escalar Scrum / Nexus",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 175 (fila 02/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué es SCM, qué es una configuración y cuáles son las actividades de SCM.",
+   "topics": [
+    "U3.1"
+   ],
+   "concepts": [
+    "Gestión de la configuración de software (SCM)",
+    "Configuración",
+    "Actividades de SCM"
+   ],
+   "exam_id": "CSV-L175",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Frameworks para escalar Scrum / Nexus",
+   "drawn_topic_as_written": "Frameworks para escalar Scrum / Nexus",
+   "examiners": [
+    "Mica y el ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 179 (fila 02/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Filosofía Lean / Kanban: qué es, desperdicios, principios Lean vinculados con ágil, qué es Kanban.",
+   "topics": [
+    "U2.2",
+    "U2.6"
+   ],
+   "concepts": [
+    "Lean",
+    "Kanban"
+   ],
+   "exam_id": "CSV-L179",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía Lean / Kanban",
+   "examiners": [
+    "Mica y un ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 179 (fila 02/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "El alumno relacionó Lean con SCM (todas las actividades), aseguramiento de calidad y testing.",
+   "topics": [
+    "U3.1",
+    "U4.1",
+    "U4.4"
+   ],
+   "concepts": [
+    "Actividades de SCM"
+   ],
+   "exam_id": "CSV-L179",
+   "role": "continuacion_elegida_por_alumno",
+   "order": 2,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía Lean / Kanban",
+   "examiners": [
+    "Mica y un ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 179 (fila 02/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué es un proceso definido, un proceso empírico y un ciclo de vida.",
+   "topics": [
+    "U1.2"
+   ],
+   "concepts": [
+    "Proceso definido",
+    "Proceso empírico",
+    "Ciclo de vida"
+   ],
+   "exam_id": "CSV-L179",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Filosofía Lean / Kanban",
+   "drawn_topic_as_written": "Filosofía Lean / Kanban",
+   "examiners": [
+    "Mica y un ayudante"
+   ]
+  }
+ ]
+}

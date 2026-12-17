@@ -1,0 +1,190 @@
+{
+  "fuente": "Reconstruido de la planilla de temas sorteados + testimonios + hojas oficiales 10005/10013 (ver _index/EXAMENES.md §5). Códigos 10014, 10016 y 10020 nunca aparecieron: tema desconocido, no incluidos.",
+  "bolillas": [
+    {
+      "code": "10001?",
+      "titulo": "Gestión ágil de proyectos: Scrum",
+      "temas": [
+        "U2.5",
+        "U2.2"
+      ],
+      "veces_sorteada": 2,
+      "ficha": "10001_Scrum.md",
+      "nota": "código incierto"
+    },
+    {
+      "code": "10002",
+      "titulo": "Gestión de Configuración de Software (SCM)",
+      "temas": [
+        "U3.1",
+        "U3.2"
+      ],
+      "veces_sorteada": 6,
+      "ficha": "10002_SCM.md"
+    },
+    {
+      "code": "10003",
+      "titulo": "Métricas de Software",
+      "temas": [
+        "U2.1",
+        "U2.5",
+        "U2.6"
+      ],
+      "veces_sorteada": 8,
+      "ficha": "10003_Metricas.md"
+    },
+    {
+      "code": "10004",
+      "titulo": "Estimaciones de Software",
+      "temas": [
+        "U2.1",
+        "U2.4"
+      ],
+      "veces_sorteada": 5,
+      "ficha": "10004_Estimaciones.md"
+    },
+    {
+      "code": "10005",
+      "titulo": "Procesos de Desarrollo y Ciclos de Vida",
+      "temas": [
+        "U1.2"
+      ],
+      "veces_sorteada": 2,
+      "ficha": "10005_Procesos_y_Ciclos_de_Vida.md"
+    },
+    {
+      "code": "10006",
+      "titulo": "Procesos Definidos vs Procesos Empíricos",
+      "temas": [
+        "U1.2",
+        "U2.2"
+      ],
+      "veces_sorteada": 6,
+      "ficha": "10006_Definidos_vs_Empiricos.md"
+    },
+    {
+      "code": "10007",
+      "titulo": "Componentes de un Proyecto de Software",
+      "temas": [
+        "U1.3",
+        "U2.1"
+      ],
+      "veces_sorteada": 5,
+      "ficha": "10007_Componentes_de_Proyecto.md"
+    },
+    {
+      "code": "10008",
+      "titulo": "Aseguramiento de Calidad de Procesos y Productos",
+      "temas": [
+        "U4.1",
+        "U4.2"
+      ],
+      "veces_sorteada": 4,
+      "ficha": "10008_Calidad_Procesos_y_Productos.md",
+      "nota": "escrito '1008' en la planilla; agrupación no confirmada"
+    },
+    {
+      "code": "10009",
+      "titulo": "Planificación de Productos en ambientes Lean-Ágiles",
+      "temas": [
+        "U2.7"
+      ],
+      "veces_sorteada": 6,
+      "ficha": "10009_Planificacion_de_Productos.md"
+    },
+    {
+      "code": "10010",
+      "titulo": "Testing de Software",
+      "temas": [
+        "U4.4"
+      ],
+      "veces_sorteada": 7,
+      "ficha": "10010_Testing.md"
+    },
+    {
+      "code": "10011",
+      "titulo": "Auditorías de Software",
+      "temas": [
+        "U4.3"
+      ],
+      "veces_sorteada": 4,
+      "ficha": "10011_Auditorias.md"
+    },
+    {
+      "code": "10012",
+      "titulo": "Revisiones Técnicas del Software",
+      "temas": [
+        "U4.5"
+      ],
+      "veces_sorteada": 3,
+      "ficha": "10012_Revisiones_Tecnicas.md"
+    },
+    {
+      "code": "10013",
+      "titulo": "Requerimientos en ambientes ágiles - User Stories",
+      "temas": [
+        "U2.3",
+        "U2.4"
+      ],
+      "veces_sorteada": 3,
+      "ficha": "10013_User_Stories.md"
+    },
+    {
+      "code": "10015",
+      "titulo": "Filosofía Lean y Filosofía Ágil",
+      "temas": [
+        "U2.2"
+      ],
+      "veces_sorteada": 6,
+      "ficha": "10015_Lean_y_Agil.md"
+    },
+    {
+      "code": "10017",
+      "titulo": "Testing de Software en ambientes ágiles",
+      "temas": [
+        "U4.6"
+      ],
+      "veces_sorteada": 12,
+      "ficha": "10017_Testing_Agil.md"
+    },
+    {
+      "code": "10018",
+      "titulo": "Filosofía Lean / Kanban",
+      "temas": [
+        "U2.6",
+        "U2.2"
+      ],
+      "veces_sorteada": 5,
+      "ficha": "10018_Kanban.md"
+    },
+    {
+      "code": "10019",
+      "titulo": "Frameworks para escalar Scrum / Nexus",
+      "temas": [
+        "U2.5"
+      ],
+      "veces_sorteada": 5,
+      "ficha": "10019_Escalar_Scrum_Nexus.md"
+    },
+    {
+      "code": "10021",
+      "titulo": "Prácticas continuas en el desarrollo de software",
+      "temas": [
+        "U3.3",
+        "U3.4"
+      ],
+      "veces_sorteada": 5,
+      "ficha": "10021_Practicas_Continuas.md"
+    },
+    {
+      "code": "s/c",
+      "titulo": "Disciplinas de la Ingeniería de Software",
+      "temas": [
+        "U1.1"
+      ],
+      "veces_sorteada": 1,
+      "ficha": "sc_Disciplinas_IS.md",
+      "nota": "sin código conocido"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "documents": [
+    {"path": "Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf", "type": "EXAMEN", "title": "Primer Parcial práctico 2020 Tema Grupo B — Monopatín Eléctrico", "year": "2020", "pages": 3, "lang": "es", "primary_topic": "U2.3",
+     "summary": "Solo enunciado (12/09/2020, materia aún 'Ingeniería de Software'): MVP con frases verbales y alcance (30 pts) + 2 US completas con estimación en SP y US canónica (70 pts). Dominio: alquiler de monopatines con app mobile, Mercado Pago, viajes, pausas, mantenimiento.",
+     "quality_notes": "Sin resolución. La p. 2 tiene encabezado con fecha 28/04/2020 (plantilla reutilizada)."},
+    {"path": "Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf", "type": "EXAMEN", "title": "Simulacro Primer Parcial práctico 2023 4K4 — TrangoApp (envíos en colaboración)", "year": "2023", "pages": 3, "lang": "es", "primary_topic": "U2.3",
+     "summary": "Solo enunciado de simulacro: MVP (frases verbales + alcance), 2 US completas del rol Transportista con SP, US canónica con SP; opcional 2 US del rol Dador de Carga. Incluye glosario y dominio completo.",
+     "quality_notes": "Sin resolución ni puntajes. Encabezados con fecha 4/5/2021 y pie 'Ciclo lectivo 2021/2023' (plantilla reutilizada)."}
+  ],
+  "sections": [],
+  "concepts": [],
+  "questions": [
+    {"source": "Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf", "loc": "p. 1 / punto 1a", "exam": "P1", "year": "2020", "course": "", "kind": "practico", "text": "Como PO, identificar las User Stories del MVP usando sólo su frase verbal (20 pts).", "topics": ["U2.7", "U2.3"], "concepts": ["MVP", "Frase verbal"]},
+    {"source": "Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf", "loc": "p. 1 / punto 1b", "exam": "P1", "year": "2020", "course": "", "kind": "practico", "text": "Explicar el alcance propuesto para el MVP y justificar la inclusión de las US seleccionadas (10 pts).", "topics": ["U2.7"], "concepts": ["MVP"]},
+    {"source": "Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf", "loc": "p. 1 / punto 2a", "exam": "P1", "year": "2020", "course": "", "kind": "practico", "text": "Escribir 2 US con tarjeta completa (frase verbal, descripción, criterios de aceptación, pruebas de usuario) sobre gestión/carga de cuentas y asociación a Mercado Pago, con estimación en story points justificando cada componente del punto de historia.", "topics": ["U2.3", "U2.4"], "concepts": ["User Story", "Criterios de aceptación", "Pruebas de usuario", "Story Points"]},
+    {"source": "Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf", "loc": "p. 1 / punto 2b", "exam": "P1", "year": "2020", "course": "", "kind": "practico", "text": "Elegir la US canónica (solo frase verbal) del conjunto completo y justificar la elección.", "topics": ["U2.4"], "concepts": ["User Story canónica"]},
+    {"source": "Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf", "loc": "p. 1 / punto 1", "exam": "SIMULACRO", "year": "2023", "course": "4K4", "kind": "practico", "text": "Como PO definir el MVP: US con frase verbal + explicar alcance y justificar la inclusión.", "topics": ["U2.7", "U2.3"], "concepts": ["MVP", "Frase verbal"]},
+    {"source": "Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf", "loc": "p. 1 / punto 2a (+ opcional Dador de Carga)", "exam": "SIMULACRO", "year": "2023", "course": "4K4", "kind": "practico", "text": "2 US completas del rol Transportista (parte del MVP) con criterios, pruebas de usuario y estimación en SP justificando componentes; opcional: 2 US del rol Dador de Carga.", "topics": ["U2.3", "U2.4"], "concepts": ["User Story", "Criterios de aceptación", "Pruebas de usuario", "Story Points"]},
+    {"source": "Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf", "loc": "p. 1 / punto 2b", "exam": "SIMULACRO", "year": "2023", "course": "4K4", "kind": "practico", "text": "Elegir la US canónica, asignarle story points y justificar.", "topics": ["U2.4"], "concepts": ["User Story canónica", "Story Points"]}
+  ]
+}

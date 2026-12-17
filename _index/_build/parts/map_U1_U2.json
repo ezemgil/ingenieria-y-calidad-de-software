@@ -1,0 +1,5320 @@
+{
+ "documents": [
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "type": "PPT",
+   "title": "Introducción a la Ingeniería de Software",
+   "author": "Cátedra (J. Meles, L. Covaro)",
+   "year": "",
+   "pages": 31,
+   "lang": "es",
+   "primary_topic": "U1.1",
+   "summary": "Filminas introductorias: definición de software, software vs manufactura, historia de la IS, factores de éxito/fracaso, SWEBOK, disciplinas, proceso de software, definido vs empírico y ciclos de vida.",
+   "quality_notes": "Slides con poco o nulo texto (imágenes): p.5, 6, 8, 9, 14, 21-22, 29. Typo \"Parmas [1987]\" (es Parnas) y \"SEBOK\" (es SWEBOK) en p.13-14. Numeración impresa de slides desfasada (p.16 muestra 22). Línea de tiempo: No Silver Bullet = 1987 (fecha de IEEE Computer; el paper IFIP es 1986)."
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1986_No_Silver_Bullet.pdf",
+   "type": "LIB",
+   "title": "No Silver Bullet — Essence and Accident in Software Engineering",
+   "author": "Frederick P. Brooks Jr.",
+   "year": "1986/1987",
+   "pages": 16,
+   "lang": "en",
+   "primary_topic": "U1.1",
+   "summary": "Paper clásico: no hay una única tecnología o técnica de gestión que dé una mejora de un orden de magnitud en una década; distingue dificultades esenciales y accidentales y propone ataques a la esencia conceptual.",
+   "quality_notes": "Texto completo legible. Publicado en IFIP 1986 y reimpreso en IEEE Computer 1987 (de ahí las dos fechas que aparecen en el material)."
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "type": "LIB",
+   "title": "The Mythical Man-Month: Essays on Software Engineering (Anniversary Edition)",
+   "author": "Frederick P. Brooks Jr.",
+   "year": "1995",
+   "pages": 322,
+   "lang": "en",
+   "primary_topic": "U1.1",
+   "summary": "Ensayos sobre gestión de proyectos de software (OS/360): mes-hombre mítico y Ley de Brooks, integridad conceptual, estimación, documentos, \"plan to throw one away\", atrasos día a día; incluye No Silver Bullet (cap. 16), \"NSB Refired\" (cap. 17) y revisión a 20 años (cap. 19).",
+   "quality_notes": "Páginas de apertura de capítulo duplicadas en el PDF (p.24/26, 40/42, etc.). Offset variable entre página impresa y página PDF; se usan siempre índices PDF."
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/RES_No_Silver_Bullet.pdf",
+   "type": "RES",
+   "title": "Resumen: No Silver Bullet – 1986, Brooks",
+   "author": "",
+   "year": "",
+   "pages": 6,
+   "lang": "es",
+   "primary_topic": "U1.1",
+   "summary": "Resumen en español, sección por sección, de No Silver Bullet (introducción, dificultades esenciales, avances pasados, esperanzas, ataques prometedores).",
+   "quality_notes": "Resumen de terceros (no de cátedra). Fiel al paper; útil para repaso rápido."
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "type": "CLASE",
+   "title": "Introducción a IS, procesos definidos y empíricos (apunte de clase)",
+   "author": "Covaro / Joaquín Robles",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U1.2",
+   "summary": "Apunte de clase: definición de software, software vs manufactura, hitos históricos, problemas clásicos, ciclo de vida vs proceso vs proyecto, procesos definidos vs empíricos, iterativo vs recursivo, estructura de la cátedra.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Discrepancias vs filminas: fecha de No Silver Bullet 1986 (slide PPT_00 p.4 dice 1987); ejemplos de ciclo de vida \"Cascada, Iterativo e Incremental, Espiral, Modelo en V\" mientras las filminas clasifican en tres tipos básicos (Secuencial, Iterativo/Incremental, Recursivo); el \"ciclo empírico\" (hipótesis-construir-inspeccionar-adaptar) difiere en pasos del \"Patrón de conocimiento\" del slide (Asumir-Construir-Retroalimentar-Revisar-Adaptar). Pone a RUP como ejemplo de proceso definido (coherente con CLASE_02)."
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.2_Ciclos_de_Vida_Procesos/LIB_Cynefin_Mini_book.pdf",
+   "type": "LIB",
+   "title": "Cynefin Mini-book",
+   "author": "",
+   "year": "",
+   "pages": 53,
+   "lang": "en",
+   "primary_topic": "U1.2",
+   "summary": "Mini-libro sobre el marco Cynefin (dominios de complejidad), ubicado en la carpeta de ciclos de vida/procesos.",
+   "quality_notes": "PDF escaneado SIN capa de texto (las 53 páginas del espejo _texto están vacías). No se pudo mapear contenido; requiere OCR. Autor/año no verificables desde el texto."
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "type": "PPT",
+   "title": "Componentes de Proyecto de Desarrollo de Software",
+   "author": "Judith Meles (cátedra)",
+   "year": "",
+   "pages": 51,
+   "lang": "es",
+   "primary_topic": "U1.3",
+   "summary": "Filminas: proceso de software, definido vs empírico, ciclos de vida, relación proceso-proyecto-producto, características de proyecto, administración de proyectos, triple restricción, plan de proyecto, alcance, estimaciones, riesgos, métricas, monitoreo y causas de fracaso.",
+   "quality_notes": "Slides con poco o nulo texto: p.13-14 (preguntas), 16, 21, 26, 38, 44-47 (gráficos). p.1-14 repiten casi literalmente PPT_00 p.17-30."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "type": "CLASE",
+   "title": "Componentes de un proyecto de software (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.1",
+   "summary": "Apunte: gestión tradicional, triple restricción, líder y equipo, plan de proyecto, alcance de producto vs proyecto, selección de ciclo de vida, estimaciones, riesgos (exposición), métricas y monitoreo.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Discrepancias vs PPT_05: el objetivo de proyecto se describe como \"alcanzable y medible\" (slide p.17: no ambiguo y alcanzable); la lista de actividades de planificación omite Asignación de recursos, Programación y Definición de controles (slide p.31). La fórmula Exposición = Probabilidad × Impacto no aparece en las filminas (solo en el apunte)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_04_Estimaciones-de-software_Covaro.md",
+   "type": "CLASE",
+   "title": "Estimaciones de software (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.1",
+   "summary": "Apunte: estimación vs planificación, cono de incertidumbre, qué estimar (tamaño-esfuerzo-calendario-costo), métodos tradicionales (históricos, juicio experto, 3 puntos, Wideband Delphi) y estimación ágil (story points, planning poker).",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Discrepancias vs filminas: Wideband Delphi descrito con discusión abierta de los extremos, mientras PPT_06 p.15 indica retroalimentación anónima vía coordinador; serie de planning poker \"1,2,3,5,8,13,20\" (Fibonacci modificada) vs Fibonacci pura en PPT_03 p.10/18 (la tabla de PPT_03 p.20 sí usa 20, 40, 100); describe Planning Poker como \"materialización de Wideband Delphi\" mientras PPT_03 p.17 dice que combina opinión de experto, analogía y desagregación."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_13_Metricas-tradicionales-Lean-y-Agile_Covaro.md",
+   "type": "CLASE",
+   "title": "Métricas tradicionales, Lean y Ágiles (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.1",
+   "summary": "Apunte: dominios de métricas (proyecto/proceso/producto), métricas básicas, métricas ágiles (velocidad, capacidad, RTF), métricas Kanban (lead/cycle/touch time, eficiencia) y reflexiones de uso.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. El encabezado interno dice \"12_Metricas...\" (numeración distinta al nombre de archivo). Discrepancia: Eficiencia = Touch Time / Lead Time, mientras PPT_11 p.18 y PPT_10 p.46 dicen Touch Time / Elapsed Time. Velocidad definida como SP \"aprobados por el PO\" (el slide habla de SP de US completas)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "type": "LIB",
+   "title": "Software Estimation: Demystifying the Black Art",
+   "author": "Steve McConnell",
+   "year": "2006",
+   "pages": 352,
+   "lang": "en",
+   "primary_topic": "U2.1",
+   "summary": "Libro de referencia de estimación: conceptos (estimación vs objetivo vs compromiso, cono de incertidumbre, fuentes de error), técnicas (contar/calcular/juzgar, datos históricos, juicio experto, descomposición, analogía, proxies incl. story points, Wideband Delphi) y desafíos (tamaño, esfuerzo, cronograma, presentación).",
+   "quality_notes": "Bibliografía citada por PPT_06 y PPT_03. Offset aprox. +31 entre página impresa y PDF."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf",
+   "type": "PPT",
+   "title": "Estimaciones de Software",
+   "author": "Cátedra (J. Meles, L. Covaro)",
+   "year": "",
+   "pages": 18,
+   "lang": "es",
+   "primary_topic": "U2.1",
+   "summary": "Filminas de estimación tradicional: consideraciones (estimar no es planear ni comprometerse), cono de incertidumbre, fuentes de error, métodos (experiencia, recursos, mercado, componentes, algorítmicos), datos históricos, juicio experto (puro, estructurado con fórmula (o+4h+p)/6, Wideband Delphi), actividades omitidas y buffers.",
+   "quality_notes": "p.1 vacía; p.5, 9, 10 solo título (contenido en imagen); p.6 \"Contar\" casi sin texto. Basadas en McConnell 2006."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_11_Metricas_en_los_Diferentes_Enfoques.pdf",
+   "type": "PPT",
+   "title": "Métricas de Software en los Diferentes Enfoques de Gestión",
+   "author": "Judith Meles (cátedra)",
+   "year": "",
+   "pages": 23,
+   "lang": "es",
+   "primary_topic": "U2.1",
+   "summary": "Filminas comparativas de métricas: tradicionales (proceso/proyecto/producto, básicas), ágiles (velocidad, capacidad, RTF) y Kanban/Lean (lead, cycle, touch time, eficiencia, métricas orientadas a servicio) más métricas de producto.",
+   "quality_notes": "p.11 (Velocidad) sin texto; p.13 gráfico RTF. Cubre U2.1, U2.5 y U2.6."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "type": "LIB",
+   "title": "Lean Software Development: An Agile Toolkit",
+   "author": "Mary Poppendieck, Tom Poppendieck",
+   "year": "2003",
+   "pages": 184,
+   "lang": "en",
+   "primary_topic": "U2.2",
+   "summary": "Siete principios lean aplicados al software (eliminar desperdicio, amplificar aprendizaje, decidir lo más tarde posible, entregar lo más rápido posible, dar poder al equipo, construir integridad, ver el todo) con 22 herramientas.",
+   "quality_notes": "Los nombres de los 7 principios de las filminas (PPT_10 p.3) siguen esta edición 2003."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "type": "LIB",
+   "title": "Implementing Lean Software Development: From Concept to Cash",
+   "author": "Mary Poppendieck, Tom Poppendieck",
+   "year": "2006",
+   "pages": 443,
+   "lang": "en",
+   "primary_topic": "U2.2",
+   "summary": "Historia de lean, siete principios (versión 2006) con mitos, valor, los siete desperdicios del software, velocidad, personas, conocimiento, calidad, socios y hoja de ruta.",
+   "quality_notes": "Usa nombres distintos para los principios (Build Quality In, Create Knowledge, Defer Commitment, Deliver Fast, Respect People, Optimize the Whole) que las filminas (versión 2003)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "type": "CLASE",
+   "title": "Requerimientos ágiles y User Stories (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.3",
+   "summary": "Apunte: principios ágiles y requerimientos, triángulo de hierro tradicional vs ágil, product backlog just in time, user stories (3C, plantilla, criterios y pruebas de aceptación), INVEST y DoR/DoD, jerarquía épica/tema, spikes.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Discrepancias menores vs PPT_02: traduce la V de INVEST como \"Evaluable/Valiosa\" (slide p.51: Valuable, debe tener valor para el cliente); plantilla \"Como/Quiero/Para poder\" vs slide p.26 \"Como <rol>, yo puedo <actividad> de forma tal que <valor>\"; afirma que el DoR \"se apoya en INVEST\", mientras la checklist DoR de PPT_07 p.16 es más amplia."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "type": "LIB",
+   "title": "User Stories Applied: For Agile Software Development",
+   "author": "Mike Cohn",
+   "year": "2004",
+   "pages": 352,
+   "lang": "en",
+   "primary_topic": "U2.3",
+   "summary": "Libro base de user stories: escritura (INVEST), modelado de roles, recolección, proxies, pruebas de aceptación, estimación y planificación de releases/iteraciones, velocidad, qué no son las stories, smells, uso con Scrum.",
+   "quality_notes": "PDF generado desde CHM (marca de agua \"ChmMagic\" en cada página). PPT_02 p.61 indica capítulos 1, 2 y 6 como lectura."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "type": "PPT",
+   "title": "Filosofía Ágil / Requerimientos Ágiles – User Stories",
+   "author": "Cátedra",
+   "year": "",
+   "pages": 61,
+   "lang": "es",
+   "primary_topic": "U2.3",
+   "summary": "Filminas: manifiesto y filosofía ágil, requerimientos ágiles (BRUF, tipos de requerimientos, tradicional vs ágil), user stories (3C, plantilla, multipropósito, porciones verticales), modelado de roles, criterios y pruebas de aceptación, DoR/DoD, INVEST, niveles de abstracción, spikes.",
+   "quality_notes": "Slides sin texto o solo título (contenido en imagen): p.2-4 (manifiesto: valores y 12 principios), 12, 19-20 (tradicional vs ágil), 28, 32, 37-38, 43, 49-50 (DoR y DoD: solo título), 53. Numeración impresa desfasada."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "type": "LIB",
+   "title": "Agile Estimating and Planning",
+   "author": "Mike Cohn",
+   "year": "2006",
+   "pages": 380,
+   "lang": "en",
+   "primary_topic": "U2.4",
+   "summary": "Estimación y planificación ágil: propósito de planificar, por qué falla, enfoque ágil (niveles de planificación), story points vs días ideales, técnicas (planning poker), priorización, división de stories, planificación de release e iteración, velocidad, buffers, multi-equipo, seguimiento y comunicación.",
+   "quality_notes": "Bibliografía citada por PPT_03; probablemente fuente de gráficos de PPT_07 (p.50 agradece gráficos de un libro sin texto legible)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "type": "PPT",
+   "title": "Estimaciones Ágiles",
+   "author": "Cátedra",
+   "year": "",
+   "pages": 23,
+   "lang": "es",
+   "primary_topic": "U2.4",
+   "summary": "Filminas: estimación relativa, tamaño vs esfuerzo, escalas, story points, ejemplo complejidad/esfuerzo/duda, velocidad, planning poker (Fibonacci, decodificación de valores, pasos).",
+   "quality_notes": "p.1 vacía; p.7-8, 16, 19 sin texto (imágenes)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "type": "CLASE",
+   "title": "Scrum y métricas ágiles (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Apunte: cambios Guía Scrum 2020 (responsabilidades, refinamiento, compromisos de artefactos), timebox, DoR vs DoD, tablero y pull, burndown, niveles de planificación, planificación de release, velocidad y capacidad.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Incluye nota administrativa de parcial. Discrepancias: dice que el burndown \"no es una métrica oficial\" y ubica Sprint de 2-4 semanas (Guía: un mes o menos); refinamiento \"hasta 10%\" (dato de PPT_07 p.14, no de la Guía Scrum 2020). Burndown en story points (slides no especifican unidad)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_08_Framework-para-escalar-Scrum-Nexus_Covaro.md",
+   "type": "CLASE",
+   "title": "Framework para escalar Scrum: Nexus (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Apunte: repaso Scrum 2020 y Nexus (3-9 equipos, un único producto), Nexus Integration Team, eventos Nexus (refinamiento, planning, daily, review, retrospectiva en 3 pasos), artefactos (PB único, Nexus Sprint Backlog, Incremento Integrado).",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. ÚNICA fuente sobre Nexus en U1/U2: no hay filminas ni Guía Nexus en la carpeta. La retrospectiva en 3 partes corresponde a la Guía Nexus 2018 (la de 2021 la simplificó): verificar. Sprint \"de 1 a 4 semanas\" (Guía Scrum: un mes o menos)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_09_Planificacion-release-y-sprint_Massano.md",
+   "type": "CLASE",
+   "title": "Planificación de release y sprint (sesión práctica)",
+   "author": "Covaro (archivo atribuido a Massano)",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Apunte de clase práctica: planificación de release (velocidad, capacidad inicial), sprint planning (goal, selección, tareas en horas, pull), justificación del MVP, conceptos para el parcial (binariedad, capacidad, deuda técnica).",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Inconsistencia de autoría: nombre de archivo dice Massano, encabezado dice Covaro. Mayormente notas administrativas del parcial en §1. Sugiere capacidad inicial de 5-8 SP por persona por sprint (dato no presente en filminas)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "type": "LIB",
+   "title": "Agile Retrospectives: Making Good Teams Great",
+   "author": "Esther Derby, Diana Larsen",
+   "year": "2006",
+   "pages": 181,
+   "lang": "en",
+   "primary_topic": "U2.5",
+   "summary": "Guía de retrospectivas: estructura en 5 etapas (preparar el escenario, reunir datos, generar ideas, decidir qué hacer, cerrar), facilitación y catálogo de actividades; retrospectivas de release/proyecto.",
+   "quality_notes": "Bibliografía citada por PPT_15. Offset +18 entre página impresa y PDF."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "type": "LIB",
+   "title": "Scrum y XP desde las trincheras",
+   "author": "Henrik Kniberg",
+   "year": "2007",
+   "pages": 122,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Relato práctico de cómo un equipo implementa Scrum+XP: product backlog, sprint planning, DoD, planning poker, sprint backlog y burndown, demos, retrospectivas, planificación de entregas, pruebas, múltiples equipos.",
+   "quality_notes": "Traducción al castellano (InfoQ/proyectalis). Basado en Scrum pre-2020 (roles, \"Dueño de Producto\"), terminología anterior a la Guía 2020."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Skarin_Kanban_y_Scrum.pdf",
+   "type": "LIB",
+   "title": "Kanban y Scrum – obteniendo lo mejor de ambos",
+   "author": "Henrik Kniberg, Mattias Skarin",
+   "year": "2010",
+   "pages": 144,
+   "lang": "es",
+   "primary_topic": "U2.6",
+   "summary": "Comparación Scrum vs Kanban (prescriptividad, roles, timebox, límites de WIP por estado vs por iteración, empirismo, tableros) y caso de estudio de Kanban en operaciones.",
+   "quality_notes": "Ubicado en carpeta U2.5 pero su tema principal es la comparación Kanban/Scrum (U2.6). Índice del PDF ilegible (fuente corrupta en p.3-8); se mapeó por encabezados de página."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "type": "LIB",
+   "title": "La Guía Scrum (noviembre 2020)",
+   "author": "Ken Schwaber, Jeff Sutherland",
+   "year": "2020",
+   "pages": 17,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Guía oficial de Scrum 2020 en español: definición, teoría (empirismo, lean), valores, Scrum Team, eventos, artefactos con sus compromisos y cambios 2017→2020.",
+   "quality_notes": "Fuente normativa. No contiene Nexus/LeSS ni métricas (velocidad, burndown no figuran)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "type": "PPT",
+   "title": "Scrum 2020 – Planificación de release y sprint – Métricas",
+   "author": "Judith Meles (cátedra)",
+   "year": "",
+   "pages": 50,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Filminas: cultura ágil y empirismo, manifiesto, Scrum 2020 (definición, artefactos y compromisos, timeboxes, DoR, DoD), capacidad del sprint, taskboard, burndown, niveles de planificación (portfolio a día), release y sprint planning, métricas ágiles (RTF, capacidad, velocidad).",
+   "quality_notes": "Muchas slides-imagen sin texto: p.5-6 (manifiesto), 10-12 (diagrama del framework), 21-23 (taskboard), 26-27, 30-35, 37-38, 49-50. NO cubre Nexus ni otros frameworks de escalado pese al nombre de la carpeta."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_15_Retrospectivas.pdf",
+   "type": "PPT",
+   "title": "Retrospectivas",
+   "author": "Judith Meles (cátedra)",
+   "year": "",
+   "pages": 32,
+   "lang": "es",
+   "primary_topic": "U2.5",
+   "summary": "Filminas: propósito de la retrospectiva, 5 etapas (Derby & Larsen) con tiempos para 2 h, señales de malas retrospectivas, recomendaciones y dinámicas prácticas.",
+   "quality_notes": "p.1, 18-19, 27-32 mayormente imágenes (dinámicas: barco de vela, hacer más/menos, etc.). Inconsistencia en p.17: los minutos suman 100 (no 120) y \"Cerrar 10% = 17 min\" no cuadra."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/CLASE_12_Filosofia-Lean-y-Kanban_Meles.md",
+   "type": "CLASE",
+   "title": "Filosofía Lean y Kanban (apunte de clase)",
+   "author": "Meles",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.6",
+   "summary": "Apunte: origen Toyota, 7 principios lean, desperdicios, Kanban (visualización, JIT, colas, pull, WIP), métricas de flujo, clases de servicio y Kanban como método evolutivo.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Encabezado interno \"11_Filosofia...\" (numeración distinta). Discrepancias: Eficiencia = Touch/Lead Time (slides: Touch/Elapsed Time); clase \"Intangible\" asimilada a deuda técnica (en PPT_10 p.32 es una clase de servicio con políticas propias); solo menciona 5 desperdicios vs 7+1 de PPT_10 p.6-7; presenta Kanban como \"framework\" mientras las filminas y la guía lo definen como \"método\"."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "type": "LIB",
+   "title": "Kanban: Cambio evolutivo exitoso para su negocio de tecnología",
+   "author": "David J. Anderson",
+   "year": "2011 (ed. español)",
+   "pages": 279,
+   "lang": "es",
+   "primary_topic": "U2.6",
+   "summary": "Libro fundacional del método Kanban: dilema del director ágil, qué es Kanban, receta para el éxito, cultura kaizen, mapeo de cadena de valor, cadencias, límites WIP, clases de servicio, métricas, escalado, cuellos de botella, variabilidad.",
+   "quality_notes": "Edición en español (incluye cap. 21 Kanban en Latinoamérica). Offset +18 entre página impresa y PDF."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "type": "LIB",
+   "title": "Kanban Esencial Condensado",
+   "author": "David J. Anderson, Andy Carmichael",
+   "year": "2016",
+   "pages": 90,
+   "lang": "es",
+   "primary_topic": "U2.6",
+   "summary": "Resumen oficial del método: qué es Kanban, valores, principios directores y fundacionales, sistemas de flujo (Ley de Little), 6 prácticas generales, STATIK, roles, previsión y métricas, glosario.",
+   "quality_notes": "Traducción al español; título interno \"Essential Kanban Condensed\". Offset ~+9."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Guia_Oficial_Metodo_Kanban_2021_ES.pdf",
+   "type": "LIB",
+   "title": "La Guía Oficial del Método Kanban v1 (feb. 2021)",
+   "author": "Kanban University / Mauvius Group",
+   "year": "2021",
+   "pages": 15,
+   "lang": "es",
+   "primary_topic": "U2.6",
+   "summary": "Guía oficial breve: definición de Kanban, principios (gestión del cambio, entrega del servicio), 6 prácticas generales, metáfora Kan-Bahn, utilización vs rendimiento, clases de servicio, STATIK, tableros, límites WIP, métricas y cadencias.",
+   "quality_notes": "Página impresa = página PDF."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "type": "LIB",
+   "title": "Lean from the Trenches",
+   "author": "Henrik Kniberg",
+   "year": "2011",
+   "pages": 75,
+   "lang": "en",
+   "primary_topic": "U2.6",
+   "summary": "Caso real (policía sueca, PUST) de gestión lean/kanban de un proyecto grande: tablero, cadencias, definición de listo/terminado, bugs, mejora continua, buffers vs WIP, métricas (velocidad, cycle time, CFD, eficiencia de ciclo).",
+   "quality_notes": "Versión \"draft 0.9\" (no el libro final de Pragmatic). Página impresa = página PDF."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "type": "PPT",
+   "title": "Lean y Kanban",
+   "author": "Judith Meles (cátedra)",
+   "year": "",
+   "pages": 47,
+   "lang": "es",
+   "primary_topic": "U2.6",
+   "summary": "Filminas: principios lean, desperdicios (7+1, manufactura vs conocimiento, tipos 1 y 2), Kanban (definición, origen JIT, valores, principios, prácticas), WIP, flujo y colas, pull, tipos de trabajo, políticas explícitas, clases de servicio, cadencias y métricas.",
+   "quality_notes": "p.6, 14, 22, 35, 42 casi sin texto (imágenes). p.35-39 repiten p.23-26. La práctica \"Implementar ciclos de retroalimentación\" no aparece como texto (p.42 \"Cadencias\" es imagen)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/CLASE_05_Gestion-de-producto_Covaro.md",
+   "type": "CLASE",
+   "title": "Gestión de producto y MVP (apunte de clase)",
+   "author": "Covaro",
+   "year": "",
+   "pages": 0,
+   "lang": "es",
+   "primary_topic": "U2.7",
+   "summary": "Apunte: gestión de producto vs proyecto, pirámide de necesidades del producto, Lean Startup (construir-medir-aprender, pivotar), MVP/MVF/MMF/MMR, saltos de fe, audacia cero, roadmap del MVP.",
+   "quality_notes": "Apunte .md (no paginado): referencias por § encabezado. Encabezado interno \"05_Requerimientos-agiles-gestion-de-producto\". Discrepancias vs PPT_04: \"Audacia de cero\" explicada como miedo de empresas con clientes a arriesgar (slide p.32-33: es más fácil conseguir fondos con cero ingresos/clientes que con números pequeños, lo que incentiva a postergar el lanzamiento); afirma que el Release 1 \"es esencialmente un MVP\" mientras el slide p.17 dice MMP = MMR1 y que el MVP es más cercano a prototipos; omite MMP; llama al ciclo \"Construir-Medir-Aprender\" (slide: Build-Experiment-Learn)."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "type": "LIB",
+   "title": "Lean UX: Applying Lean Principles to Improve User Experience",
+   "author": "Jeff Gothelf (con Josh Seiden)",
+   "year": "2013",
+   "pages": 151,
+   "lang": "en",
+   "primary_topic": "U2.7",
+   "summary": "Lean UX: fundamentos (design thinking, ágil, Lean Startup), principios, visión/framing/outcomes (supuestos e hipótesis), diseño colaborativo, MVPs y experimentos, feedback e investigación, integración con Agile y cambios organizacionales.",
+   "quality_notes": "Única fuente en U1/U2 sobre Lean UX y Design Thinking (este último solo como fundamento, p.25-26). No hay filminas de cátedra sobre Lean UX/Design Thinking."
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "type": "PPT",
+   "title": "Gestión de Productos",
+   "author": "Judith Meles (cátedra)",
+   "year": "",
+   "pages": 41,
+   "lang": "es",
+   "primary_topic": "U2.7",
+   "summary": "Filminas: por qué creamos productos, evolución de productos, MVP/MVF/MMF con el dinosaurio, MVP-MMF-MMP-MMR, errores comunes, Lean Startup (Build-Experiment-Learn, Dropbox, audacia de cero, saltos de fe, hipótesis de valor y crecimiento, Facebook), preparar un MVP y matriz de priorización.",
+   "quality_notes": "p.3, 16, 23, 41 sin texto (imágenes). Inconsistencia: p.15 lista \"Minimal Release Feature\" mientras p.16-17 hablan de MMR (Minimum Marketable Release). No cubre Design Thinking ni Lean UX."
+  }
+ ],
+ "sections": [
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 2-3",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Definición de software (programas + documentación), tipos (sistema, utilitarios, aplicación) y 5 razones para no comparar software con manufactura",
+   "concepts": [
+    "Software",
+    "Software vs manufactura"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 4-6",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Historia de la IS: 1968 NATO, Mythical Man-Month 1975, No Silver Bullet, CMM/CMMI, Manifiesto Ágil 2001, Lean SD 2003",
+   "concepts": [
+    "Historia de la Ingeniería de Software"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 7-12",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Problemas del desarrollo de software, errores costosos, factores de éxito y de fracaso de proyectos (porcentajes), \"saber programar no es suficiente\"",
+   "concepts": [
+    "Problemas del desarrollo de software (crisis del software)",
+    "Factores de éxito de proyectos",
+    "Factores de fracaso de proyectos"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 13-16",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Definición de IS (Parnas: multi-person construction of multi-version software), SWEBOK v3 (15 áreas), disciplinas técnicas, de gestión y de soporte",
+   "concepts": [
+    "Ingeniería de Software",
+    "SWEBOK",
+    "Disciplinas de la Ingeniería de Software"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 17-18",
+   "topics": [
+    "U1.2",
+    "U1.3"
+   ],
+   "label": "Proceso de software: definición IEEE y Sw-CMM; personas, procedimientos y herramientas",
+   "concepts": [
+    "Proceso de software"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 19-24",
+   "topics": [
+    "U1.2"
+   ],
+   "label": "Procesos definidos vs empíricos (ejemplo de Irvine), patrón de conocimiento empírico",
+   "concepts": [
+    "Proceso definido",
+    "Proceso empírico",
+    "Patrón de conocimiento en procesos empíricos"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 25-30",
+   "topics": [
+    "U1.2",
+    "U1.3"
+   ],
+   "label": "Ciclos de vida: definición, relación ciclo de vida del producto y del proyecto, ciclo de vida como representación de un proceso, tipos básicos (secuencial, iterativo/incremental, recursivo), referencia a McConnell Rapid Development cap. 7",
+   "concepts": [
+    "Ciclo de vida",
+    "Ciclo de vida del producto vs del proyecto",
+    "Ciclo de vida secuencial",
+    "Ciclo de vida iterativo/incremental",
+    "Ciclo de vida recursivo"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/PPT_00_Introduccion_a_la_Ingenieria_de_Software.pdf",
+   "loc": "p. 31",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Referencias bibliográficas de la cátedra (Sommerville, Brooks, McConnell, Cohn, Scrum Guide, Manifiesto)",
+   "concepts": []
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1986_No_Silver_Bullet.pdf",
+   "loc": "p. 1-2",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Abstract e introducción: no hay bala de plata; tareas esenciales vs accidentales",
+   "concepts": [
+    "No Silver Bullet",
+    "Dificultades esenciales y accidentales"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1986_No_Silver_Bullet.pdf",
+   "loc": "p. 2-5",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Does It Have To Be Hard? Dificultades esenciales: complejidad, conformidad, mutabilidad, invisibilidad",
+   "concepts": [
+    "Propiedades esenciales del software"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1986_No_Silver_Bullet.pdf",
+   "loc": "p. 5-6",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Avances pasados que resolvieron dificultades accidentales: lenguajes de alto nivel, time-sharing, entornos unificados",
+   "concepts": [
+    "Dificultades esenciales y accidentales"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1986_No_Silver_Bullet.pdf",
+   "loc": "p. 6-12",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Hopes for the Silver: Ada, POO, IA, sistemas expertos, programación automática y gráfica, verificación formal, herramientas, workstations",
+   "concepts": [
+    "No Silver Bullet"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1986_No_Silver_Bullet.pdf",
+   "loc": "p. 12-16",
+   "topics": [
+    "U1.1",
+    "U1.2"
+   ],
+   "label": "Ataques prometedores a la esencia: comprar vs construir, refinamiento de requisitos y prototipado rápido, desarrollo incremental (\"grow, not build\"), grandes diseñadores",
+   "concepts": [
+    "Ataques a la esencia conceptual",
+    "Ciclo de vida iterativo/incremental"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 15-23",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Cap. 1 The Tar Pit: por qué la programación de sistemas es difícil; producto de sistemas de programación",
+   "concepts": [
+    "Problemas del desarrollo de software (crisis del software)"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 24-39",
+   "topics": [
+    "U1.1",
+    "U2.1"
+   ],
+   "label": "Cap. 2 The Mythical Man-Month: falacia del mes-hombre, optimismo, Ley de Brooks (p.38)",
+   "concepts": [
+    "Mes-hombre mítico",
+    "Ley de Brooks"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 40-48",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 3 The Surgical Team: organización de equipos pequeños tipo cirujano",
+   "concepts": [
+    "Equipo de proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 49-60",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Cap. 4 Aristocracy, Democracy, and System Design: integridad conceptual (p.52-53)",
+   "concepts": [
+    "Integridad conceptual"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 61-68",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Cap. 5 The Second-System Effect",
+   "concepts": []
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 80-92",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 7 Why Did the Tower of Babel Fail?: comunicación y organización en proyectos grandes",
+   "concepts": []
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 93-102",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 8 Calling the Shot: estimación de productividad y esfuerzo",
+   "concepts": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 113-118",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 10 The Documentary Hypothesis: documentos de gestión (objetivos, especificación, cronograma, presupuesto)",
+   "concepts": [
+    "Plan de proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 119-127",
+   "topics": [
+    "U1.2"
+   ],
+   "label": "Cap. 11 Plan to Throw One Away: sistema piloto, planificar para el cambio, mantenimiento",
+   "concepts": []
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 153-162",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 14 Hatching a Catastrophe: el atraso se produce día a día; hitos concretos y seguimiento (citado en PPT_05 p.45-46)",
+   "concepts": [
+    "Monitoreo y control"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 178-204",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Cap. 16 reimpresión de No Silver Bullet—Essence and Accident",
+   "concepts": [
+    "No Silver Bullet",
+    "Propiedades esenciales del software",
+    "Ataques a la esencia conceptual"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 205-226",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Cap. 17 \"No Silver Bullet\" Refired: críticas y actualización (Harel, Jones, POO, reuso)",
+   "concepts": [
+    "No Silver Bullet"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 227-250",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Cap. 18 Propositions of The Mythical Man-Month: True or False? (resumen de proposiciones por capítulo)",
+   "concepts": [
+    "Ley de Brooks"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/LIB_Brooks_1995_The_Mythical_Man-Month.pdf",
+   "loc": "p. 251-290",
+   "topics": [
+    "U1.1",
+    "U1.2"
+   ],
+   "label": "Cap. 19 MMM after 20 Years: integridad conceptual, falacia del modelo cascada y modelo de construcción incremental (p.265-268), build every night, people are everything",
+   "concepts": [
+    "Ciclo de vida secuencial",
+    "Ciclo de vida iterativo/incremental",
+    "Integridad conceptual"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/RES_No_Silver_Bullet.pdf",
+   "loc": "p. 1-2",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Resumen: introducción y dificultades esenciales (complejidad, conformidad, mutabilidad, invisibilidad)",
+   "concepts": [
+    "No Silver Bullet",
+    "Propiedades esenciales del software",
+    "Dificultades esenciales y accidentales"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/RES_No_Silver_Bullet.pdf",
+   "loc": "p. 2-4",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Resumen: avances pasados (accidentales) y esperanzas de bala de plata",
+   "concepts": [
+    "Dificultades esenciales y accidentales"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/RES_No_Silver_Bullet.pdf",
+   "loc": "p. 4-6",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Resumen: ataques prometedores a la esencia conceptual",
+   "concepts": [
+    "Ataques a la esencia conceptual"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "loc": "§ 1. Naturaleza y Definición de Software",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Software = programas + documentación; software vs manufactura (unicidad, imprevisibilidad, no se desgasta, no lo rigen leyes físicas)",
+   "concepts": [
+    "Software",
+    "Software vs manufactura"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "loc": "§ 2. Hitos Históricos en la Ingeniería de Software",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Mythical Man-Month y Ley de Brooks, errores críticos de los 80, No Silver Bullet, Internet, CMM/CMMI y Manifiesto Ágil",
+   "concepts": [
+    "Historia de la Ingeniería de Software",
+    "Ley de Brooks",
+    "No Silver Bullet"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "loc": "§ 3. Problemas Clásicos en el Desarrollo de Software",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Costos y tiempos excedidos, insatisfacción, mala calidad; factores de éxito",
+   "concepts": [
+    "Problemas del desarrollo de software (crisis del software)",
+    "Factores de éxito de proyectos"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "loc": "§ 4. Conceptos Fundamentales: Ciclo de Vida, Proceso y Proyecto",
+   "topics": [
+    "U1.2",
+    "U1.3"
+   ],
+   "label": "Ciclo de vida (abstracción: fases y orden) vs proceso (implementación: cómo, quién, con qué) y relación producto-proceso-ciclo de vida",
+   "concepts": [
+    "Ciclo de vida",
+    "Proceso de software",
+    "Relación proceso-proyecto-producto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "loc": "§ 5. Procesos Definidos vs. Procesos Empíricos",
+   "topics": [
+    "U1.2"
+   ],
+   "label": "Definido (modelo industrial) vs empírico (experiencia, inspección y adaptación); ciclo empírico; iterativo/incremental vs recursivo",
+   "concepts": [
+    "Proceso definido",
+    "Proceso empírico",
+    "Ciclo de vida iterativo/incremental",
+    "Ciclo de vida recursivo"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.1_Disciplina_IS/CLASE_01_Intro-IS-procesos-definidos-y-empiricos_Covaro.md",
+   "loc": "§ 6. Estructura de la Cátedra y Evaluación (Nota Administrativa)",
+   "topics": [
+    "U1.1"
+   ],
+   "label": "Tres ramas de la IS en la materia: disciplinas técnicas (testing), de gestión y de soporte (QA, SCM, métricas)",
+   "concepts": [
+    "Disciplinas de la Ingeniería de Software"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 1-8",
+   "topics": [
+    "U1.2"
+   ],
+   "label": "Proceso de software (IEEE, Sw-CMM), procesos definidos vs empíricos, patrón de conocimiento empírico (repite PPT_00)",
+   "concepts": [
+    "Proceso de software",
+    "Proceso definido",
+    "Proceso empírico",
+    "Patrón de conocimiento en procesos empíricos"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 9-14",
+   "topics": [
+    "U1.2",
+    "U1.3"
+   ],
+   "label": "Ciclos de vida del producto y del proyecto; clasificación secuencial, iterativo, recursivo",
+   "concepts": [
+    "Ciclo de vida",
+    "Ciclo de vida del producto vs del proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 15",
+   "topics": [
+    "U1.3"
+   ],
+   "label": "Diagrama proceso-proyecto-producto: el proceso se adapta al proyecto, personas, herramientas que automatizan, producto como resultado",
+   "concepts": [
+    "Relación proceso-proyecto-producto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 16-21",
+   "topics": [
+    "U1.3",
+    "U2.1"
+   ],
+   "label": "Qué es un proyecto: orientación a objetivos, duración limitada, tareas interrelacionadas, unicidad; \"planning is everything\"",
+   "concepts": [
+    "Proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 22-28",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Administración de proyectos, triple restricción (alcance-tiempo-costo y calidad), rol del líder de proyecto, equipo de proyecto",
+   "concepts": [
+    "Administración de proyectos",
+    "Triple restricción",
+    "Líder de proyecto",
+    "Equipo de proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 29-34",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Plan de proyecto, actividades de planificación, alcance del producto vs del proyecto y cómo se miden, definición del ciclo de vida",
+   "concepts": [
+    "Plan de proyecto",
+    "Planificación de proyectos de software",
+    "Alcance del producto",
+    "Alcance del proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 35-38",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Estimaciones (tamaño, esfuerzo, calendario, costo, recursos críticos), riesgo y proceso de gestión de riesgos",
+   "concepts": [
+    "Estimación de software",
+    "Riesgo",
+    "Gestión de riesgos"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 39-43",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Métricas de proceso, proyecto y producto; métricas básicas; métricas por rol (\"el sueño del pibe\"); mantenerlo simple",
+   "concepts": [
+    "Dominios de métricas de software",
+    "Métricas básicas de un proyecto"
+   ]
+  },
+  {
+   "path": "U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/PPT_05_Componentes_de_Proyecto_SW.pdf",
+   "loc": "p. 44-50",
+   "topics": [
+    "U2.1",
+    "U1.1"
+   ],
+   "label": "Monitoreo y control, cómo se atrasa un proyecto (Brooks), planificado vs real, factores de éxito y causas de fracaso",
+   "concepts": [
+    "Monitoreo y control",
+    "Factores de fracaso de proyectos"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 1. Introducción a la Gestión Tradicional de Proyectos",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Por qué estudiar la gestión tradicional basada en procesos definidos",
+   "concepts": [
+    "Proceso definido"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 2. La Triple Restricción de los Proyectos",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Tiempo, costo y alcance interdependientes; cuál variable es crítica para el negocio",
+   "concepts": [
+    "Triple restricción"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 3. Actores del Proyecto: El Líder y el Equipo",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Líder de proyecto y equipo; características del objetivo",
+   "concepts": [
+    "Líder de proyecto",
+    "Equipo de proyecto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 4. El Plan de Proyecto",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Plan como hoja de ruta y documento vivo; actividades de planificación",
+   "concepts": [
+    "Plan de proyecto",
+    "Planificación de proyectos de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 5. Diferencia entre Alcance del Producto vs. Alcance del Proyecto",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Alcance de producto (ERS) vs alcance de proyecto (plan); ciclos de vida de cada uno",
+   "concepts": [
+    "Alcance del producto",
+    "Alcance del proyecto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 6. Selección del Ciclo de Vida",
+   "topics": [
+    "U1.2",
+    "U2.1"
+   ],
+   "label": "Iterativo no es exclusivo de ágil (RUP); en definido el alcance es fijo, en Scrum el tiempo es fijo",
+   "concepts": [
+    "Ciclo de vida iterativo/incremental",
+    "Timebox"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 7. Estimaciones de Software",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Tamaño, esfuerzo, calendario, costo; cono de incertidumbre",
+   "concepts": [
+    "Estimación de software",
+    "Cono de la incertidumbre"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 8. Gestión de Riesgos",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Riesgo y exposición al riesgo (probabilidad × impacto); estrategias de mitigación",
+   "concepts": [
+    "Riesgo",
+    "Exposición al riesgo",
+    "Gestión de riesgos"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_02_Componentes-de-un-proyecto-de-software_Covaro.md",
+   "loc": "§ 9. Métricas de Software y Monitoreo",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Dominios de métricas, premisas de uso, máxima de Brooks sobre el atraso día a día",
+   "concepts": [
+    "Dominios de métricas de software",
+    "Monitoreo y control"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_04_Estimaciones-de-software_Covaro.md",
+   "loc": "§ 1. El Concepto de Estimación y la Incertidumbre",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Estimación como predicción, cono de incertidumbre, estimación vs planificación, causas de falla",
+   "concepts": [
+    "Estimación de software",
+    "Cono de la incertidumbre"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_04_Estimaciones-de-software_Covaro.md",
+   "loc": "§ 2. Lo que se debe estimar (Métricas Básicas)",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Orden: tamaño → esfuerzo → calendario → costo",
+   "concepts": [
+    "Métricas básicas de un proyecto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_04_Estimaciones-de-software_Covaro.md",
+   "loc": "§ 3. Métodos y Técnicas de Estimación Tradicionales",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Datos históricos, juicio experto puro, método de 3 puntos (PERT), Wideband Delphi",
+   "concepts": [
+    "Datos históricos",
+    "Juicio experto",
+    "Estimación de tres puntos (PERT)",
+    "Wideband Delphi"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_04_Estimaciones-de-software_Covaro.md",
+   "loc": "§ 4. Estimaciones en Ambientes Ágiles",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Story points, estimación relativa con historia canónica, planning poker con Fibonacci, límites (épicas, 0 y 1/2)",
+   "concepts": [
+    "Story Point",
+    "Estimación relativa",
+    "Planning Poker",
+    "Historia canónica (base story)",
+    "Épica"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_13_Metricas-tradicionales-Lean-y-Agile_Covaro.md",
+   "loc": "§ 1. El Rol de las Métricas en la Gestión Tradicional (Procesos Definidos)",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Métricas para la triple restricción; dominios proyecto/proceso/producto; métricas básicas",
+   "concepts": [
+    "Dominios de métricas de software",
+    "Métricas básicas de un proyecto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_13_Metricas-tradicionales-Lean-y-Agile_Covaro.md",
+   "loc": "§ 2. Métricas en Ambientes Ágiles (Scrum)",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Velocidad, capacidad (horas ideales o velocidad), RTF",
+   "concepts": [
+    "Velocidad (Velocity)",
+    "Capacidad (Capacity)",
+    "Running Tested Features (RTF)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_13_Metricas-tradicionales-Lean-y-Agile_Covaro.md",
+   "loc": "§ 3. Métricas en Kanban (Filosofía Lean)",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Lead time, cycle time, touch time y eficiencia",
+   "concepts": [
+    "Lead Time",
+    "Cycle Time",
+    "Touch Time",
+    "Eficiencia del ciclo de proceso"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/CLASE_13_Metricas-tradicionales-Lean-y-Agile_Covaro.md",
+   "loc": "§ 4. Reflexiones Finales sobre el Uso de Métricas",
+   "topics": [
+    "U2.1",
+    "U2.5"
+   ],
+   "label": "No medir individuos, progreso binario Done/No Done, sesgos",
+   "concepts": [
+    "Definition of Done"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 34-63",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Caps. 1-3: qué es una estimación (vs objetivo y compromiso), qué tan buen estimador sos, valor de estimaciones precisas",
+   "concepts": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 64-85",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 4 Where Does Estimation Error Come From?: cono de incertidumbre (4.2), procesos caóticos, requerimientos inestables, actividades omitidas (4.5), optimismo, subjetividad",
+   "concepts": [
+    "Cono de la incertidumbre",
+    "Actividades omitidas"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 86-107",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 5 Estimate Influences: tamaño del proyecto, deseconomías de escala, factores de personal y lenguaje",
+   "concepts": []
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 108-121",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Caps. 6-7: introducción a técnicas; Count, Compute, Judge (contar primero, juicio como último recurso)",
+   "concepts": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 122-135",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 8 Calibration and Historical Data: beneficios y datos a recolectar",
+   "concepts": [
+    "Datos históricos"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 136-143",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 9 Individual Expert Judgment: juicio experto estructurado, caso esperado con mejor/más probable/peor caso",
+   "concepts": [
+    "Juicio experto",
+    "Estimación de tres puntos (PERT)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 144-165",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Caps. 10-11: descomposición y recomposición (WBS), estimación por analogía",
+   "concepts": [
+    "Juicio experto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 166-179",
+   "topics": [
+    "U2.1",
+    "U2.4"
+   ],
+   "label": "Cap. 12 Proxy-Based Estimates: fuzzy logic, componentes estándar, story points (12.3), T-shirt sizing (12.4)",
+   "concepts": [
+    "Story Point",
+    "Estimación relativa"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 180-187",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Cap. 13 Expert Judgment in Groups: revisiones grupales y Wideband Delphi (13.2)",
+   "concepts": [
+    "Wideband Delphi"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 188-227",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Caps. 14-17: herramientas, uso de múltiples enfoques, flujo de estimaciones en un proyecto bien estimado, procedimientos estandarizados",
+   "concepts": [
+    "Cono de la incertidumbre"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 228-279",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Caps. 18-21: estimación de tamaño (puntos de función), esfuerzo, cronograma (compresión), parámetros de planificación y buffers de riesgo",
+   "concepts": [
+    "Métricas básicas de un proyecto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/LIB_McConnell_2006_Software_Estimation.pdf",
+   "loc": "p. 280-305",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Caps. 22-23: presentación de estimaciones (rangos, supuestos), política y negociación",
+   "concepts": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf",
+   "loc": "p. 2-5",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Consideraciones: estimar no es planear, estimaciones no son compromisos; para qué estimamos (cono de incertidumbre); de dónde vienen los errores",
+   "concepts": [
+    "Estimación de software",
+    "Cono de la incertidumbre"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf",
+   "loc": "p. 6-10",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Técnicas fundamentales (contar) y métodos de estimación: basados en experiencia, en recursos, en mercado, en componentes/proceso, algorítmicos; datos históricos",
+   "concepts": [
+    "Métodos de estimación tradicionales",
+    "Datos históricos"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf",
+   "loc": "p. 11-13",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Juicio experto puro (riesgo de depender del experto), uso en la práctica (~75%), juicio estructurado con fórmula (o+4h+p)/6",
+   "concepts": [
+    "Juicio experto",
+    "Estimación de tres puntos (PERT)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf",
+   "loc": "p. 14-16",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Wideband Delphi: pasos y método de trabajo",
+   "concepts": [
+    "Wideband Delphi"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_06_Estimaciones_de_Software.pdf",
+   "loc": "p. 17-18",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Actividades omitidas, uso de buffers; bibliografía McConnell",
+   "concepts": [
+    "Actividades omitidas"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_11_Metricas_en_los_Diferentes_Enfoques.pdf",
+   "loc": "p. 2-7",
+   "topics": [
+    "U2.1"
+   ],
+   "label": "Métricas en enfoque tradicional: dominios proceso/proyecto/producto, métricas básicas, por rol, mantenerlo simple",
+   "concepts": [
+    "Dominios de métricas de software",
+    "Métricas básicas de un proyecto"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_11_Metricas_en_los_Diferentes_Enfoques.pdf",
+   "loc": "p. 8-14",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Métricas ágiles: regla de oro (la medición es una salida), principios guía, velocidad, capacidad, RTF",
+   "concepts": [
+    "Velocidad (Velocity)",
+    "Capacidad (Capacity)",
+    "Running Tested Features (RTF)",
+    "Regla de oro ágil sobre métricas"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_11_Metricas_en_los_Diferentes_Enfoques.pdf",
+   "loc": "p. 15-19",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Métricas Kanban: lead time (vista cliente), cycle time (vista interna), touch time, eficiencia del ciclo de proceso, métricas orientadas a servicio",
+   "concepts": [
+    "Lead Time",
+    "Cycle Time",
+    "Touch Time",
+    "Eficiencia del ciclo de proceso",
+    "Métricas orientadas a servicio"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.1_Gestion_Tradicional_Metricas_Estimaciones/PPT_11_Metricas_en_los_Diferentes_Enfoques.pdf",
+   "loc": "p. 20-22",
+   "topics": [
+    "U2.1",
+    "U2.5",
+    "U2.6"
+   ],
+   "label": "Resumen comparativo tradicional/ágil/lean y métricas de producto (tamaño, defectos, densidad de defectos)",
+   "concepts": [
+    "Dominios de métricas de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 9-14",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Introducción: origen lean (Toyota) y los siete principios",
+   "concepts": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 15-26",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 1 Eliminate Waste: ver el desperdicio (siete desperdicios del software, p.19-20), mapeo de cadena de valor",
+   "concepts": [
+    "Desperdicio (Lean)",
+    "Siete desperdicios del software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 27-54",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 2 Amplify Learning: feedback, iteraciones, sincronización, desarrollo basado en conjuntos",
+   "concepts": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 55-73",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 3 Decide as Late as Possible: pensamiento de opciones, último momento responsable",
+   "concepts": [
+    "Diferir compromisos (último momento responsable)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 74-96",
+   "topics": [
+    "U2.2",
+    "U2.6"
+   ],
+   "label": "Cap. 4 Deliver as Fast as Possible: sistemas pull, teoría de colas, costo de demora",
+   "concepts": [
+    "Sistema Pull",
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 97-121",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 5 Empower the Team: autodeterminación, motivación, liderazgo, pericia",
+   "concepts": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 122-145",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 6 Build Integrity In: integridad percibida y conceptual, refactoring, testing",
+   "concepts": [
+    "Integridad conceptual",
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2003_Lean_Software_Development.pdf",
+   "loc": "p. 146-168",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 7 See the Whole: medición, contratos",
+   "concepts": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "loc": "p. 25-47",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 1 History: Toyota, JIT, lean en desarrollo de productos",
+   "concepts": [
+    "Just in Time"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "loc": "p. 48-74",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 2 Principles: los siete principios de lean software development (versión 2006) y sus mitos",
+   "concepts": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "loc": "p. 75-105",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Cap. 3 Value: valor para el cliente",
+   "concepts": [
+    "Desperdicio (Lean)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "loc": "p. 106-141",
+   "topics": [
+    "U2.2",
+    "U2.6"
+   ],
+   "label": "Cap. 4 Waste: siete desperdicios (trabajo parcialmente hecho, características extra, reaprendizaje, handoffs, cambio de tareas, demoras, defectos) y mapeo de cadena de valor",
+   "concepts": [
+    "Siete desperdicios del software",
+    "Desperdicio (Lean)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "loc": "p. 142-170",
+   "topics": [
+    "U2.2",
+    "U2.6"
+   ],
+   "label": "Cap. 5 Speed: flujo, colas, ley de Little, limitar trabajo",
+   "concepts": [
+    "Sistema Pull"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/LIB_Poppendieck_2006_Implementing_Lean_Software_Development.pdf",
+   "loc": "p. 171-280",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Caps. 6-8: personas, conocimiento, calidad",
+   "concepts": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "loc": "§ 1. El Contexto de los Requerimientos Ágiles",
+   "topics": [
+    "U2.2",
+    "U2.3"
+   ],
+   "label": "Valores, principios y prácticas; principios ágiles que impactan en los requerimientos",
+   "concepts": [
+    "Principios del Manifiesto Ágil",
+    "Requerimientos ágiles"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "loc": "§ 2. Diferencia en el \"Triángulo de Hierro\" (Tradicional vs. Ágil)",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Alcance fijo (definido) vs tiempo fijo (ágil); product backlog priorizado por valor y just in time",
+   "concepts": [
+    "Triángulo de hierro tradicional vs ágil",
+    "Product Backlog"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "loc": "§ 3. Historias de Usuario (User Stories)",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "3 C, plantilla, criterios y pruebas de aceptación",
+   "concepts": [
+    "User Story",
+    "3 C de la User Story",
+    "Criterios de aceptación",
+    "Pruebas de aceptación"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "loc": "§ 4. El Modelo INVEST y el \"Definition of Ready\"",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "INVEST como base del DoR; nota sobre DoD",
+   "concepts": [
+    "INVEST",
+    "Definition of Ready",
+    "Definition of Done"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "loc": "§ 5. Jerarquía de Requerimientos Ágiles",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "User story, épica, tema",
+   "concepts": [
+    "Épica",
+    "Tema (Theme)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/CLASE_03_Requerimientos-agiles-y-user-stories_Covaro.md",
+   "loc": "§ 6. Los \"Spikes\" (Historias de Investigación)",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Spikes técnicos y funcionales; la excepción, no la regla",
+   "concepts": [
+    "Spike"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 18-34",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Cap. 1 An Overview: qué es una user story (card, conversation, confirmation), detalles, pruebas de aceptación, por qué cambiar",
+   "concepts": [
+    "User Story",
+    "3 C de la User Story"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 35-49",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Cap. 2 Writing Stories: atributos INVEST (independent, negotiable, valuable, estimatable, small, testable)",
+   "concepts": [
+    "INVEST",
+    "Épica"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 50-79",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Caps. 3-4: modelado de roles de usuario (personas, personajes extremos) y técnicas de recolección de stories",
+   "concepts": [
+    "Modelado de roles de usuario"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 80-97",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Cap. 5 Working with User Proxies",
+   "concepts": [
+    "Usuarios proxy"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 98-109",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Cap. 6 Acceptance Testing User Stories",
+   "concepts": [
+    "Pruebas de aceptación",
+    "Criterios de aceptación"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 110-125",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Cap. 7 Guidelines for Good Stories",
+   "concepts": [
+    "User Story"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 127-182",
+   "topics": [
+    "U2.4",
+    "U2.5"
+   ],
+   "label": "Part II caps. 8-11: estimación de stories en story points, planificación de release e iteración, medición de velocidad",
+   "concepts": [
+    "Story Point",
+    "Velocidad (Velocity)",
+    "Plan de release"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 184-242",
+   "topics": [
+    "U2.3",
+    "U2.5"
+   ],
+   "label": "Part III caps. 12-15: qué no son las stories (vs casos de uso, IEEE 830), por qué user stories, story smells, uso con Scrum",
+   "concepts": [
+    "User Story"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/LIB_Cohn_2004_User_Stories_Applied.pdf",
+   "loc": "p. 243-311",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Cap. 16 temas adicionales y Part IV ejemplo completo (roles, stories, estimación, plan de release, pruebas de aceptación)",
+   "concepts": [
+    "User Story",
+    "Plan de release"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 1-10",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Filosofía ágil: procesos empíricos, Manifiesto (p.3-4 imágenes), qué es ágil (ideología con principios), balance entre ningún y demasiado proceso, frameworks ágiles (Scrum, XP, FDD, Crystal, ATDD), ágil no es indisciplina",
+   "concepts": [
+    "Agilismo",
+    "Manifiesto Ágil",
+    "Principios del Manifiesto Ágil"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 11-18",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Requerimientos ágiles: costo del BRUF, gestión ágil de requerimientos (pila priorizada), analizar cuando se necesite, comunicación cara a cara, tipos de requerimientos (negocio, usuario, funcional, no funcional, implementación), dominio del problema vs solución",
+   "concepts": [
+    "Requerimientos ágiles",
+    "BRUF (Big Requirements Up Front)",
+    "Tipos de requerimientos"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 19-22",
+   "topics": [
+    "U2.3",
+    "U2.2"
+   ],
+   "label": "Tradicional vs ágil (imagen), conclusiones sobre requerimientos y principios ágiles relacionados (1, 2, 4, 6, 11)",
+   "concepts": [
+    "Triángulo de hierro tradicional vs ágil",
+    "Principios del Manifiesto Ágil"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 23-31",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "User stories: cita Patton/Brooks, partes (tarjeta, conversación, confirmación), plantilla Como/yo puedo/de forma tal que, ejemplo GPS, multipropósito, Product Backlog priorizado por el PO, porciones verticales",
+   "concepts": [
+    "User Story",
+    "3 C de la User Story",
+    "Product Backlog",
+    "Porción vertical (slicing)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 32-36",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Modelado de roles: tarjeta de rol, personas, personajes extremos, usuarios proxy",
+   "concepts": [
+    "Modelado de roles de usuario",
+    "Usuarios proxy"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 37-48",
+   "topics": [
+    "U2.3",
+    "U4.6"
+   ],
+   "label": "Criterios de aceptación (qué son, buenos criterios, dónde van los detalles) y pruebas de aceptación (dos pasos), ejemplos GPS y tarjeta de crédito",
+   "concepts": [
+    "Criterios de aceptación",
+    "Pruebas de aceptación"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 49-52",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "DoR y DoD (slides solo título), modelo INVEST (Bill Wake), características de las user stories",
+   "concepts": [
+    "Definition of Ready",
+    "Definition of Done",
+    "INVEST"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 53-54",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Diferentes niveles de abstracción (imagen) e idea/necesidad/problema/especificaciones",
+   "concepts": [
+    "Épica",
+    "Tema (Theme)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 55-58",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Spikes: definición, técnicos vs funcionales, ejemplo, lineamientos",
+   "concepts": [
+    "Spike"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.3_User_Stories/PPT_02_Requerimientos_Agiles_User_Stories.pdf",
+   "loc": "p. 59-61",
+   "topics": [
+    "U2.3"
+   ],
+   "label": "Aclaraciones, tips para user stories útiles, bibliografía (Cohn caps. 1, 2 y 6; Leffingwell & Behrens)",
+   "concepts": [
+    "User Story"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 34-63",
+   "topics": [
+    "U2.4",
+    "U2.5"
+   ],
+   "label": "Caps. 1-3: propósito de la planificación, por qué falla, enfoque ágil (niveles de planificación / planning onion p.59)",
+   "concepts": [
+    "Niveles de planificación"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 66-79",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Caps. 4-5: estimar tamaño con story points y en días ideales",
+   "concepts": [
+    "Story Point",
+    "Horas/días ideales"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 80-91",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Cap. 6 Techniques for Estimating: juicio experto, analogía, desagregación, Planning Poker (p.87)",
+   "concepts": [
+    "Planning Poker",
+    "Estimación relativa"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 92-107",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Caps. 7-8: re-estimar; elegir entre story points y días ideales",
+   "concepts": [
+    "Story Point",
+    "Horas/días ideales"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 110-167",
+   "topics": [
+    "U2.7",
+    "U2.3"
+   ],
+   "label": "Part III caps. 9-12: priorización de temas (financiera, deseabilidad) y división de user stories",
+   "concepts": [
+    "Tema (Theme)",
+    "Épica"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 168-221",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Part IV caps. 13-16: planificación de release e iteración, elección de longitud de iteración, estimación de velocidad",
+   "concepts": [
+    "Plan de release",
+    "Sprint Planning",
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 222-258",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Caps. 17-18: buffers para incertidumbre y planificación de proyectos multi-equipo",
+   "concepts": [
+    "Plan de release"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 261-292",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Part V caps. 19-21: seguimiento del plan de release (burndown) y de iteración, comunicación de planes",
+   "concepts": [
+    "Sprint Burndown Chart",
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/LIB_Cohn_2006_Agile_Estimating_and_Planning.pdf",
+   "loc": "p. 295-306",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Cap. 22 Why Agile Planning Works",
+   "concepts": []
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "loc": "p. 2-3",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Pragmatismo; estimaciones como compromisos son peligrosas, valor del proceso de estimar",
+   "concepts": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "loc": "p. 4-11",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Estimación relativa con story points; tamaño (complejidad, trabajo, tamaño) vs esfuerzo; escalas (1-10, talles, 2^n, Fibonacci); qué es un story point",
+   "concepts": [
+    "Estimación relativa",
+    "Story Point",
+    "Tamaño vs esfuerzo"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "loc": "p. 12-14",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Ejemplo \"bubbles\": complejidad, esfuerzo y duda en tres stories",
+   "concepts": [
+    "Story Point"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "loc": "p. 15",
+   "topics": [
+    "U2.5",
+    "U2.4"
+   ],
+   "label": "Velocidad: suma de SP de stories completas; corrige errores de estimación",
+   "concepts": [
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "loc": "p. 16-21",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Planning poker (Cohn): participantes, Fibonacci, decodificación de valores (0 a 100), pasos con story canónica",
+   "concepts": [
+    "Planning Poker",
+    "Serie de Fibonacci (estimación)",
+    "Historia canónica (base story)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/PPT_03_Estimaciones_Agiles.pdf",
+   "loc": "p. 22-23",
+   "topics": [
+    "U2.4"
+   ],
+   "label": "Inspeccionar y adaptar; bibliografía (McConnell, Cohn)",
+   "concepts": []
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 1. Actualizaciones de la Guía Scrum 2020",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Responsabilidades en vez de roles, refinamiento continuo, compromisos de artefactos (Product Goal, Sprint Goal, DoD)",
+   "concepts": [
+    "Scrum",
+    "Refinamiento del Product Backlog",
+    "Product Goal",
+    "Sprint Goal",
+    "Definition of Done"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 2. El Concepto de \"Timebox\" (Bloque de Tiempo)",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Timebox: se fija el tiempo y se negocia el alcance",
+   "concepts": [
+    "Timebox"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 3. \"Definition of Ready\" (DoR) vs \"Definition of Done\" (DoD)",
+   "topics": [
+    "U2.5",
+    "U2.3"
+   ],
+   "label": "DoR (listo para entrar al sprint, INVEST) vs DoD (terminado e incremento); progreso binario",
+   "concepts": [
+    "Definition of Ready",
+    "Definition of Done"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 4. El Tablero Scrum y el Sistema \"Pull\"",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Taskboard To Do/Doing/Done, auto-asignación pull, descomposición en tareas",
+   "concepts": [
+    "Taskboard",
+    "Sistema Pull"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 5. Gráfico de Trabajo Pendiente (Sprint Burndown Chart)",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Burndown: línea ideal vs real, adelantado/atrasado",
+   "concepts": [
+    "Sprint Burndown Chart"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 6. Niveles de Planificación (La Cebolla de Planificación)",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Estrategia/portfolio, producto, release, iteración, día; planificación de release por velocidad",
+   "concepts": [
+    "Niveles de planificación",
+    "Plan de release"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ 7. Métricas en Ambientes Ágiles",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Velocidad, capacidad (horas ideales vs velocidad), RTF",
+   "concepts": [
+    "Velocidad (Velocity)",
+    "Capacidad (Capacity)",
+    "Running Tested Features (RTF)",
+    "Horas/días ideales"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_07_Scrum-y-metricas-agiles_Covaro.md",
+   "loc": "§ Conclusión Central",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Ser ágil vs hacer prácticas; valores de Scrum",
+   "concepts": [
+    "Valores de Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_08_Framework-para-escalar-Scrum-Nexus_Covaro.md",
+   "loc": "§ 1. Repaso Breve de Scrum (Guía 2020)",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Valores, responsabilidades (PO, SM, Developers ≤10), eventos, artefactos y compromisos",
+   "concepts": [
+    "Valores de Scrum",
+    "Equipo Scrum",
+    "Eventos de Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_08_Framework-para-escalar-Scrum-Nexus_Covaro.md",
+   "loc": "§ 2. Introducción a Nexus (Escalado de Scrum)",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Nexus: 3-9 equipos Scrum sobre un único producto; problema de dependencias e integración",
+   "concepts": [
+    "Nexus"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_08_Framework-para-escalar-Scrum-Nexus_Covaro.md",
+   "loc": "§ 3. Roles en Nexus",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Nexus Integration Team (PO, SM, miembros NIT); prioridad del trabajo de integración",
+   "concepts": [
+    "Nexus Integration Team (NIT)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_08_Framework-para-escalar-Scrum-Nexus_Covaro.md",
+   "loc": "§ 4. Eventos en Nexus",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Refinamiento formal, Nexus Sprint Planning, Nexus Daily Scrum, Nexus Sprint Review (única), Nexus Sprint Retrospective en 3 pasos",
+   "concepts": [
+    "Eventos de Nexus"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_08_Framework-para-escalar-Scrum-Nexus_Covaro.md",
+   "loc": "§ 5. Artefactos en Nexus",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Product Backlog único, Nexus Sprint Backlog, Incremento Integrado con DoD única",
+   "concepts": [
+    "Nexus Sprint Backlog",
+    "Incremento Integrado"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_09_Planificacion-release-y-sprint_Massano.md",
+   "loc": "§ 1. Notas Administrativas Previas",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Protocolo del primer parcial (no conceptual)",
+   "concepts": []
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_09_Planificacion-release-y-sprint_Massano.md",
+   "loc": "§ 2. Planificación de Releases y Sprints",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Release planning (entradas, velocidad o capacidad estimada) y sprint planning (goal, selección, tareas en horas, pull)",
+   "concepts": [
+    "Plan de release",
+    "Sprint Planning",
+    "Sprint Goal"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_09_Planificacion-release-y-sprint_Massano.md",
+   "loc": "§ 3. El MVP y sus Justificaciones",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Justificar el alcance del MVP desde el negocio y declarar qué queda fuera",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/CLASE_09_Planificacion-release-y-sprint_Massano.md",
+   "loc": "§ 4. Conceptos Clave para el Parcial",
+   "topics": [
+    "U2.5",
+    "U2.6"
+   ],
+   "label": "Binariedad Done, capacidad, deuda técnica en Kanban",
+   "concepts": [
+    "Definition of Done",
+    "Capacidad (Capacity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 19-45",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Caps. 1-2: ayudar al equipo a inspeccionar y adaptar; estructura de 5 fases; retrospectiva a medida del equipo",
+   "concepts": [
+    "Retrospectiva",
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 46-57",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Cap. 3 Leading Retrospectives: rol del facilitador",
+   "concepts": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 58-67",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Cap. 4 Activities to Set the Stage (check-in, focus on/off, ESVP, working agreements)",
+   "concepts": [
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 68-94",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Cap. 5 Activities to Gather Data (timeline, etc.)",
+   "concepts": [
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 95-119",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Cap. 6 Activities to Generate Insights",
+   "concepts": [
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 120-130",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Cap. 7 Activities to Decide What to Do",
+   "concepts": [
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 131-144",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Cap. 8 Activities to Close the Retrospective",
+   "concepts": [
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Derby_Larsen_Agile_Retrospectives.pdf",
+   "loc": "p. 145-165",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Caps. 9-10: retrospectivas de release y proyecto; llevar a cabo los cambios",
+   "concepts": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 14-21",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Introducción y cómo hacen pilas de producto (campos de historia, nivel de negocio)",
+   "concepts": [
+    "Product Backlog"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 22-47",
+   "topics": [
+    "U2.5",
+    "U2.4"
+   ],
+   "label": "Planificación de sprint: calidad no negociable, agenda, duración, meta del sprint, selección de historias, definición de \"terminado\" (p.38), planning poker (p.39), división en tareas, historias técnicas",
+   "concepts": [
+    "Sprint Planning",
+    "Sprint Goal",
+    "Definition of Done",
+    "Planning Poker"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 48-58",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Comunicación del sprint, pila de sprint, tablón de tareas, diagrama burn-down (p.54-56), estimar en días vs horas",
+   "concepts": [
+    "Sprint Backlog",
+    "Taskboard",
+    "Sprint Burndown Chart"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 59-80",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Sala del equipo, Scrum diario, demos de sprint (p.66), retrospectivas (p.69-73), descansos entre sprints",
+   "concepts": [
+    "Daily Scrum",
+    "Sprint Review",
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 76-86",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Planificación de entregas y contratos de precio fijo; combinación Scrum con XP",
+   "concepts": [
+    "Plan de release"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 87-118",
+   "topics": [
+    "U2.5",
+    "U4.6"
+   ],
+   "label": "Cómo hacen pruebas; manejo de múltiples equipos Scrum; equipos distribuidos",
+   "concepts": []
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Scrum_y_XP_desde_las_trincheras.pdf",
+   "loc": "p. 119-122",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Lista de comprobación del Scrum Master, epílogo y lecturas",
+   "concepts": [
+    "Scrum Master"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Skarin_Kanban_y_Scrum.pdf",
+   "loc": "p. 29-41",
+   "topics": [
+    "U2.6",
+    "U2.5"
+   ],
+   "label": "Qué son Scrum y Kanban y cómo se relacionan (herramientas de proceso, prescriptividad comparada)",
+   "concepts": [
+    "Kanban (método)",
+    "Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Skarin_Kanban_y_Scrum.pdf",
+   "loc": "p. 42-43",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Kanban limita el WIP por estado, Scrum limita el WIP por iteración",
+   "concepts": [
+    "Límite de WIP"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Skarin_Kanban_y_Scrum.pdf",
+   "loc": "p. 44-69",
+   "topics": [
+    "U2.6",
+    "U2.5"
+   ],
+   "label": "Ambos son empíricos; diferencias (roles, iteraciones con timebox, compromiso, tableros persistentes, priorización, métricas) y diferencias menores",
+   "concepts": [
+    "Proceso empírico",
+    "Timebox"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Skarin_Kanban_y_Scrum.pdf",
+   "loc": "p. 70-97",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Tablero Scrum vs tablero Kanban: ejemplo paso a paso con límites WIP",
+   "concepts": [
+    "Tablero Kanban",
+    "Límite de WIP"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Kniberg_Skarin_Kanban_y_Scrum.pdf",
+   "loc": "p. 98-142",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Parte II caso de estudio: Kanban en operaciones, primer tablero, planificación, qué medir (p.128), lecciones aprendidas",
+   "concepts": [
+    "Tablero Kanban",
+    "Lead Time"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "loc": "p. 2-4",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Propósito de la guía y definición de Scrum (marco de trabajo liviano...)",
+   "concepts": [
+    "Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "loc": "p. 4-6",
+   "topics": [
+    "U2.5",
+    "U1.2"
+   ],
+   "label": "Teoría de Scrum: empirismo y pensamiento Lean; pilares transparencia, inspección, adaptación; valores",
+   "concepts": [
+    "Pilares del empirismo",
+    "Valores de Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "loc": "p. 6-8",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "El Scrum Team (10 o menos, autogestionado): Developers, Product Owner, Scrum Master",
+   "concepts": [
+    "Equipo Scrum",
+    "Product Owner",
+    "Scrum Master",
+    "Developers"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "loc": "p. 8-12",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Eventos: Sprint, Sprint Planning (3 temas), Daily Scrum, Sprint Review, Sprint Retrospective; timeboxes",
+   "concepts": [
+    "Eventos de Scrum",
+    "Sprint",
+    "Sprint Planning",
+    "Daily Scrum",
+    "Sprint Review",
+    "Sprint Retrospective",
+    "Timebox"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "loc": "p. 12-14",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Artefactos y compromisos: Product Backlog/Product Goal (refinamiento), Sprint Backlog/Sprint Goal, Incremento/Definition of Done",
+   "concepts": [
+    "Product Backlog",
+    "Product Goal",
+    "Sprint Backlog",
+    "Sprint Goal",
+    "Incremento",
+    "Definition of Done",
+    "Refinamiento del Product Backlog"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/LIB_Scrum_Guide_2020_ES.pdf",
+   "loc": "p. 15-17",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Nota final, historia y cambios 2017→2020 (menos prescriptivo, un equipo, Product Goal, autogestión, tres temas de planning)",
+   "concepts": [
+    "Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 1-6",
+   "topics": [
+    "U2.2",
+    "U1.2"
+   ],
+   "label": "Cultura ágil: proceso de control empírico, pilares del empirismo (transparencia, inspección, adaptación), Manifiesto y 12 principios (imágenes)",
+   "concepts": [
+    "Pilares del empirismo",
+    "Manifiesto Ágil",
+    "Principios del Manifiesto Ágil"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 7-15",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Scrum 2020: definición, framework (imágenes), artefactos con compromiso, timeboxes de eventos y refinamiento (10%)",
+   "concepts": [
+    "Scrum",
+    "Product Goal",
+    "Sprint Goal",
+    "Definition of Done",
+    "Timebox",
+    "Refinamiento del Product Backlog"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 16-17",
+   "topics": [
+    "U2.5",
+    "U2.3"
+   ],
+   "label": "Checklists de Definición de Listo (Ready) y de Hecho (Done)",
+   "concepts": [
+    "Definition of Ready",
+    "Definition of Done"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 18-19",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Capacidad del equipo en un sprint (buffer, tiempo fuera, otros compromisos) y cálculo por persona",
+   "concepts": [
+    "Capacidad (Capacity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 20-27",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Ambiente de trabajo, herramientas de Scrum, taskboard, granularidad de tareas, sprint burndown (a tiempo/adelantado/atrasado), gráficos de seguimiento del producto",
+   "concepts": [
+    "Taskboard",
+    "Sprint Burndown Chart"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 28-39",
+   "topics": [
+    "U2.5",
+    "U2.7"
+   ],
+   "label": "Múltiples niveles de planificación (estrategia, portfolio, producto, release, iteración, día) con horizonte/quién/foco/entregable; planificación de portfolio, producto y release; granularidad del backlog; releases y cadencia de sprints",
+   "concepts": [
+    "Niveles de planificación",
+    "Plan de release",
+    "Cadencia"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 40-41",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Sprint Planning (qué y cómo) y Daily Scrum",
+   "concepts": [
+    "Sprint Planning",
+    "Daily Scrum"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_07_Scrum_2020_Planificacion_release_sprint_Metricas.pdf",
+   "loc": "p. 42-48",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Métricas ágiles: regla de oro, principios guía, RTF, capacidad (WH x DA) con ejemplo, velocidad",
+   "concepts": [
+    "Regla de oro ágil sobre métricas",
+    "Running Tested Features (RTF)",
+    "Capacidad (Capacity)",
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_15_Retrospectivas.pdf",
+   "loc": "p. 2-6",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Retrospectiva: principio del manifiesto, por qué (empirismo), mirar el pasado para mejorar el futuro",
+   "concepts": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_15_Retrospectivas.pdf",
+   "loc": "p. 7-17",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Las 5 etapas (preparar el escenario, reunir datos, generar ideas, decidir qué hacer, cerrar), agenda ejemplo y distribución del tiempo en 2 h",
+   "concepts": [
+    "Etapas de la retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_15_Retrospectivas.pdf",
+   "loc": "p. 18-23",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Herramientas (imágenes), cuándo huelen mal, recomendaciones (no evaluar individuos, gerentes solo observan), mejora continua",
+   "concepts": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/PPT_15_Retrospectivas.pdf",
+   "loc": "p. 24-32",
+   "topics": [
+    "U2.5"
+   ],
+   "label": "Bibliografía (Derby & Larsen) y ejercicio práctico con dinámicas (barco de vela, hacer más/menos, etc.)",
+   "concepts": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/CLASE_12_Filosofia-Lean-y-Kanban_Meles.md",
+   "loc": "§ 1. Filosofía Lean: Orígenes y Principios",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Origen Toyota, 7 principios lean y fuentes de desperdicio en software",
+   "concepts": [
+    "Principios Lean",
+    "Desperdicio (Lean)",
+    "Siete desperdicios del software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/CLASE_12_Filosofia-Lean-y-Kanban_Meles.md",
+   "loc": "§ 2. El Framework Kanban",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "kanban = tarjeta de señal; visualización, JIT, teoría de colas, pull, límite de WIP",
+   "concepts": [
+    "Kanban (método)",
+    "Just in Time",
+    "Sistema Pull",
+    "Límite de WIP"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/CLASE_12_Filosofia-Lean-y-Kanban_Meles.md",
+   "loc": "§ 3. Métricas en Kanban: Midiendo la Eficiencia",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Lead, cycle, touch time y eficiencia",
+   "concepts": [
+    "Lead Time",
+    "Cycle Time",
+    "Touch Time",
+    "Eficiencia del ciclo de proceso"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/CLASE_12_Filosofia-Lean-y-Kanban_Meles.md",
+   "loc": "§ 4. Clases de Servicio",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Expedito, fecha fija, estándar, intangible; hábito del reloj adelantado",
+   "concepts": [
+    "Clases de servicio"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/CLASE_12_Filosofia-Lean-y-Kanban_Meles.md",
+   "loc": "§ 5. Resumen: Kanban como Framework de Mejora",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Kanban no prescribe roles ni eventos; empezar con lo que tenés; empírico",
+   "concepts": [
+    "Kanban (método)",
+    "Principios de Kanban"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 21-30",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 1 Resolviendo el dilema de un director ágil",
+   "concepts": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 31-42",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 2 ¿Qué es el método Kanban? (sistema kanban, pull, limitar WIP, kaizen)",
+   "concepts": [
+    "Kanban (método)",
+    "Sistema Pull",
+    "Límite de WIP"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 43-58",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 3 Una receta para el éxito (enfocarse en calidad, reducir WIP, entregar seguido, balancear demanda, priorizar)",
+   "concepts": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 59-86",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 4-5: caso Microsoft (del peor al mejor) y cultura de mejora continua (kaizen)",
+   "concepts": [
+    "Mejora continua (Kaizen)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 87-114",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 6-7: mapeo de la cadena de valor (tablero) y coordinación con sistemas Kanban (standup, tarjetas)",
+   "concepts": [
+    "Tablero Kanban",
+    "Visualizar el flujo"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 115-136",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 8-9: cadencia de entrega y de entrada (reabastecimiento)",
+   "concepts": [
+    "Cadencia"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 137-162",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 10-11: estableciendo límites de WIP y clases de servicio",
+   "concepts": [
+    "Límite de WIP",
+    "Clases de servicio"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 163-172",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 12 Métricas y reportes de gestión (CFD, lead time, throughput, eficiencia de flujo)",
+   "concepts": [
+    "Lead Time",
+    "Eficiencia del ciclo de proceso"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 173-212",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 13-15: escalado con sistemas de dos niveles, revisión de operaciones, comenzar una iniciativa Kanban",
+   "concepts": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_2011_Kanban.pdf",
+   "loc": "p. 213-264",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 16-20: oportunidades de mejora, cuellos de botella, modelo económico lean, fuentes de variabilidad, gestión de asuntos y escalamiento",
+   "concepts": [
+    "Cuello de botella"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 12-16",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 1-2: qué es Kanban y sus 9 valores",
+   "concepts": [
+    "Kanban (método)",
+    "Valores de Kanban"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 17-21",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 3-4: principios directores y fundacionales (gestión del cambio y despliegue de servicios)",
+   "concepts": [
+    "Principios de Kanban"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 22-25",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 5 Descripción de los sistemas de flujo y Ley de Little (p.24-25)",
+   "concepts": [
+    "Ley de Little",
+    "Lead Time"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 26-36",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 6 Prácticas generales: visualizar, limitar WIP, gestionar flujo, políticas explícitas, circuitos de retroalimentación (cadencias), mejorar colaborativamente",
+   "concepts": [
+    "Prácticas generales de Kanban",
+    "Límite de WIP",
+    "Políticas explícitas",
+    "Cadencia"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 37-42",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 7-8: introducir Kanban (STATIK, Kanban Litmus Test) y roles (SRM, SDM)",
+   "concepts": [
+    "STATIK"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 43-48",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cap. 9 Previsión y métricas (lead time, throughput, CFD, histogramas, Monte Carlo)",
+   "concepts": [
+    "Lead Time"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 49-55",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Caps. 10-11: expandir la aplicación de Kanban y aprender más",
+   "concepts": []
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Anderson_Carmichael_2016_Kanban_Esencial_Condensado.pdf",
+   "loc": "p. 56-70",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Glosario de términos Kanban (clases de servicio, WiP limit, lead time, etc.)",
+   "concepts": [
+    "Clases de servicio",
+    "Límite de WIP"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Guia_Oficial_Metodo_Kanban_2021_ES.pdf",
+   "loc": "p. 3-4",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "El método Kanban: definición, método vs metodología/marco, orígenes, áreas de aplicación",
+   "concepts": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Guia_Oficial_Metodo_Kanban_2021_ES.pdf",
+   "loc": "p. 5-7",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Principios (gestión del cambio, entrega del servicio) y 6 prácticas generales",
+   "concepts": [
+    "Principios de Kanban",
+    "Prácticas generales de Kanban"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Guia_Oficial_Metodo_Kanban_2021_ES.pdf",
+   "loc": "p. 8-10",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Metáfora Kan-Bahn: utilización vs rendimiento, tipos de trabajo, clases de servicio, pull, bloqueos, políticas, puntos de compromiso y tiempo de entrega",
+   "concepts": [
+    "Clases de servicio",
+    "Sistema Pull",
+    "Lead Time"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Guia_Oficial_Metodo_Kanban_2021_ES.pdf",
+   "loc": "p. 11-14",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Prácticas específicas: STATIK, tableros, límites WIP y tracción, métricas principales, cadencias",
+   "concepts": [
+    "STATIK",
+    "Tablero Kanban",
+    "Límite de WIP",
+    "Cadencia"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "loc": "p. 4-16",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Introducción, proyecto, timeline, cómo dividir el elefante, involucrar al cliente, estructura de equipos, daily cocktail party (3 niveles de sincronización)",
+   "concepts": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "loc": "p. 17-28",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Tablero del proyecto, cadencias, urgencias e impedimentos, escalado de tableros, seguimiento del objetivo",
+   "concepts": [
+    "Tablero Kanban",
+    "Cadencia"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "loc": "p. 29-40",
+   "topics": [
+    "U2.6",
+    "U2.3"
+   ],
+   "label": "Definición de listo para desarrollo y para test de sistema; historias técnicas; manejo de bugs",
+   "concepts": [
+    "Definition of Ready",
+    "Definition of Done"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "loc": "p. 41-54",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Mejora continua (retrospectivas, talleres), buffers vs WIP, uso de límites WIP",
+   "concepts": [
+    "Límite de WIP",
+    "Retrospectiva"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "loc": "p. 55-64",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Métricas de proceso: velocidad (features/semana), por qué no story points, cycle time, flujo acumulado, eficiencia del ciclo de proceso",
+   "concepts": [
+    "Cycle Time",
+    "Eficiencia del ciclo de proceso",
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/LIB_Kniberg_2011_Lean_from_the_Trenches.pdf",
+   "loc": "p. 65-75",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Sprint planning y grooming, release planning, control de versiones, tableros físicos, glosario",
+   "concepts": [
+    "Refinamiento del Product Backlog"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 2-7",
+   "topics": [
+    "U2.2"
+   ],
+   "label": "Filosofía Lean: 7 principios, desperdicios en producción, tipos 1 (necesario) y 2 (puro), 7+1 desperdicios manufactura vs servicios de conocimiento",
+   "concepts": [
+    "Principios Lean",
+    "Desperdicio (Lean)",
+    "Siete desperdicios del software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 8-13",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Kanban: definición como método, kan-ban = tarjeta señal, origen Toyota/JIT, valores, principios de gestión del cambio y de entrega de servicios",
+   "concepts": [
+    "Kanban (método)",
+    "Just in Time",
+    "Valores de Kanban",
+    "Principios de Kanban"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 14-22",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Prácticas: visualizar, limitar WIP (100% de capacidad = rendimiento mínimo), gestionar flujo, colas, pull",
+   "concepts": [
+    "Prácticas generales de Kanban",
+    "Límite de WIP",
+    "Sistema Pull"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 23-26",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Modelar el proceso (columnas), dividir trabajo, tipos de trabajo y asignación de capacidad por demanda",
+   "concepts": [
+    "Tablero Kanban",
+    "Tipos de trabajo y asignación de capacidad"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 27-33",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Políticas explícitas y clases de servicio (expreso, fecha fija, estándar, intangible); mejorar colaborativamente con experimentos",
+   "concepts": [
+    "Políticas explícitas",
+    "Clases de servicio"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 34-42",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Cómo aplicar Kanban (proceso, trabajo, WIP, políticas, cuellos de botella, clase de servicio, cadencia); definir WIP; políticas de calidad; cadencias (repite p.23-26)",
+   "concepts": [
+    "Límite de WIP",
+    "Cuello de botella",
+    "Cadencia"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/PPT_10_Lean_Kanban.pdf",
+   "loc": "p. 43-47",
+   "topics": [
+    "U2.6"
+   ],
+   "label": "Métricas Kanban: lead time, cycle time, touch time, eficiencia, métricas orientadas a servicio",
+   "concepts": [
+    "Lead Time",
+    "Cycle Time",
+    "Touch Time",
+    "Eficiencia del ciclo de proceso",
+    "Métricas orientadas a servicio"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/CLASE_05_Gestion-de-producto_Covaro.md",
+   "loc": "§ 1. Gestión de Producto vs. Gestión de Proyectos",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Foco en propósito y visión; pirámide de Maslow del producto",
+   "concepts": [
+    "Gestión de producto",
+    "Evolución de los productos de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/CLASE_05_Gestion-de-producto_Covaro.md",
+   "loc": "§ 2. El Problema del Desperdicio y la Metodología Lean Startup",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Lean Startup, aprendizaje validado, ciclo construir-medir-aprender, pivotar",
+   "concepts": [
+    "Lean Startup",
+    "Ciclo Construir-Experimentar-Aprender",
+    "Pivot"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/CLASE_05_Gestion-de-producto_Covaro.md",
+   "loc": "§ 3. Conceptos Clave de Productos \"Mínimos\"",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "MVP (ejemplo Dropbox), MVF, MMF, MMR",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)",
+    "MVF (Característica Mínima Viable)",
+    "MMF (Característica Mínima Comercializable)",
+    "MMR (Release Mínimo Comercializable)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/CLASE_05_Gestion-de-producto_Covaro.md",
+   "loc": "§ 4. El \"Salto de Fe\" y la Audacia Cero",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Supuestos de salto de fe; audacia de cero (ver discrepancia)",
+   "concepts": [
+    "Supuestos de salto de fe",
+    "Audacia de cero"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/CLASE_05_Gestion-de-producto_Covaro.md",
+   "loc": "§ 5. Roadmap: Cómo preparar un MVP",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Secuencia: hipótesis/nicho, competencia, crear MVP, retroalimentación, features clave",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 23-24",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Cap. 1 Why Lean UX?",
+   "concepts": [
+    "Lean UX"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 25-36",
+   "topics": [
+    "U2.7",
+    "U2.2"
+   ],
+   "label": "Cap. 2 Principles: tres fundamentos (design thinking p.25-26, valores del Manifiesto Ágil p.26-27, Lean Startup) y principios de Lean UX",
+   "concepts": [
+    "Lean UX",
+    "Design Thinking",
+    "Manifiesto Ágil",
+    "Lean Startup"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 37-52",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Cap. 3 Vision, Framing, and Outcomes: supuestos, hipótesis, outcomes, personas proto",
+   "concepts": [
+    "Lean UX",
+    "Supuestos de salto de fe"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 53-74",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Cap. 4 Collaborative Design (design studio, guías de estilo)",
+   "concepts": [
+    "Lean UX"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 75-92",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Cap. 5 MVPs and Experiments: tipos de MVP y prototipos",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 93-114",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Cap. 6 Feedback and Research: investigación continua y colaborativa",
+   "concepts": [
+    "Lean UX"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/LIB_Gothelf_Lean_UX.pdf",
+   "loc": "p. 115-144",
+   "topics": [
+    "U2.7",
+    "U2.5"
+   ],
+   "label": "Caps. 7-8: integrar Lean UX con Agile/Scrum (staggered sprints) y cambios organizacionales",
+   "concepts": [
+    "Lean UX"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "loc": "p. 2-4",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Por qué creamos productos, qué características se usan, evolución de productos (funcional→confiable→usable→conveniente→placentero→significativo)",
+   "concepts": [
+    "Gestión de producto",
+    "Evolución de los productos de software"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "loc": "p. 5-14",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "MVP, MVF y MMF explicados con el dinosaurio Lean/Agile: hipótesis de valor, pivot, MMF para crecer, MVF pionera, dinosaurio carpaccio (user stories)",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)",
+    "MVF (Característica Mínima Viable)",
+    "MMF (Característica Mínima Comercializable)",
+    "Pivot"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "loc": "p. 15-21",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Productos mínimos; relación MVP-MMF-MMP-MMR; MVP según Ries; MVF; errores comunes",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)",
+    "MMF (Característica Mínima Comercializable)",
+    "MMP (Producto Mínimo Comercializable)",
+    "MMR (Release Mínimo Comercializable)",
+    "MVF (Característica Mínima Viable)"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "loc": "p. 22-31",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Valor vs desperdicio, método Lean Startup, ciclo Build-Experiment-Learn, fase construir (smoke tests a prototipos), ejemplo Dropbox",
+   "concepts": [
+    "Lean Startup",
+    "Ciclo Construir-Experimentar-Aprender",
+    "Aprendizaje validado"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "loc": "p. 32-37",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Audacia de cero, supuestos de salto de fe, hipótesis de valor y de crecimiento, ejemplo Facebook",
+   "concepts": [
+    "Audacia de cero",
+    "Supuestos de salto de fe",
+    "Hipótesis de valor y de crecimiento"
+   ]
+  },
+  {
+   "path": "U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/PPT_04_Gestion_de_Productos_de_Software.pdf",
+   "loc": "p. 38-41",
+   "topics": [
+    "U2.7"
+   ],
+   "label": "Preparar un MVP, características de un MVP, matriz de priorización para el MVP, referencias",
+   "concepts": [
+    "MVP (Producto Mínimo Viable)",
+    "Matriz de priorización del MVP"
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "name": "Software",
+   "aliases": [
+    "Software definition"
+   ],
+   "topic": "U1.1",
+   "def": "Set de programas y la documentación que lo acompaña; tres tipos: de sistema, utilitarios y de aplicación (PPT_00 p.2).",
+   "related": [
+    "Ingeniería de Software"
+   ]
+  },
+  {
+   "name": "Software vs manufactura",
+   "aliases": [
+    "5 razones para no comparar software y manufactura"
+   ],
+   "topic": "U1.1",
+   "def": "El software es menos predecible, no hay producción en masa, no todas las fallas son errores, no se gasta y no lo gobiernan las leyes de la física (PPT_00 p.3).",
+   "related": [
+    "Proceso definido"
+   ]
+  },
+  {
+   "name": "Historia de la Ingeniería de Software",
+   "aliases": [
+    "Línea de tiempo IS"
+   ],
+   "topic": "U1.1",
+   "def": "Término nacido en la conferencia NATO 1968; hitos: Mythical Man-Month 1975, No Silver Bullet, CMM 1991, CMMI 2000, Manifiesto Ágil 2001, Lean SD 2003 (PPT_00 p.4).",
+   "related": [
+    "No Silver Bullet",
+    "Manifiesto Ágil"
+   ]
+  },
+  {
+   "name": "Problemas del desarrollo de software (crisis del software)",
+   "aliases": [
+    "Crisis del software",
+    "Software crisis"
+   ],
+   "topic": "U1.1",
+   "def": "Problemas recurrentes: el producto no satisface al cliente, es difícil de extender, mala documentación, mala calidad y más tiempo y costo que lo presupuestado (PPT_00 p.7). El término \"crisis\" no aparece literal en las filminas.",
+   "related": [
+    "Factores de fracaso de proyectos"
+   ]
+  },
+  {
+   "name": "Factores de éxito de proyectos",
+   "aliases": [
+    "Success factors"
+   ],
+   "topic": "U1.1",
+   "def": "Involucramiento del usuario, apoyo de la gerencia, enunciado claro de requerimientos, planeamiento adecuado, expectativas realistas, hitos intermedios, personal competente (PPT_00 p.10).",
+   "related": [
+    "Factores de fracaso de proyectos"
+   ]
+  },
+  {
+   "name": "Factores de fracaso de proyectos",
+   "aliases": [
+    "Causas de fracaso"
+   ],
+   "topic": "U1.1",
+   "def": "Requerimientos incompletos, falta de involucramiento del usuario y de recursos, expectativas irreales, falta de apoyo gerencial, requerimientos cambiantes (PPT_00 p.11); en gestión: mala definición del problema, sin seguimiento del plan, estimaciones sin datos históricos, nadie a cargo (PPT_05 p.49).",
+   "related": [
+    "Factores de éxito de proyectos",
+    "Monitoreo y control"
+   ]
+  },
+  {
+   "name": "Ingeniería de Software",
+   "aliases": [
+    "Software Engineering"
+   ],
+   "topic": "U1.1",
+   "def": "Definida por Parnas como \"multi-person construction of multi-version software\" (PPT_00 p.13).",
+   "related": [
+    "SWEBOK",
+    "Disciplinas de la Ingeniería de Software"
+   ]
+  },
+  {
+   "name": "SWEBOK",
+   "aliases": [
+    "Software Engineering Body of Knowledge",
+    "SEBOK (typo en slide)"
+   ],
+   "topic": "U1.1",
+   "def": "Cuerpo de conocimiento de la IS de IEEE, versión 3.0 (2014), con 15 áreas de conocimiento (PPT_00 p.15).",
+   "related": [
+    "Ingeniería de Software"
+   ]
+  },
+  {
+   "name": "Disciplinas de la Ingeniería de Software",
+   "aliases": [
+    "Disciplinas técnicas, de gestión y de soporte"
+   ],
+   "topic": "U1.1",
+   "def": "Técnicas (requerimientos, análisis y diseño, construcción, prueba, despliegue), de gestión (planificación, monitoreo y control de proyectos) y de soporte (gestión de configuración, aseguramiento de calidad, métricas) (PPT_00 p.16).",
+   "related": [
+    "Ingeniería de Software"
+   ]
+  },
+  {
+   "name": "No Silver Bullet",
+   "aliases": [
+    "No hay bala de plata",
+    "Bala de plata"
+   ],
+   "topic": "U1.1",
+   "def": "No existe un único desarrollo, tecnológico o de gestión, que por sí solo prometa una mejora de un orden de magnitud en una década en productividad, confiabilidad o simplicidad (Brooks, NSB p.1).",
+   "related": [
+    "Dificultades esenciales y accidentales",
+    "Propiedades esenciales del software"
+   ]
+  },
+  {
+   "name": "Dificultades esenciales y accidentales",
+   "aliases": [
+    "Esencia y accidente",
+    "Essence and accident"
+   ],
+   "topic": "U1.1",
+   "def": "Esencia: dificultades inherentes a construir estructuras conceptuales complejas; accidente: dificultades de su representación y producción, mitigables con herramientas (NSB p.1-2; RES p.1).",
+   "related": [
+    "No Silver Bullet"
+   ]
+  },
+  {
+   "name": "Propiedades esenciales del software",
+   "aliases": [
+    "Complejidad, conformidad, mutabilidad, invisibilidad"
+   ],
+   "topic": "U1.1",
+   "def": "Complejidad, conformidad (adaptarse a interfaces arbitrarias), mutabilidad (presión constante de cambio) e invisibilidad (sin representación geométrica) hacen al software intrínsecamente difícil (NSB p.3-5).",
+   "related": [
+    "No Silver Bullet"
+   ]
+  },
+  {
+   "name": "Ataques a la esencia conceptual",
+   "aliases": [
+    "Promising attacks",
+    "Buy vs build",
+    "Grow, not build"
+   ],
+   "topic": "U1.1",
+   "def": "Comprar en lugar de construir, refinamiento de requisitos y prototipado rápido, desarrollo incremental (\"crecer, no construir\") y formar grandes diseñadores (NSB p.12-16).",
+   "related": [
+    "Ciclo de vida iterativo/incremental"
+   ]
+  },
+  {
+   "name": "Ley de Brooks",
+   "aliases": [
+    "Brooks's Law"
+   ],
+   "topic": "U1.1",
+   "def": "Agregar personal a un proyecto de software atrasado lo atrasa aún más (MMM p.38; CLASE_01 §2).",
+   "related": [
+    "Mes-hombre mítico"
+   ]
+  },
+  {
+   "name": "Mes-hombre mítico",
+   "aliases": [
+    "Mythical man-month"
+   ],
+   "topic": "U1.1",
+   "def": "Falacia de usar el mes-hombre como unidad intercambiable: personas y meses son intercambiables solo si las tareas se pueden repartir sin comunicación (MMM cap. 2, p.24-39).",
+   "related": [
+    "Ley de Brooks",
+    "Estimación de software"
+   ]
+  },
+  {
+   "name": "Integridad conceptual",
+   "aliases": [
+    "Conceptual integrity"
+   ],
+   "topic": "U1.1",
+   "def": "Unidad de diseño del sistema, que Brooks considera la consideración más importante en el diseño de sistemas (MMM cap. 4, p.52-53); en Lean es uno de los aspectos de \"construir integridad\" (POP03 cap. 6).",
+   "related": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "name": "Proceso de software",
+   "aliases": [
+    "Software process"
+   ],
+   "topic": "U1.2",
+   "def": "Conjunto de actividades, métodos, prácticas y transformaciones que la gente usa para desarrollar o mantener software y sus productos asociados (Sw-CMM); proceso: secuencia de pasos ejecutados para un propósito dado (IEEE) (PPT_00 p.18).",
+   "related": [
+    "Ciclo de vida",
+    "Relación proceso-proyecto-producto"
+   ]
+  },
+  {
+   "name": "Proceso definido",
+   "aliases": [
+    "Defined process",
+    "Enfoque tradicional/predictivo"
+   ],
+   "topic": "U1.2",
+   "def": "Inspirado en líneas de producción: asume que se puede repetir el mismo proceso indefinidamente y obtener los mismos resultados; la administración y control provienen de su predictibilidad (PPT_00 p.20).",
+   "related": [
+    "Proceso empírico"
+   ]
+  },
+  {
+   "name": "Proceso empírico",
+   "aliases": [
+    "Empirical process",
+    "Empirismo"
+   ],
+   "topic": "U1.2",
+   "def": "Asume procesos complicados con variables cambiantes que pueden dar resultados distintos; se administra mediante inspecciones frecuentes y adaptación; apto para trabajo creativo y complejo (PPT_00 p.23).",
+   "related": [
+    "Proceso definido",
+    "Pilares del empirismo",
+    "Patrón de conocimiento en procesos empíricos"
+   ]
+  },
+  {
+   "name": "Patrón de conocimiento en procesos empíricos",
+   "aliases": [
+    "Ciclo empírico"
+   ],
+   "topic": "U1.2",
+   "def": "Ciclo Asumir → Construir → Retroalimentar → Revisar → Adaptar (PPT_00 p.24; PPT_05 p.8).",
+   "related": [
+    "Proceso empírico"
+   ]
+  },
+  {
+   "name": "Pilares del empirismo",
+   "aliases": [
+    "Transparencia, inspección y adaptación"
+   ],
+   "topic": "U1.2",
+   "def": "Transparencia, inspección y adaptación sostienen el control empírico de procesos en que se basa ágil/Scrum (PPT_07 p.3; Guía Scrum p.5).",
+   "related": [
+    "Proceso empírico",
+    "Scrum"
+   ]
+  },
+  {
+   "name": "Ciclo de vida",
+   "aliases": [
+    "Life cycle",
+    "Modelo de proceso"
+   ],
+   "topic": "U1.2",
+   "def": "Serie de pasos a través de los cuales el producto o proyecto progresa; el ciclo de vida de un proyecto de software es una representación de un proceso que especifica las fases y su orden (PPT_00 p.25, 27).",
+   "related": [
+    "Proceso de software",
+    "Ciclo de vida del producto vs del proyecto"
+   ]
+  },
+  {
+   "name": "Ciclo de vida secuencial",
+   "aliases": [
+    "Cascada",
+    "Waterfall"
+   ],
+   "topic": "U1.2",
+   "def": "Tipo básico de ciclo de vida en que las fases se ejecutan una vez en orden (ej. cascada) (PPT_00 p.28; CLASE_01 §4); Brooks critica la falacia de cascada (MMM p.265-266).",
+   "related": [
+    "Ciclo de vida iterativo/incremental"
+   ]
+  },
+  {
+   "name": "Ciclo de vida iterativo/incremental",
+   "aliases": [
+    "Iterative/incremental life cycle"
+   ],
+   "topic": "U1.2",
+   "def": "Se construye una porción (incremento), se evalúa con feedback y se suma otro incremento en la siguiente iteración; usado por procesos empíricos y también por definidos como RUP (CLASE_01 §5; CLASE_02 §6).",
+   "related": [
+    "Ciclo de vida recursivo",
+    "Proceso empírico"
+   ]
+  },
+  {
+   "name": "Ciclo de vida recursivo",
+   "aliases": [
+    "Recursive life cycle",
+    "Espiral"
+   ],
+   "topic": "U1.2",
+   "def": "Se toma un riesgo o característica y se itera indagando cada vez más profundo en el mismo problema (CLASE_01 §5); es uno de los tres tipos básicos de las filminas (PPT_00 p.28).",
+   "related": [
+    "Ciclo de vida iterativo/incremental"
+   ]
+  },
+  {
+   "name": "Relación proceso-proyecto-producto",
+   "aliases": [
+    "Proceso, proyecto y producto"
+   ],
+   "topic": "U1.3",
+   "def": "El proceso se adapta al proyecto, en el que se incorporan personas y que se automatiza con herramientas, y obtiene como resultado el producto (PPT_05 p.15); \"para construir un producto se utiliza un proceso dirigido por un ciclo de vida\" (CLASE_01 §4).",
+   "related": [
+    "Proceso de software",
+    "Proyecto"
+   ]
+  },
+  {
+   "name": "Ciclo de vida del producto vs del proyecto",
+   "aliases": [
+    "Product vs project life cycle"
+   ],
+   "topic": "U1.3",
+   "def": "Los productos tienen su ciclo de vida (idea, versiones, operaciones, retiro) y los proyectos el suyo; un producto se desarrolla a lo largo de varios proyectos (PPT_00 p.25-26; PPT_05 p.10).",
+   "related": [
+    "Ciclo de vida",
+    "Alcance del producto"
+   ]
+  },
+  {
+   "name": "Proyecto",
+   "aliases": [
+    "Project"
+   ],
+   "topic": "U2.1",
+   "def": "Esfuerzo orientado a objetivos, de duración limitada (temporario), con tareas interrelacionadas basadas en esfuerzos y recursos, y único (PPT_05 p.17-20).",
+   "related": [
+    "Administración de proyectos"
+   ]
+  },
+  {
+   "name": "Administración de proyectos",
+   "aliases": [
+    "Project management",
+    "Gestión de proyectos"
+   ],
+   "topic": "U2.1",
+   "def": "Aplicación de conocimientos, habilidades, herramientas y técnicas a las actividades del proyecto para satisfacer sus requerimientos (PPT_05 p.22).",
+   "related": [
+    "Triple restricción",
+    "Plan de proyecto"
+   ]
+  },
+  {
+   "name": "Triple restricción",
+   "aliases": [
+    "Triple constraint",
+    "Triángulo de hierro"
+   ],
+   "topic": "U2.1",
+   "def": "Balance entre objetivos/alcance, tiempo y costo que afecta directamente la calidad; es responsabilidad del líder de proyecto (PPT_05 p.23-24).",
+   "related": [
+    "Triángulo de hierro tradicional vs ágil",
+    "Líder de proyecto"
+   ]
+  },
+  {
+   "name": "Líder de proyecto",
+   "aliases": [
+    "Project manager"
+   ],
+   "topic": "U2.1",
+   "def": "Responsable de balancear la triple restricción y de interactuar con cliente, gerencia, equipo y otros involucrados (PPT_05 p.23, 27).",
+   "related": [
+    "Triple restricción"
+   ]
+  },
+  {
+   "name": "Equipo de proyecto",
+   "aliases": [
+    "Project team"
+   ],
+   "topic": "U2.1",
+   "def": "Grupo de personas comprometidas con objetivos de los que se sienten mutuamente responsables: diversos conocimientos, sinergia, grupo pequeño, responsabilidad como unidad (PPT_05 p.28).",
+   "related": [
+    "Líder de proyecto"
+   ]
+  },
+  {
+   "name": "Plan de proyecto",
+   "aliases": [
+    "Project plan"
+   ],
+   "topic": "U2.1",
+   "def": "Documenta qué se hace, cuándo, cómo y quién; es al proyecto lo que una hoja de ruta a un viaje (PPT_05 p.29-30).",
+   "related": [
+    "Planificación de proyectos de software"
+   ]
+  },
+  {
+   "name": "Planificación de proyectos de software",
+   "aliases": [
+    "Project planning"
+   ],
+   "topic": "U2.1",
+   "def": "Implica definir alcance, proceso y ciclo de vida, estimar, gestionar riesgos, asignar recursos, programar, definir controles y métricas (PPT_05 p.31).",
+   "related": [
+    "Plan de proyecto"
+   ]
+  },
+  {
+   "name": "Alcance del producto",
+   "aliases": [
+    "Product scope"
+   ],
+   "topic": "U2.1",
+   "def": "Todas las características que pueden incluirse en un producto o servicio; su cumplimiento se mide contra la especificación de requerimientos (PPT_05 p.32-33).",
+   "related": [
+    "Alcance del proyecto"
+   ]
+  },
+  {
+   "name": "Alcance del proyecto",
+   "aliases": [
+    "Project scope"
+   ],
+   "topic": "U2.1",
+   "def": "Todo el trabajo y solo el trabajo que debe hacerse para entregar el producto con las características especificadas; se mide contra el plan de proyecto (PPT_05 p.32-33).",
+   "related": [
+    "Alcance del producto"
+   ]
+  },
+  {
+   "name": "Riesgo",
+   "aliases": [
+    "Risk"
+   ],
+   "topic": "U2.1",
+   "def": "Problema esperando para suceder; evento que podría comprometer el éxito del proyecto (PPT_05 p.36).",
+   "related": [
+    "Gestión de riesgos",
+    "Exposición al riesgo"
+   ]
+  },
+  {
+   "name": "Gestión de riesgos",
+   "aliases": [
+    "Risk management"
+   ],
+   "topic": "U2.1",
+   "def": "Identificar, analizar, planificar, seguir y controlar riesgos a lo largo de todas las fases del proyecto, alimentando una base de conocimiento (PPT_05 p.37).",
+   "related": [
+    "Riesgo"
+   ]
+  },
+  {
+   "name": "Exposición al riesgo",
+   "aliases": [
+    "Risk exposure"
+   ],
+   "topic": "U2.1",
+   "def": "Probabilidad de ocurrencia × impacto; se usa para priorizar los N riesgos a gestionar (CLASE_02 §8; no figura en filminas).",
+   "related": [
+    "Riesgo"
+   ]
+  },
+  {
+   "name": "Dominios de métricas de software",
+   "aliases": [
+    "Métricas de proceso, proyecto y producto"
+   ],
+   "topic": "U2.1",
+   "def": "Las métricas se dividen en de proceso, de proyecto y de producto; las de proyecto se consolidan en métricas de proceso públicas para la organización (PPT_05 p.39; PPT_11 p.3).",
+   "related": [
+    "Métricas básicas de un proyecto"
+   ]
+  },
+  {
+   "name": "Métricas básicas de un proyecto",
+   "aliases": [
+    "Tamaño, esfuerzo, tiempo, defectos"
+   ],
+   "topic": "U2.1",
+   "def": "Tamaño del producto, esfuerzo, tiempo (calendario) y defectos (PPT_05 p.40; PPT_11 p.4).",
+   "related": [
+    "Dominios de métricas de software",
+    "Estimación de software"
+   ]
+  },
+  {
+   "name": "Monitoreo y control",
+   "aliases": [
+    "Monitoring and control"
+   ],
+   "topic": "U2.1",
+   "def": "Comparar lo planificado con lo real para detectar desvíos y corregirlos; un proyecto se atrasa \"de a un día por vez\" (Brooks) (PPT_05 p.44-47).",
+   "related": [
+    "Plan de proyecto",
+    "Ley de Brooks"
+   ]
+  },
+  {
+   "name": "Estimación de software",
+   "aliases": [
+    "Software estimation"
+   ],
+   "topic": "U2.1",
+   "def": "Predicción, por definición no precisa, de tamaño, esfuerzo, calendario, costo y recursos críticos; estimar no es planear y las estimaciones no son compromisos (PPT_06 p.3; PPT_05 p.35).",
+   "related": [
+    "Cono de la incertidumbre",
+    "Métodos de estimación tradicionales"
+   ]
+  },
+  {
+   "name": "Cono de la incertidumbre",
+   "aliases": [
+    "Cone of uncertainty"
+   ],
+   "topic": "U2.1",
+   "def": "La variabilidad de las estimaciones (de 0,25x a 4x) es máxima al inicio y se reduce a medida que avanza el proyecto (PPT_06 p.4; McConnell 4.2).",
+   "related": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "name": "Métodos de estimación tradicionales",
+   "aliases": [
+    "Estimation methods"
+   ],
+   "topic": "U2.1",
+   "def": "Basados en la experiencia (datos históricos, juicio experto puro, Delphi, analogía), exclusivamente en recursos, en el mercado, en componentes del producto o proceso, y algorítmicos (PPT_06 p.7-8).",
+   "related": [
+    "Juicio experto",
+    "Datos históricos",
+    "Wideband Delphi"
+   ]
+  },
+  {
+   "name": "Datos históricos",
+   "aliases": [
+    "Historical data"
+   ],
+   "topic": "U2.1",
+   "def": "Estimar extrapolando métricas reales de proyectos anteriores similares (PPT_06 p.8-10; CLASE_04 §3).",
+   "related": [
+    "Métodos de estimación tradicionales"
+   ]
+  },
+  {
+   "name": "Juicio experto",
+   "aliases": [
+    "Expert judgment"
+   ],
+   "topic": "U2.1",
+   "def": "Un experto estudia las especificaciones y estima según su conocimiento; es el enfoque más usado (~75% de organizaciones), con el riesgo de depender del experto (PPT_06 p.11-12).",
+   "related": [
+    "Wideband Delphi",
+    "Estimación de tres puntos (PERT)"
+   ]
+  },
+  {
+   "name": "Estimación de tres puntos (PERT)",
+   "aliases": [
+    "Optimista-pesimista-habitual",
+    "Three-point estimate"
+   ],
+   "topic": "U2.1",
+   "def": "Juicio experto estructurado con la fórmula (o + 4h + p)/6 (optimista, habitual, pesimista): \"buen comienzo, pésimo final\" (PPT_06 p.13).",
+   "related": [
+    "Juicio experto"
+   ]
+  },
+  {
+   "name": "Wideband Delphi",
+   "aliases": [
+    "Delphi"
+   ],
+   "topic": "U2.1",
+   "def": "Estimación grupal: expertos reciben las especificaciones, discuten, estiman individualmente, reciben las estimaciones ajenas de forma anónima vía coordinador y repiten hasta converger (PPT_06 p.14-15).",
+   "related": [
+    "Juicio experto",
+    "Planning Poker"
+   ]
+  },
+  {
+   "name": "Actividades omitidas",
+   "aliases": [
+    "Omitted activities"
+   ],
+   "topic": "U2.1",
+   "def": "Fuente común de error: requerimientos faltantes, actividades de desarrollo faltantes (documentación, revisiones, datos de prueba) y actividades generales (licencias, reuniones) (PPT_06 p.17).",
+   "related": [
+    "Estimación de software"
+   ]
+  },
+  {
+   "name": "Manifiesto Ágil",
+   "aliases": [
+    "Agile Manifesto"
+   ],
+   "topic": "U2.2",
+   "def": "Declaración de 2001 con cuatro valores: individuos e interacciones sobre procesos y herramientas, software funcionando sobre documentación extensiva, colaboración con el cliente sobre negociación contractual y respuesta ante el cambio sobre seguir un plan (texto en GOTH p.26-27; en PPT_02/PPT_07 solo como imagen).",
+   "related": [
+    "Principios del Manifiesto Ágil",
+    "Agilismo"
+   ]
+  },
+  {
+   "name": "Principios del Manifiesto Ágil",
+   "aliases": [
+    "12 principios ágiles"
+   ],
+   "topic": "U2.2",
+   "def": "Doce principios que materializan los valores; p.ej. satisfacer al cliente con entregas tempranas y continuas, aceptar cambios, software funcionando como medida de progreso, comunicación cara a cara, equipos autoorganizados, reflexión a intervalos regulares (PPT_02 p.22; PPT_11 p.10; PPT_15 p.3).",
+   "related": [
+    "Manifiesto Ágil"
+   ]
+  },
+  {
+   "name": "Agilismo",
+   "aliases": [
+    "Agile",
+    "Ágil"
+   ],
+   "topic": "U2.2",
+   "def": "No es una metodología o proceso sino una ideología con un conjunto definido de principios que guían el desarrollo del producto; balance entre ningún proceso y demasiado proceso, adaptable y orientado a la gente (PPT_02 p.5-7).",
+   "related": [
+    "Manifiesto Ágil",
+    "Proceso empírico"
+   ]
+  },
+  {
+   "name": "Principios Lean",
+   "aliases": [
+    "7 principios Lean",
+    "Lean software development principles"
+   ],
+   "topic": "U2.2",
+   "def": "Eliminar desperdicios, amplificar aprendizaje, embeber la integridad conceptual, diferir compromisos, dar poder al equipo, ver el todo, entregar lo antes posible (PPT_10 p.3).",
+   "related": [
+    "Desperdicio (Lean)",
+    "Diferir compromisos (último momento responsable)"
+   ]
+  },
+  {
+   "name": "Desperdicio (Lean)",
+   "aliases": [
+    "Waste",
+    "Muda"
+   ],
+   "topic": "U2.2",
+   "def": "Todo lo que no agrega valor al cliente; tipo 1 (necesario: minimizar) y tipo 2 (puro desperdicio: evitar) (PPT_10 p.5; PPT_04 p.22).",
+   "related": [
+    "Siete desperdicios del software",
+    "Principios Lean"
+   ]
+  },
+  {
+   "name": "Siete desperdicios del software",
+   "aliases": [
+    "7+1 desperdicios",
+    "Seven wastes"
+   ],
+   "topic": "U2.2",
+   "def": "Equivalentes en trabajo del conocimiento: trabajo parcialmente terminado, características extra, proceso extra, transferencia de conocimiento/cambio de tareas, esperas/demoras, cambio de contexto, defectos (+ talento no utilizado) (PPT_10 p.7).",
+   "related": [
+    "Desperdicio (Lean)"
+   ]
+  },
+  {
+   "name": "Diferir compromisos (último momento responsable)",
+   "aliases": [
+    "Decide as late as possible",
+    "Last responsible moment"
+   ],
+   "topic": "U2.2",
+   "def": "Postergar decisiones hasta el último momento responsable para decidir con más información, sin caer en parálisis por análisis (POP03 cap. 3; CLASE_12 §1).",
+   "related": [
+    "Principios Lean"
+   ]
+  },
+  {
+   "name": "Requerimientos ágiles",
+   "aliases": [
+    "Agile requirements"
+   ],
+   "topic": "U2.3",
+   "def": "Gestión de requerimientos donde los cambios son ventaja competitiva: pila priorizada, se analiza cuando se necesita (just in time) y se privilegia la comunicación cara a cara (PPT_02 p.14-16).",
+   "related": [
+    "Product Backlog",
+    "User Story",
+    "BRUF (Big Requirements Up Front)"
+   ]
+  },
+  {
+   "name": "BRUF (Big Requirements Up Front)",
+   "aliases": [
+    "Requerimientos detallados al inicio"
+   ],
+   "topic": "U2.3",
+   "def": "Enfoque tradicional de especificar todo al principio; incluso productos \"exitosos\" tienen desperdicio significativo en funcionalidad no usada (PPT_02 p.13, Standish).",
+   "related": [
+    "Requerimientos ágiles",
+    "Desperdicio (Lean)"
+   ]
+  },
+  {
+   "name": "Tipos de requerimientos",
+   "aliases": [
+    "Requerimiento de negocio, usuario, funcional, no funcional, de implementación"
+   ],
+   "topic": "U2.3",
+   "def": "De negocio, de usuario, funcionales, no funcionales y de implementación; los de negocio y usuario pertenecen al dominio del problema y los de software al dominio de la solución (PPT_02 p.17-18).",
+   "related": [
+    "Requerimientos ágiles"
+   ]
+  },
+  {
+   "name": "Triángulo de hierro tradicional vs ágil",
+   "aliases": [
+    "Iron triangle invertido"
+   ],
+   "topic": "U2.3",
+   "def": "En lo tradicional el alcance es fijo y se estiman tiempo y costo; en ágil tiempo (timebox) y costo son fijos y el alcance es variable (CLASE_03 §2; PPT_02 p.19-20 en imagen).",
+   "related": [
+    "Triple restricción",
+    "Timebox"
+   ]
+  },
+  {
+   "name": "User Story",
+   "aliases": [
+    "Historia de usuario",
+    "US"
+   ],
+   "topic": "U2.3",
+   "def": "Técnica para expresar requerimientos ágiles cuyo objetivo es contar una historia y fomentar la conversación; es multipropósito: necesidad del usuario, descripción del producto, ítem de planificación, token para una conversación y mecanismo para diferirla (PPT_02 p.23, 29).",
+   "related": [
+    "3 C de la User Story",
+    "INVEST",
+    "Criterios de aceptación"
+   ]
+  },
+  {
+   "name": "3 C de la User Story",
+   "aliases": [
+    "Card, Conversation, Confirmation",
+    "Tarjeta, conversación, confirmación"
+   ],
+   "topic": "U2.3",
+   "def": "Partes de una user story: tarjeta, conversación (la más importante) y confirmación (criterios/pruebas de aceptación) (PPT_02 p.25; CLASE_03 §3).",
+   "related": [
+    "User Story"
+   ]
+  },
+  {
+   "name": "Plantilla de User Story",
+   "aliases": [
+    "Como/quiero/para"
+   ],
+   "topic": "U2.3",
+   "def": "\"Como <rol>, yo puedo <actividad> de forma tal que <valor de negocio que recibo>\" (PPT_02 p.26).",
+   "related": [
+    "User Story"
+   ]
+  },
+  {
+   "name": "Criterios de aceptación",
+   "aliases": [
+    "Acceptance criteria"
+   ],
+   "topic": "U2.3",
+   "def": "Definen límites de la US, ayudan al PO a expresar lo mínimo que provee valor, dan visión compartida, permiten derivar pruebas y saber cuándo parar; expresan intención, no solución (PPT_02 p.39, 41).",
+   "related": [
+    "Pruebas de aceptación",
+    "User Story"
+   ]
+  },
+  {
+   "name": "Pruebas de aceptación",
+   "aliases": [
+    "Acceptance tests"
+   ],
+   "topic": "U2.3",
+   "def": "Expresan detalles resultantes de la conversación y complementan la US; se identifican al dorso de la tarjeta y luego se diseñan completas (PPT_02 p.44).",
+   "related": [
+    "Criterios de aceptación"
+   ]
+  },
+  {
+   "name": "INVEST",
+   "aliases": [
+    "Modelo INVEST"
+   ],
+   "topic": "U2.3",
+   "def": "Independent, Negotiable, Valuable, Estimatable, Small, Testable: atributos de una buena user story (Bill Wake; PPT_02 p.51).",
+   "related": [
+    "User Story",
+    "Definition of Ready"
+   ]
+  },
+  {
+   "name": "Definition of Ready",
+   "aliases": [
+    "DoR",
+    "Definición de Listo"
+   ],
+   "topic": "U2.3",
+   "def": "Criterios para que un PBI pueda entrar a un sprint: valor claro, detalles comprendidos, dependencias identificadas, equipo asignado, estimado y pequeño, criterios de aceptación y performance claros y testeables, saber cómo demostrarlo (PPT_07 p.16).",
+   "related": [
+    "INVEST",
+    "Definition of Done"
+   ]
+  },
+  {
+   "name": "Épica",
+   "aliases": [
+    "Epic"
+   ],
+   "topic": "U2.3",
+   "def": "User story demasiado grande que no entra en un sprint (falla la S de INVEST) y debe descomponerse (CLASE_03 §5).",
+   "related": [
+    "User Story",
+    "Tema (Theme)"
+   ]
+  },
+  {
+   "name": "Tema (Theme)",
+   "aliases": [
+    "Theme"
+   ],
+   "topic": "U2.3",
+   "def": "Conjunto de historias o idea de muy alto nivel ubicada al fondo de la pila sin detalle (CLASE_03 §5).",
+   "related": [
+    "Épica"
+   ]
+  },
+  {
+   "name": "Spike",
+   "aliases": [
+    "Historia de investigación"
+   ],
+   "topic": "U2.3",
+   "def": "Tipo especial de historia usado para quitar riesgo e incertidumbre de una US u otra faceta del proyecto; técnicos o funcionales; la excepción, no la regla (PPT_02 p.55-58).",
+   "related": [
+    "User Story"
+   ]
+  },
+  {
+   "name": "Modelado de roles de usuario",
+   "aliases": [
+    "User role modeling",
+    "Personas",
+    "Personajes extremos"
+   ],
+   "topic": "U2.3",
+   "def": "Identificar y describir roles de usuario (tarjeta de rol), complementado con personas y personajes extremos (PPT_02 p.32-35).",
+   "related": [
+    "Usuarios proxy"
+   ]
+  },
+  {
+   "name": "Usuarios proxy",
+   "aliases": [
+    "User proxies",
+    "Usuarios representantes"
+   ],
+   "topic": "U2.3",
+   "def": "Representantes del usuario cuando no hay acceso directo: gerentes de usuarios o de desarrollo, marketing, vendedores, expertos del dominio, clientes, capacitadores y soporte (PPT_02 p.36).",
+   "related": [
+    "Modelado de roles de usuario"
+   ]
+  },
+  {
+   "name": "Porción vertical (slicing)",
+   "aliases": [
+    "Vertical slice"
+   ],
+   "topic": "U2.3",
+   "def": "Las US se cortan verticalmente atravesando GUI, lógica de negocio y base de datos (PPT_02 p.31).",
+   "related": [
+    "User Story"
+   ]
+  },
+  {
+   "name": "Estimación relativa",
+   "aliases": [
+    "Relative estimation"
+   ],
+   "topic": "U2.4",
+   "def": "Estimar comparando ítems entre sí en lugar de en términos absolutos: somos buenos comparando, es más rápido y favorece el pensamiento de equipo (PPT_03 p.5).",
+   "related": [
+    "Story Point"
+   ]
+  },
+  {
+   "name": "Story Point",
+   "aliases": [
+    "Punto de historia",
+    "SP"
+   ],
+   "topic": "U2.4",
+   "def": "Unidad de medida específica del equipo de complejidad, riesgo y esfuerzo de una story; medida relativa, no basada en tiempo (PPT_03 p.4, 11).",
+   "related": [
+    "Estimación relativa",
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "name": "Tamaño vs esfuerzo",
+   "aliases": [
+    "Size vs effort"
+   ],
+   "topic": "U2.4",
+   "def": "El tamaño mide la cantidad de trabajo (complejidad, trabajo requerido, cuán grande es) de una story; tamaño NO es esfuerzo, que depende de habilidades y experiencia (PPT_03 p.6, 9).",
+   "related": [
+    "Story Point"
+   ]
+  },
+  {
+   "name": "Planning Poker",
+   "aliases": [
+    "Poker estimation"
+   ],
+   "topic": "U2.4",
+   "def": "Técnica de Mike Cohn que combina opinión de experto, analogía y desagregación; los desarrolladores eligen cartas en secreto, se revelan juntas y se discuten los extremos hasta converger (PPT_03 p.17, 21).",
+   "related": [
+    "Wideband Delphi",
+    "Serie de Fibonacci (estimación)",
+    "Historia canónica (base story)"
+   ]
+  },
+  {
+   "name": "Serie de Fibonacci (estimación)",
+   "aliases": [
+    "Fibonacci"
+   ],
+   "topic": "U2.4",
+   "def": "Escala 1, 2, 3, 5, 8, 13, 21... que refleja el crecimiento no lineal de la incertidumbre; una vez elegida la escala no se cambia (PPT_03 p.10, 18).",
+   "related": [
+    "Planning Poker"
+   ]
+  },
+  {
+   "name": "Historia canónica (base story)",
+   "aliases": [
+    "Story canónica",
+    "Base story"
+   ],
+   "topic": "U2.4",
+   "def": "Story de referencia contra la cual se comparan las demás al estimar (PPT_03 p.21; CLASE_04 §4).",
+   "related": [
+    "Planning Poker",
+    "Estimación relativa"
+   ]
+  },
+  {
+   "name": "Horas/días ideales",
+   "aliases": [
+    "Ideal hours",
+    "Ideal days"
+   ],
+   "topic": "U2.4",
+   "def": "Tiempo productivo sin interrupciones; usado para estimar capacidad en equipos nuevos (CLASE_07 §7; COHN06 cap. 5).",
+   "related": [
+    "Capacidad (Capacity)",
+    "Story Point"
+   ]
+  },
+  {
+   "name": "Scrum",
+   "aliases": [
+    "Scrum 2020"
+   ],
+   "topic": "U2.5",
+   "def": "Marco de trabajo liviano que ayuda a personas, equipos y organizaciones a generar valor a través de soluciones adaptativas para problemas complejos (PPT_07 p.9; Guía Scrum p.4).",
+   "related": [
+    "Pilares del empirismo",
+    "Equipo Scrum",
+    "Eventos de Scrum"
+   ]
+  },
+  {
+   "name": "Valores de Scrum",
+   "aliases": [
+    "Scrum values"
+   ],
+   "topic": "U2.5",
+   "def": "Compromiso, foco, apertura, respeto y coraje (Guía Scrum p.5).",
+   "related": [
+    "Scrum"
+   ]
+  },
+  {
+   "name": "Equipo Scrum",
+   "aliases": [
+    "Scrum Team"
+   ],
+   "topic": "U2.5",
+   "def": "Unidad pequeña (normalmente 10 o menos), multifuncional y autogestionada, con un Product Owner, un Scrum Master y Developers (Guía Scrum p.6).",
+   "related": [
+    "Product Owner",
+    "Scrum Master",
+    "Developers"
+   ]
+  },
+  {
+   "name": "Product Owner",
+   "aliases": [
+    "PO",
+    "Dueño de producto"
+   ],
+   "topic": "U2.5",
+   "def": "Responsable de maximizar el valor del producto y de gestionar eficazmente el Product Backlog (Guía Scrum p.7).",
+   "related": [
+    "Product Backlog"
+   ]
+  },
+  {
+   "name": "Scrum Master",
+   "aliases": [
+    "SM"
+   ],
+   "topic": "U2.5",
+   "def": "Responsable de establecer Scrum según la Guía y de la efectividad del equipo; líder que sirve y remueve impedimentos (Guía Scrum p.7-8).",
+   "related": [
+    "Equipo Scrum"
+   ]
+  },
+  {
+   "name": "Developers",
+   "aliases": [
+    "Desarrolladores"
+   ],
+   "topic": "U2.5",
+   "def": "Personas del Scrum Team comprometidas a crear cualquier aspecto de un Incremento utilizable en cada Sprint (Guía Scrum p.6).",
+   "related": [
+    "Equipo Scrum"
+   ]
+  },
+  {
+   "name": "Eventos de Scrum",
+   "aliases": [
+    "Scrum events",
+    "Ceremonias"
+   ],
+   "topic": "U2.5",
+   "def": "Sprint (contenedor), Sprint Planning, Daily Scrum, Sprint Review y Sprint Retrospective, cada uno con timebox (Guía Scrum p.8-12; PPT_07 p.14).",
+   "related": [
+    "Timebox",
+    "Sprint"
+   ]
+  },
+  {
+   "name": "Sprint",
+   "aliases": [
+    "Iteración"
+   ],
+   "topic": "U2.5",
+   "def": "Evento contenedor de longitud fija de un mes o menos en el que se convierten ideas en valor (Guía Scrum p.8-9; PPT_07 p.14).",
+   "related": [
+    "Eventos de Scrum"
+   ]
+  },
+  {
+   "name": "Sprint Planning",
+   "aliases": [
+    "Planificación del Sprint"
+   ],
+   "topic": "U2.5",
+   "def": "Primer evento del sprint (máx. 8 h para un sprint de un mes) que responde por qué es valioso, qué se puede hacer y cómo se hará (Guía Scrum p.9-10; PPT_07 p.40).",
+   "related": [
+    "Sprint Goal",
+    "Sprint Backlog",
+    "Capacidad (Capacity)"
+   ]
+  },
+  {
+   "name": "Daily Scrum",
+   "aliases": [
+    "Scrum diario",
+    "Daily"
+   ],
+   "topic": "U2.5",
+   "def": "Evento de 15 minutos para los Developers para inspeccionar el progreso hacia el Sprint Goal y adaptar el Sprint Backlog (Guía Scrum p.10; PPT_07 p.41).",
+   "related": [
+    "Sprint Burndown Chart"
+   ]
+  },
+  {
+   "name": "Sprint Review",
+   "aliases": [
+    "Revisión del Sprint"
+   ],
+   "topic": "U2.5",
+   "def": "Penúltimo evento (máx. 4 h para un sprint de un mes) para inspeccionar el resultado del sprint con stakeholders y adaptar el Product Backlog (Guía Scrum p.11).",
+   "related": [
+    "Incremento"
+   ]
+  },
+  {
+   "name": "Sprint Retrospective",
+   "aliases": [
+    "Retrospectiva del Sprint"
+   ],
+   "topic": "U2.5",
+   "def": "Último evento del sprint (máx. 3 h para un sprint de un mes) para planificar formas de aumentar calidad y efectividad (Guía Scrum p.11; PPT_07 p.14).",
+   "related": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "name": "Timebox",
+   "aliases": [
+    "Bloque de tiempo"
+   ],
+   "topic": "U2.5",
+   "def": "Tiempo máximo fijo para cada evento: Sprint ≤1 mes, Planning 8 h, Daily 15 min, Review 4 h, Retro 3 h (para sprint de 1 mes), refinamiento 10% del sprint (PPT_07 p.14).",
+   "related": [
+    "Eventos de Scrum",
+    "Triángulo de hierro tradicional vs ágil"
+   ]
+  },
+  {
+   "name": "Product Backlog",
+   "aliases": [
+    "Pila del producto",
+    "PB"
+   ],
+   "topic": "U2.5",
+   "def": "Lista emergente y ordenada de lo necesario para mejorar el producto; única fuente de trabajo del Scrum Team; su compromiso es el Product Goal (Guía Scrum p.12; PPT_07 p.13).",
+   "related": [
+    "Product Goal",
+    "Refinamiento del Product Backlog"
+   ]
+  },
+  {
+   "name": "Product Goal",
+   "aliases": [
+    "Objetivo del Producto"
+   ],
+   "topic": "U2.5",
+   "def": "Compromiso del Product Backlog: estado futuro del producto que sirve de objetivo a largo plazo del Scrum Team (Guía Scrum p.12).",
+   "related": [
+    "Product Backlog"
+   ]
+  },
+  {
+   "name": "Sprint Backlog",
+   "aliases": [
+    "Pila del Sprint"
+   ],
+   "topic": "U2.5",
+   "def": "Compuesto por el Sprint Goal (por qué), los PBI seleccionados (qué) y el plan para entregar el Incremento (cómo) (Guía Scrum p.13).",
+   "related": [
+    "Sprint Goal"
+   ]
+  },
+  {
+   "name": "Sprint Goal",
+   "aliases": [
+    "Objetivo del Sprint"
+   ],
+   "topic": "U2.5",
+   "def": "Compromiso del Sprint Backlog: único objetivo del sprint (Guía Scrum p.13).",
+   "related": [
+    "Sprint Backlog"
+   ]
+  },
+  {
+   "name": "Incremento",
+   "aliases": [
+    "Increment"
+   ],
+   "topic": "U2.5",
+   "def": "Paso concreto hacia el Product Goal, aditivo a los anteriores y verificado; su compromiso es la Definition of Done (Guía Scrum p.13-14).",
+   "related": [
+    "Definition of Done"
+   ]
+  },
+  {
+   "name": "Definition of Done",
+   "aliases": [
+    "DoD",
+    "Definición de Hecho/Terminado"
+   ],
+   "topic": "U2.5",
+   "def": "Descripción formal del estado del Incremento cuando cumple las medidas de calidad del producto (Guía Scrum p.14); checklist de ejemplo: diseño revisado, código completo/refactorizado/inspeccionado, pruebas unitarias, de integración, sistema y aceptación, cero defectos conocidos (PPT_07 p.17).",
+   "related": [
+    "Incremento",
+    "Definition of Ready"
+   ]
+  },
+  {
+   "name": "Refinamiento del Product Backlog",
+   "aliases": [
+    "Grooming",
+    "Backlog refinement"
+   ],
+   "topic": "U2.5",
+   "def": "Acto de dividir y definir los PBI en elementos más pequeños y precisos; actividad continua (PPT_07 p.14 le asigna 10% del sprint) (Guía Scrum p.12).",
+   "related": [
+    "Product Backlog"
+   ]
+  },
+  {
+   "name": "Capacidad (Capacity)",
+   "aliases": [
+    "Capacity"
+   ],
+   "topic": "U2.5",
+   "def": "Horas de trabajo disponibles por día × días disponibles de la iteración (WH × DA), descontando tiempo personal, compromisos externos y actividades del sprint (PPT_07 p.18, 46).",
+   "related": [
+    "Velocidad (Velocity)",
+    "Horas/días ideales"
+   ]
+  },
+  {
+   "name": "Velocidad (Velocity)",
+   "aliases": [
+    "Velocity"
+   ],
+   "topic": "U2.5",
+   "def": "Métrica de progreso del equipo: suma de story points de las US completas (no parcialmente) en la iteración; corrige los errores de estimación (PPT_03 p.15; PPT_07 p.48).",
+   "related": [
+    "Story Point",
+    "Capacidad (Capacity)",
+    "Plan de release"
+   ]
+  },
+  {
+   "name": "Running Tested Features (RTF)",
+   "aliases": [
+    "RTF"
+   ],
+   "topic": "U2.5",
+   "def": "Métrica ágil que cuenta las features funcionando y probadas acumuladas por iteración (PPT_07 p.45; PPT_11 p.13).",
+   "related": [
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "name": "Regla de oro ágil sobre métricas",
+   "aliases": [
+    "Minimalismo en métricas"
+   ],
+   "topic": "U2.5",
+   "def": "La medición es una salida, no una actividad: medir lo necesario y nada más; guiada por los principios de entrega temprana de valor y software funcionando como medida de progreso (PPT_07 p.43-44; PPT_11 p.9-10).",
+   "related": [
+    "Velocidad (Velocity)"
+   ]
+  },
+  {
+   "name": "Sprint Burndown Chart",
+   "aliases": [
+    "Burndown",
+    "Gráfico de trabajo pendiente"
+   ],
+   "topic": "U2.5",
+   "def": "Gráfico del trabajo restante por día del sprint que muestra si el equipo va a tiempo, adelantado o atrasado (PPT_07 p.25).",
+   "related": [
+    "Daily Scrum"
+   ]
+  },
+  {
+   "name": "Taskboard",
+   "aliases": [
+    "Tablero de tareas",
+    "Tablero Scrum"
+   ],
+   "topic": "U2.5",
+   "def": "Tablero visible del Sprint Backlog (To Do/Doing/Done) del que los miembros toman tareas (pull) (PPT_07 p.22-24; CLASE_07 §4).",
+   "related": [
+    "Sistema Pull"
+   ]
+  },
+  {
+   "name": "Niveles de planificación",
+   "aliases": [
+    "Planning onion",
+    "Cebolla de planificación"
+   ],
+   "topic": "U2.5",
+   "def": "Estrategia, portfolio, producto, release, iteración y día, cada uno con horizonte, responsables, foco y entregable distintos (PPT_07 p.28-29).",
+   "related": [
+    "Plan de release"
+   ]
+  },
+  {
+   "name": "Plan de release",
+   "aliases": [
+    "Release planning",
+    "Planificación de release"
+   ],
+   "topic": "U2.5",
+   "def": "Planificación de un release a varios meses balanceando valor y calidad con restricciones de alcance, cronograma y presupuesto, usando la velocidad para estimar cuántos sprints (PPT_07 p.29, 35-38; CLASE_07 §6).",
+   "related": [
+    "Velocidad (Velocity)",
+    "Niveles de planificación"
+   ]
+  },
+  {
+   "name": "Cadencia",
+   "aliases": [
+    "Cadence"
+   ],
+   "topic": "U2.5",
+   "def": "Ritmo regular de entregas/reuniones; en Scrum, release luego de múltiples sprints, de cada sprint o de cada feature (PPT_07 p.39); en Kanban, cadencias de releases, planificación y revisiones (PPT_10 p.34).",
+   "related": [
+    "Sprint",
+    "Kanban (método)"
+   ]
+  },
+  {
+   "name": "Retrospectiva",
+   "aliases": [
+    "Retrospective"
+   ],
+   "topic": "U2.5",
+   "def": "Reunión al final de una iteración o release donde el equipo reflexiona sobre cómo ser más efectivo y ajusta su comportamiento; corazón del empirismo (PPT_15 p.3-6).",
+   "related": [
+    "Etapas de la retrospectiva",
+    "Sprint Retrospective"
+   ]
+  },
+  {
+   "name": "Etapas de la retrospectiva",
+   "aliases": [
+    "5 fases de la retrospectiva"
+   ],
+   "topic": "U2.5",
+   "def": "Preparar el escenario, reunir datos, generar ideas, decidir qué hacer y cerrar la retrospectiva (Derby & Larsen; PPT_15 p.7-17).",
+   "related": [
+    "Retrospectiva"
+   ]
+  },
+  {
+   "name": "Nexus",
+   "aliases": [
+    "Nexus framework"
+   ],
+   "topic": "U2.5",
+   "def": "Marco para escalar Scrum con 3 a 9 equipos Scrum que trabajan sobre un único producto y Product Backlog (CLASE_08 §2; sin filminas).",
+   "related": [
+    "Nexus Integration Team (NIT)",
+    "Incremento Integrado",
+    "Eventos de Nexus"
+   ]
+  },
+  {
+   "name": "Nexus Integration Team (NIT)",
+   "aliases": [
+    "Equipo de Integración Nexus"
+   ],
+   "topic": "U2.5",
+   "def": "Equipo formado por el PO, un Scrum Master y miembros de integración, responsable de que en cada sprint se produzca un Incremento Integrado; su trabajo tiene prioridad (CLASE_08 §3).",
+   "related": [
+    "Nexus"
+   ]
+  },
+  {
+   "name": "Eventos de Nexus",
+   "aliases": [
+    "Nexus events"
+   ],
+   "topic": "U2.5",
+   "def": "Refinamiento (formalizado), Nexus Sprint Planning, Nexus Daily Scrum (representantes, foco en integración), Nexus Sprint Review (única) y Nexus Sprint Retrospective (CLASE_08 §4).",
+   "related": [
+    "Nexus"
+   ]
+  },
+  {
+   "name": "Nexus Sprint Backlog",
+   "aliases": [
+    "Pila del Sprint Nexus"
+   ],
+   "topic": "U2.5",
+   "def": "Composición del trabajo de todos los equipos en el sprint que resalta dependencias y flujo; se actualiza al menos a diario (CLASE_08 §5).",
+   "related": [
+    "Nexus"
+   ]
+  },
+  {
+   "name": "Incremento Integrado",
+   "aliases": [
+    "Integrated Increment"
+   ],
+   "topic": "U2.5",
+   "def": "Suma de todo el trabajo terminado e integrado de todos los equipos del Nexus, que cumple una única DoD (CLASE_08 §5).",
+   "related": [
+    "Nexus",
+    "Definition of Done"
+   ]
+  },
+  {
+   "name": "Kanban (método)",
+   "aliases": [
+    "Kanban method"
+   ],
+   "topic": "U2.6",
+   "def": "Método para definir, gestionar y mejorar servicios que entregan trabajo del conocimiento (PPT_10 p.9); kan-ban = tarjeta de señal (p.10).",
+   "related": [
+    "Principios de Kanban",
+    "Prácticas generales de Kanban",
+    "Just in Time"
+   ]
+  },
+  {
+   "name": "Just in Time",
+   "aliases": [
+    "JIT"
+   ],
+   "topic": "U2.6",
+   "def": "Origen de kanban en Toyota (fines de 1940) a partir de técnicas de reposición de supermercados: producir solo lo necesario cuando se necesita (PPT_10 p.11; CLASE_12 §2).",
+   "related": [
+    "Kanban (método)",
+    "Sistema Pull"
+   ]
+  },
+  {
+   "name": "Valores de Kanban",
+   "aliases": [
+    "Kanban values"
+   ],
+   "topic": "U2.6",
+   "def": "Transparencia, equilibrio, colaboración, foco en el cliente, flujo, liderazgo, entendimiento, acuerdo y respeto (PPT_10 p.12).",
+   "related": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "name": "Principios de Kanban",
+   "aliases": [
+    "Kanban principles"
+   ],
+   "topic": "U2.6",
+   "def": "Gestión del cambio: comenzar con lo que haces ahora, acordar la mejora mediante cambio evolutivo, fomentar liderazgo en todos los niveles; entrega de servicios: enfocarse en el cliente, gestionar el trabajo dejando que la gente se autoorganice, revisar la red de servicios y sus políticas (PPT_10 p.13).",
+   "related": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "name": "Prácticas generales de Kanban",
+   "aliases": [
+    "Kanban general practices"
+   ],
+   "topic": "U2.6",
+   "def": "Visualizar, limitar el WIP, gestionar el flujo, hacer explícitas las políticas, implementar ciclos de retroalimentación, mejorar colaborativamente y evolucionar experimentalmente (KG21 p.6-7; PPT_10 p.14-33).",
+   "related": [
+    "Límite de WIP",
+    "Políticas explícitas"
+   ]
+  },
+  {
+   "name": "Límite de WIP",
+   "aliases": [
+    "WIP limit",
+    "Work in Progress"
+   ],
+   "topic": "U2.6",
+   "def": "Límite explícito de cuántos ítems puede haber en progreso en cada estado del flujo; equilibra la ocupación para asegurar el flujo (PPT_10 p.18-19).",
+   "related": [
+    "Sistema Pull",
+    "Prácticas generales de Kanban"
+   ]
+  },
+  {
+   "name": "Sistema Pull",
+   "aliases": [
+    "Pull system",
+    "Tracción"
+   ],
+   "topic": "U2.6",
+   "def": "El trabajo se \"tira\" cuando hay capacidad en lugar de \"empujarlo\" asignándolo (PPT_10 p.22; CLASE_12 §2).",
+   "related": [
+    "Límite de WIP",
+    "Just in Time"
+   ]
+  },
+  {
+   "name": "Tablero Kanban",
+   "aliases": [
+    "Kanban board"
+   ],
+   "topic": "U2.6",
+   "def": "Modelo visual del proceso en columnas (cola, análisis, desarrollo, test, producción, con en progreso/hecho) con límites WIP (PPT_10 p.23, 40).",
+   "related": [
+    "Límite de WIP"
+   ]
+  },
+  {
+   "name": "Tipos de trabajo y asignación de capacidad",
+   "aliases": [
+    "Work item types"
+   ],
+   "topic": "U2.6",
+   "def": "Clasificar el trabajo (requerimientos, defectos, mantenimiento, solicitudes) y asignar capacidad en función de la demanda (ej. 60/30/10%) (PPT_10 p.25-26).",
+   "related": [
+    "Tablero Kanban"
+   ]
+  },
+  {
+   "name": "Políticas explícitas",
+   "aliases": [
+    "Explicit policies"
+   ],
+   "topic": "U2.6",
+   "def": "Acuerdos entre todas las partes, pocos, sencillos, bien definidos, visibles y modificables, sobre reposición, criterios de terminado, WIP, clases de servicio y cadencias (PPT_10 p.27-28, 41).",
+   "related": [
+    "Clases de servicio"
+   ]
+  },
+  {
+   "name": "Clases de servicio",
+   "aliases": [
+    "Classes of service"
+   ],
+   "topic": "U2.6",
+   "def": "Categorías con políticas propias: expreso (WIP=1, puede exceder límites), fecha fija, estándar (FIFO/valor) e intangible (PPT_10 p.29-32).",
+   "related": [
+    "Políticas explícitas"
+   ]
+  },
+  {
+   "name": "Cuello de botella",
+   "aliases": [
+    "Bottleneck"
+   ],
+   "topic": "U2.6",
+   "def": "Punto del flujo que limita el rendimiento; Kanban propone mover recursos hacia los cuellos de botella (PPT_10 p.34; AND11 cap. 17).",
+   "related": [
+    "Límite de WIP"
+   ]
+  },
+  {
+   "name": "Lead Time",
+   "aliases": [
+    "Tiempo de entrega"
+   ],
+   "topic": "U2.6",
+   "def": "Tiempo entre que se pide un ítem de trabajo y su entrega; vista del cliente, ritmo de entrega (PPT_10 p.44-45).",
+   "related": [
+    "Cycle Time",
+    "Ley de Little"
+   ]
+  },
+  {
+   "name": "Cycle Time",
+   "aliases": [
+    "Tiempo de ciclo"
+   ],
+   "topic": "U2.6",
+   "def": "Tiempo entre el inicio y el final del proceso para un ítem; vista interna, ritmo de terminación (PPT_10 p.45).",
+   "related": [
+    "Lead Time",
+    "Touch Time"
+   ]
+  },
+  {
+   "name": "Touch Time",
+   "aliases": [
+    "Tiempo de tocado"
+   ],
+   "topic": "U2.6",
+   "def": "Tiempo en que un ítem fue realmente trabajado por el equipo, excluyendo colas, buffers y bloqueos (PPT_10 p.46).",
+   "related": [
+    "Eficiencia del ciclo de proceso"
+   ]
+  },
+  {
+   "name": "Eficiencia del ciclo de proceso",
+   "aliases": [
+    "Process cycle efficiency"
+   ],
+   "topic": "U2.6",
+   "def": "% Eficiencia = Touch Time / Elapsed Time (PPT_10 p.46; PPT_11 p.18). Los apuntes CLASE_12/13 usan Touch/Lead Time.",
+   "related": [
+    "Touch Time",
+    "Lead Time"
+   ]
+  },
+  {
+   "name": "Métricas orientadas a servicio",
+   "aliases": [
+    "SLE, SLA"
+   ],
+   "topic": "U2.6",
+   "def": "Expectativa de nivel de servicio, capacidad de nivel de servicio, acuerdo de nivel de servicio y umbral de adecuación del servicio (PPT_10 p.47).",
+   "related": [
+    "Lead Time"
+   ]
+  },
+  {
+   "name": "Ley de Little",
+   "aliases": [
+    "Little's Law"
+   ],
+   "topic": "U2.6",
+   "def": "Relación entre WIP, throughput y lead time promedio en un sistema de flujo estable (AC16 p.24-25).",
+   "related": [
+    "Lead Time",
+    "Límite de WIP"
+   ]
+  },
+  {
+   "name": "STATIK",
+   "aliases": [
+    "Systems Thinking Approach to Introducing Kanban"
+   ],
+   "topic": "U2.6",
+   "def": "Enfoque de pensamiento sistémico para introducir Kanban en una organización (AC16 p.38-41; KG21 p.11).",
+   "related": [
+    "Kanban (método)"
+   ]
+  },
+  {
+   "name": "Mejora continua (Kaizen)",
+   "aliases": [
+    "Kaizen"
+   ],
+   "topic": "U2.6",
+   "def": "Cultura de mejora evolutiva y colaborativa basada en experimentos (PPT_10 p.33; AND11 cap. 5).",
+   "related": [
+    "Principios de Kanban"
+   ]
+  },
+  {
+   "name": "Visualizar el flujo",
+   "aliases": [
+    "Visualize"
+   ],
+   "topic": "U2.6",
+   "def": "Práctica que permite absorber mucha información rápido, habilita cooperación con una imagen común y decisiones más rápidas (PPT_10 p.15).",
+   "related": [
+    "Tablero Kanban"
+   ]
+  },
+  {
+   "name": "Gestión de producto",
+   "aliases": [
+    "Product management"
+   ],
+   "topic": "U2.7",
+   "def": "Gestión enfocada en por qué creamos productos (satisfacer clientes, usuarios, dinero, cambiar el mundo) y su evolución, a diferencia de la gestión de proyectos (PPT_04 p.2; CLASE_05 §1).",
+   "related": [
+    "Evolución de los productos de software",
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "name": "Evolución de los productos de software",
+   "aliases": [
+    "Pirámide del producto"
+   ],
+   "topic": "U2.7",
+   "def": "De lo focalizado en tareas (funcional, confiable, usable) a lo focalizado en experiencias (conveniente, placentero, significativo) (PPT_04 p.4).",
+   "related": [
+    "Gestión de producto"
+   ]
+  },
+  {
+   "name": "MVP (Producto Mínimo Viable)",
+   "aliases": [
+    "Minimum Viable Product"
+   ],
+   "topic": "U2.7",
+   "def": "Versión de un nuevo producto creada con el menor esfuerzo para obtener la máxima cantidad de aprendizaje validado sobre clientes; más cercana a un prototipo que a un producto real (PPT_04 p.17-18, Ries).",
+   "related": [
+    "Lean Startup",
+    "Aprendizaje validado",
+    "MVF (Característica Mínima Viable)"
+   ]
+  },
+  {
+   "name": "MVF (Característica Mínima Viable)",
+   "aliases": [
+    "Minimum Viable Feature"
+   ],
+   "topic": "U2.7",
+   "def": "Versión mini del MVP: característica a pequeña escala construida rápido con recursos mínimos para probar utilidad y adopción en una población objetivo (PPT_04 p.13, 20).",
+   "related": [
+    "MVP (Producto Mínimo Viable)",
+    "MMF (Característica Mínima Comercializable)"
+   ]
+  },
+  {
+   "name": "MMF (Característica Mínima Comercializable)",
+   "aliases": [
+    "Minimum Marketable Feature"
+   ],
+   "topic": "U2.7",
+   "def": "Pieza más pequeña de funcionalidad que puede ser liberada y tiene valor para la organización y los usuarios; parte de un MMR o MMP (PPT_04 p.17).",
+   "related": [
+    "MMR (Release Mínimo Comercializable)"
+   ]
+  },
+  {
+   "name": "MMP (Producto Mínimo Comercializable)",
+   "aliases": [
+    "Minimum Marketable Product"
+   ],
+   "topic": "U2.7",
+   "def": "Primer release de un MMR dirigido a early adopters, focalizado en las características clave para ese grupo (MMP = MMR1) (PPT_04 p.17).",
+   "related": [
+    "MMR (Release Mínimo Comercializable)"
+   ]
+  },
+  {
+   "name": "MMR (Release Mínimo Comercializable)",
+   "aliases": [
+    "Minimum Marketable Release"
+   ],
+   "topic": "U2.7",
+   "def": "Release con el conjunto de características más pequeño posible; el incremento más pequeño que ofrece valor nuevo y satisface necesidades actuales (PPT_04 p.17).",
+   "related": [
+    "MMP (Producto Mínimo Comercializable)",
+    "MMF (Característica Mínima Comercializable)"
+   ]
+  },
+  {
+   "name": "Lean Startup",
+   "aliases": [
+    "Método Lean Startup"
+   ],
+   "topic": "U2.7",
+   "def": "Enfoque de Eric Ries para crear productos en condiciones de incertidumbre maximizando el aprendizaje validado mediante el ciclo Build-Experiment-Learn (PPT_04 p.18, 23-25).",
+   "related": [
+    "MVP (Producto Mínimo Viable)",
+    "Ciclo Construir-Experimentar-Aprender"
+   ]
+  },
+  {
+   "name": "Ciclo Construir-Experimentar-Aprender",
+   "aliases": [
+    "Build-Experiment-Learn",
+    "Build-Measure-Learn"
+   ],
+   "topic": "U2.7",
+   "def": "Bucle de feedback idea → construir (producto/MVP) → experimentar (datos) → aprender, para alinear el producto con necesidades reales (PPT_04 p.24-25, 31).",
+   "related": [
+    "Lean Startup"
+   ]
+  },
+  {
+   "name": "Aprendizaje validado",
+   "aliases": [
+    "Validated learning"
+   ],
+   "topic": "U2.7",
+   "def": "Aprendizaje obtenido observando el comportamiento real de los clientes con el producto (p.ej., si realmente lo compran), más confiable que preguntarles (PPT_04 p.18).",
+   "related": [
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "name": "Pivot",
+   "aliases": [
+    "Pivotar"
+   ],
+   "topic": "U2.7",
+   "def": "Cambio de dirección basado en lo aprendido: construir un nuevo MVP centrado en una nueva hipótesis cliente/problema/solución (PPT_04 p.8-9).",
+   "related": [
+    "Lean Startup"
+   ]
+  },
+  {
+   "name": "Supuestos de salto de fe",
+   "aliases": [
+    "Leap-of-faith assumptions"
+   ],
+   "topic": "U2.7",
+   "def": "Elementos más riesgosos del plan de una startup, de los que todo depende (PPT_04 p.34).",
+   "related": [
+    "Hipótesis de valor y de crecimiento"
+   ]
+  },
+  {
+   "name": "Hipótesis de valor y de crecimiento",
+   "aliases": [
+    "Value hypothesis",
+    "Growth hypothesis"
+   ],
+   "topic": "U2.7",
+   "def": "Valor: si el producto entrega valor una vez usado (métrica: retención); crecimiento: cómo nuevos clientes descubrirán el producto (métrica: tasa de referencia o NPS) (PPT_04 p.35).",
+   "related": [
+    "Supuestos de salto de fe"
+   ]
+  },
+  {
+   "name": "Audacia de cero",
+   "aliases": [
+    "Audacity of zero"
+   ],
+   "topic": "U2.7",
+   "def": "Es más fácil conseguir fondos con cero ingresos/clientes/tracción que con números pequeños, lo que incentiva a postergar el lanzamiento; se contrarresta experimentando con un MVP (PPT_04 p.32-33).",
+   "related": [
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "name": "Matriz de priorización del MVP",
+   "aliases": [
+    "Matriz importante/urgente"
+   ],
+   "topic": "U2.7",
+   "def": "Importante-urgente: incluir en el MVP; importante-no urgente: planear para beta; no importante-urgente: delegar/integraciones de terceros; no importante-no urgente: eliminar del roadmap (PPT_04 p.40).",
+   "related": [
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "name": "Lean UX",
+   "aliases": [
+    "Lean User Experience"
+   ],
+   "topic": "U2.7",
+   "def": "Práctica de diseño de experiencia basada en tres fundamentos: design thinking, desarrollo ágil y Lean Startup, centrada en hipótesis, colaboración y MVPs/experimentos (GOTH cap. 2, p.25-27).",
+   "related": [
+    "Design Thinking",
+    "Lean Startup",
+    "MVP (Producto Mínimo Viable)"
+   ]
+  },
+  {
+   "name": "Design Thinking",
+   "aliases": [
+    "Pensamiento de diseño"
+   ],
+   "topic": "U2.7",
+   "def": "Según Tim Brown (IDEO), innovación impulsada por la observación directa de lo que la gente quiere y necesita, combinando lo deseable, lo técnicamente factible y lo viable para el negocio; primer fundamento de Lean UX (GOTH p.25-26).",
+   "related": [
+    "Lean UX"
+   ]
+  }
+ ],
+ "questions": [],
+ "coverage_gaps": [
+  "Nexus: solo CLASE_08 (apunte). No hay filminas ni la Guía Nexus en U2.5 (PPT_07 no trata escalado).",
+  "LeSS, SAFe u otros frameworks de escalado: sin material en U1/U2.",
+  "Design Thinking: sin filminas ni apunte; solo mención como fundamento de Lean UX en LIB_Gothelf_Lean_UX p.25-26.",
+  "Lean UX: solo el libro de Gothelf; no hay filminas de cátedra ni apunte de clase.",
+  "Lean Startup: solo PPT_04 y CLASE_05 (no está el libro de Eric Ries).",
+  "Manifiesto Ágil: los slides de valores y 12 principios son imágenes sin texto (PPT_02 p.3-4, PPT_07 p.5-6); no hay documento del manifiesto. Texto de los 4 valores disponible en LIB_Gothelf p.26-27.",
+  "U1.2 criterios de elección de ciclo de vida y catálogo de modelos de proceso (cascada, espiral, prototipado, RUP, etc.): no hay filminas específicas; las filminas remiten a McConnell Rapid Development cap. 7 (no está en la carpeta). LIB_Cynefin sin texto.",
+  "U1.1 proyectos fallidos/exitosos: solo slides de porcentajes (PPT_00 p.10-11) y links a casos (p.8-9, imágenes); no hay reporte CHAOS.",
+  "U2.1 métricas: no hay libro específico de métricas tradicionales; solo filminas y apuntes."
+ ]
+}
