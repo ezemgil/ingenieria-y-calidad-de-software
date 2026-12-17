@@ -1,5 +1,5 @@
 # Bolilla 10006 — Procesos Definidos vs Procesos Empíricos
-Temas del programa: U1.2, U2.2 · Veces sorteada: 6 (Pl. L133 22/06/2026; Pl. L7 24/07/2024 sin relato; Pl. L30 05/02/2025; Pl. L42 05/03/2025; Pl. L110 ¿2026?; WA t8) · Repreguntada en: ~6 coloquios como subtema U1.2, compartido con 10005 (Pl. L9, L17, L36, L75; WA t9) (EXAMENES.md §2; aproximado). El código 10006 tiene confianza baja (1 registro, EXAMENES.md §5).
+Temas del programa: U1.2, U2.2 · Veces sorteada: 8 (Pl. L184 y L186 16/12/2026; Pl. L133 22/06/2026; Pl. L7 24/07/2024 sin relato; Pl. L30 05/02/2025; Pl. L42 05/03/2025; Pl. L110 ¿2026?; WA t8) · Repreguntada en: ~6 coloquios como subtema U1.2, compartido con 10005 (Pl. L9, L17, L36, L75; WA t9) (EXAMENES.md §2; aproximado). El código 10006 tiene confianza media (2 registros, EXAMENES.md §5).
 Programa oficial: U1.2 "Procesos de Desarrollo Empíricos vs. Definidos" (y "Ciclos de vida (Modelos de Proceso) y Procesos de Desarrollo de Software") · U2.2 "Manifiesto Ágil / Filosofía Lean" (base empírica de lo ágil).
 
 ## Guion de exposición (5-8 min)

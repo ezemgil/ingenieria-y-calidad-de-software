@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generado": "2026-12-17T11:15:55.722Z",
+  "generado": "2026-12-17T11:44:07.551Z",
   "fuente_temas": "00_Programa/Planificacion_ICS_2026.pdf (sección 10, Programa analítico)",
   "partes": [
    "anexo_apunte.json",
@@ -12550,6 +12550,256 @@
   {
    "id": "pregunta:309",
    "type": "pregunta",
+   "label": "Tema sorteado: Componentes de un proyecto de software; lo frenaron en la triple restricción. Nota: 6.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 180 (fila 02/12/2026) / 1"
+  },
+  {
+   "id": "pregunta:310",
+   "type": "pregunta",
+   "label": "Si se reduce el tiempo, cómo afecta a las otras restricciones (recortar alcance).",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 180 (fila 02/12/2026) / 2"
+  },
+  {
+   "id": "pregunta:311",
+   "type": "pregunta",
+   "label": "Gestión de riesgos del plan: todo, con ejemplos reales, y cómo priorizar con la misma exposición (principio de Pareto).",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 180 (fila 02/12/2026) / 3"
+  },
+  {
+   "id": "pregunta:312",
+   "type": "pregunta",
+   "label": "Métricas y control del plan; métricas ágiles; dominios de métricas con un ejemplo de cada uno.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 180 (fila 02/12/2026) / 4"
+  },
+  {
+   "id": "pregunta:313",
+   "type": "pregunta",
+   "label": "Testing ágil: diferencia con el tradicional, valores, principios y cuadrantes.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 180 (fila 02/12/2026) / 5"
+  },
+  {
+   "id": "pregunta:314",
+   "type": "pregunta",
+   "label": "Tema sorteado: Testing en ambientes ágiles, directo con preguntas: cuadrantes y diferencias con el testing tradicional.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 181 (fila 16/12/2026) / 1"
+  },
+  {
+   "id": "pregunta:315",
+   "type": "pregunta",
+   "label": "Prácticas continuas.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 181 (fila 16/12/2026) / 2"
+  },
+  {
+   "id": "pregunta:316",
+   "type": "pregunta",
+   "label": "Niveles de testing: ¿se mantienen en ágil?",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 181 (fila 16/12/2026) / 3"
+  },
+  {
+   "id": "pregunta:317",
+   "type": "pregunta",
+   "label": "Dominios de las métricas (producto, proyecto, proceso): objetivo y un ejemplo de cada uno.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 181 (fila 16/12/2026) / 4"
+  },
+  {
+   "id": "pregunta:318",
+   "type": "pregunta",
+   "label": "Tema sorteado: Planificación en ambientes ágiles; qué user story del MVP priorizamos.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 182 (fila 16/12/2026) / 1"
+  },
+  {
+   "id": "pregunta:319",
+   "type": "pregunta",
+   "label": "Qué es una user story.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 182 (fila 16/12/2026) / 2"
+  },
+  {
+   "id": "pregunta:320",
+   "type": "pregunta",
+   "label": "Qué es una estimación; diferencia entre estimación y métrica.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 182 (fila 16/12/2026) / 3"
+  },
+  {
+   "id": "pregunta:321",
+   "type": "pregunta",
+   "label": "Métricas tradicionales y métricas de Lean y Ágil.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 182 (fila 16/12/2026) / 4"
+  },
+  {
+   "id": "pregunta:322",
+   "type": "pregunta",
+   "label": "Tema sorteado: Procesos definidos y empíricos; lo dejaron desarrollar.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 184 (fila 16/12/2026) / 1"
+  },
+  {
+   "id": "pregunta:323",
+   "type": "pregunta",
+   "label": "Las tres prácticas continuas.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 184 (fila 16/12/2026) / 2"
+  },
+  {
+   "id": "pregunta:324",
+   "type": "pregunta",
+   "label": "Estimaciones: enfoque tradicional y ágil.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 184 (fila 16/12/2026) / 3"
+  },
+  {
+   "id": "pregunta:325",
+   "type": "pregunta",
+   "label": "Tema sorteado: Estimaciones de software (qué es, para qué se estima, riesgos, errores comunes, métodos). Nota: 10.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 185 (fila 16/12/2026) / 1"
+  },
+  {
+   "id": "pregunta:326",
+   "type": "pregunta",
+   "label": "Qué son las prácticas continuas, cuáles son los tres niveles y su relación con el testing.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 185 (fila 16/12/2026) / 2"
+  },
+  {
+   "id": "pregunta:327",
+   "type": "pregunta",
+   "label": "Con qué disciplina se relacionan las prácticas continuas, por qué SCM y qué es SCM.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 185 (fila 16/12/2026) / 3"
+  },
+  {
+   "id": "pregunta:328",
+   "type": "pregunta",
+   "label": "¿SCM se aplica igual en tradicional y en ágil?",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 185 (fila 16/12/2026) / 4"
+  },
+  {
+   "id": "pregunta:329",
+   "type": "pregunta",
+   "label": "Tema sorteado: Procesos definidos vs empíricos: proceso, proceso de software y pilares del empirismo.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 186 (fila 16/12/2026) / 1"
+  },
+  {
+   "id": "pregunta:330",
+   "type": "pregunta",
+   "label": "PUD y Scrum: cómo funciona la iteración en cada uno.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 186 (fila 16/12/2026) / 2"
+  },
+  {
+   "id": "pregunta:331",
+   "type": "pregunta",
+   "label": "Explicar cada ceremonia de Scrum.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 186 (fila 16/12/2026) / 3"
+  },
+  {
+   "id": "pregunta:332",
+   "type": "pregunta",
+   "label": "Auditorías: qué tipos conoce.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 186 (fila 16/12/2026) / 4"
+  },
+  {
+   "id": "pregunta:333",
+   "type": "pregunta",
+   "label": "Qué otra actividad se relaciona con las auditorías (SCM) y si son compatibles con ágil.",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "loc": "línea 186 (fila 16/12/2026) / 5"
+  },
+  {
+   "id": "pregunta:334",
+   "type": "pregunta",
    "label": "Como PO definir el MVP del Draft NBA: listar las US (frase verbal) y explicar/justificar el alcance (18 p). Alumno 18/18.",
    "exam": "P1",
    "year": "2024",
@@ -12558,7 +12808,7 @@
    "loc": "p. 1 / ítem 1 (a,b)"
   },
   {
-   "id": "pregunta:310",
+   "id": "pregunta:335",
    "type": "pregunta",
    "label": "Tarjeta completa de 1 US de \"Enviar oferta a jugador\" (frase verbal, descripción, criterios de aceptación, pruebas de usuario) con estimación en story points justificada por componente y relación con otras US (parte de 32 p). Alumno 31/32.",
    "exam": "P1",
@@ -12568,7 +12818,7 @@
    "loc": "p. 1 / ítem 2a"
   },
   {
-   "id": "pregunta:311",
+   "id": "pregunta:336",
    "type": "pregunta",
    "label": "Indicar la US canónica por su frase verbal y justificar la elección.",
    "exam": "P1",
@@ -12578,7 +12828,7 @@
    "loc": "p. 1 / ítem 2b"
   },
   {
-   "id": "pregunta:312",
+   "id": "pregunta:337",
    "type": "pregunta",
    "label": "¿Proceso empírico o definido para este proyecto? Diferencia entre una iteración en un proceso empírico y en uno definido dentro de un ciclo de vida iterativo e incremental (10 p). Alumno 5/10 \"Incompleto\".",
    "exam": "P1",
@@ -12588,7 +12838,7 @@
    "loc": "p. 1 / ítem 3a"
   },
   {
-   "id": "pregunta:313",
+   "id": "pregunta:338",
    "type": "pregunta",
    "label": "En gestión tradicional, cómo ajustar las variables de la triple restricción según lo planteado por el presidente de la NBA (10 p). Alumno 10/10.",
    "exam": "P1",
@@ -12598,7 +12848,7 @@
    "loc": "p. 1 / ítem 3b"
   },
   {
-   "id": "pregunta:314",
+   "id": "pregunta:339",
    "type": "pregunta",
    "label": "Diferencia entre ciclo de vida del proyecto y ciclo de vida del producto aplicada al dominio (10 p). Alumno 10/10.",
    "exam": "P1",
@@ -12608,7 +12858,7 @@
    "loc": "p. 1 / ítem 3c"
   },
   {
-   "id": "pregunta:315",
+   "id": "pregunta:340",
    "type": "pregunta",
    "label": "¿El MVP definido podría ser también el MMP? Justificar (10 p). Alumno respondió que sí: 0/10 (X).",
    "exam": "P1",
@@ -12618,7 +12868,7 @@
    "loc": "p. 1 / ítem 3d"
   },
   {
-   "id": "pregunta:316",
+   "id": "pregunta:341",
    "type": "pregunta",
    "label": "¿INVEST forma parte del criterio de Ready? Definir un criterio de Ready propio para el ejercicio (10 p). Alumno 10/10.",
    "exam": "P1",
@@ -12628,7 +12878,7 @@
    "loc": "p. 1 / ítem 3e"
   },
   {
-   "id": "pregunta:317",
+   "id": "pregunta:342",
    "type": "pregunta",
    "label": "Como PO definir el MVP de Venta Cambalache Solidario: US por frase verbal + alcance y justificación (18 p). Alumno 17/18.",
    "exam": "P1",
@@ -12638,7 +12888,7 @@
    "loc": "p. 1 / ítem 1 (a,b)"
   },
   {
-   "id": "pregunta:318",
+   "id": "pregunta:343",
    "type": "pregunta",
    "label": "Tarjeta completa de la US de generación de la rendición detallada de beneficiarios (frase, descripción, criterios, pruebas) con estimación en story points justificada (parte de 32 p). Alumno 31/32; observación \"otras fallas\" en las pruebas.",
    "exam": "P1",
@@ -12648,7 +12898,7 @@
    "loc": "p. 1 / ítem 2a"
   },
   {
-   "id": "pregunta:319",
+   "id": "pregunta:344",
    "type": "pregunta",
    "label": "Indicar la US canónica por frase verbal y justificar (alumno: \"Registrar grado\", 1 SP).",
    "exam": "P1",
@@ -12658,7 +12908,7 @@
    "loc": "p. 1 / ítem 2b"
   },
   {
-   "id": "pregunta:320",
+   "id": "pregunta:345",
    "type": "pregunta",
    "label": "Low-code y desarrolladores junior: afirmaciones coherentes con Fred Brooks (dificultades esenciales vs accidentales). Clave inferida A,B,D; alumno 2/5.",
    "exam": "P1",
@@ -12668,7 +12918,7 @@
    "loc": "p. 6 / MC 1"
   },
   {
-   "id": "pregunta:321",
+   "id": "pregunta:346",
    "type": "pregunta",
    "label": "Proyecto bancario con plazo adelantado, sin reducir alcance ni aumentar presupuesto: afirmaciones consistentes con la triple restricción. Clave inferida A,B,C; alumno 2/5.",
    "exam": "P1",
@@ -12678,7 +12928,7 @@
    "loc": "p. 6 / MC 2"
   },
   {
-   "id": "pregunta:322",
+   "id": "pregunta:347",
    "type": "pregunta",
    "label": "Cliente pide sprints más cortos: afirmaciones coherentes con la gestión del tiempo en ágil. Clave inferida A,C,D; alumno 1/5.",
    "exam": "P1",
@@ -12688,7 +12938,7 @@
    "loc": "p. 6 / MC 3"
   },
   {
-   "id": "pregunta:323",
+   "id": "pregunta:348",
    "type": "pregunta",
    "label": "Reducir la documentación formal de requerimientos: prácticas que lo justifican según los principios ágiles. Clave inferida B,D,E; alumno 5/5.",
    "exam": "P1",
@@ -12698,7 +12948,7 @@
    "loc": "p. 7 / MC 4"
   },
   {
-   "id": "pregunta:324",
+   "id": "pregunta:349",
    "type": "pregunta",
    "label": "Elementos que influyen directamente en la planificación de un release en Scrum. Clave inferida A,B,D; alumno 1/5.",
    "exam": "P1",
@@ -12708,7 +12958,7 @@
    "loc": "p. 7 / MC 5"
   },
   {
-   "id": "pregunta:325",
+   "id": "pregunta:350",
    "type": "pregunta",
    "label": "Afirmaciones verdaderas sobre estimaciones ágiles (story points relativos, Planning Poker, WSJF). Clave inferida A,C,E; alumno 2/5.",
    "exam": "P1",
@@ -12718,7 +12968,7 @@
    "loc": "p. 7 / MC 6"
   },
   {
-   "id": "pregunta:326",
+   "id": "pregunta:351",
    "type": "pregunta",
    "label": "Roles y responsabilidades en Scrum (SM no toma decisiones técnicas, desarrolladores deciden el cómo, PO define el qué). Clave inferida A,C,E; alumno 0/5 (marcó D, incorrecta).",
    "exam": "P1",
@@ -12728,7 +12978,7 @@
    "loc": "p. 7 / MC 7"
   },
   {
-   "id": "pregunta:327",
+   "id": "pregunta:352",
    "type": "pregunta",
    "label": "Planificación tradicional con presión para acortar plazos: buenas prácticas (contingencia, documentar supuestos, estimaciones realistas). Clave inferida A,B,D; alumno 2/5.",
    "exam": "P1",
@@ -12738,7 +12988,7 @@
    "loc": "p. 8 / MC 8"
   },
   {
-   "id": "pregunta:328",
+   "id": "pregunta:353",
    "type": "pregunta",
    "label": "Cambio de alcance en un proyecto tradicional: buenas prácticas (evaluar impacto, gestión de cambios, renegociar cronograma). Clave inferida A,C,E; alumno 0/5 (marcó B, incorrecta).",
    "exam": "P1",
@@ -12748,7 +12998,7 @@
    "loc": "p. 8 / MC 9"
   },
   {
-   "id": "pregunta:329",
+   "id": "pregunta:354",
    "type": "pregunta",
    "label": "Auditoría de configuración funcional que detecta ICs sin trazabilidad: buenas prácticas de auditoría SCM. Clave inferida B,D,E; alumno 5/5.",
    "exam": "P1",
@@ -12758,7 +13008,7 @@
    "loc": "p. 8 / MC 10"
   },
   {
-   "id": "pregunta:330",
+   "id": "pregunta:355",
    "type": "pregunta",
    "label": "Características esenciales del software según Brooks (\"No existen balas de plata\").",
    "exam": "RECUP",
@@ -12768,7 +13018,7 @@
    "loc": "p. 1 / pregunta 1"
   },
   {
-   "id": "pregunta:331",
+   "id": "pregunta:356",
    "type": "pregunta",
    "label": "Las tres partes de una user story (Card, Conversation, Confirmation). El alumno encerró la C.",
    "exam": "RECUP",
@@ -12778,7 +13028,7 @@
    "loc": "p. 1 / pregunta 2"
   },
   {
-   "id": "pregunta:332",
+   "id": "pregunta:357",
    "type": "pregunta",
    "label": "Aspecto que distingue a la ingeniería de software de otras ingenierías (intangibilidad del producto).",
    "exam": "RECUP",
@@ -12788,7 +13038,7 @@
    "loc": "p. 1 / pregunta 3"
   },
   {
-   "id": "pregunta:333",
+   "id": "pregunta:358",
    "type": "pregunta",
    "label": "Qué variables del proyecto se asumen fijas/variables en el enfoque ágil.",
    "exam": "RECUP",
@@ -12798,7 +13048,7 @@
    "loc": "p. 1 / pregunta 4"
   },
   {
-   "id": "pregunta:334",
+   "id": "pregunta:359",
    "type": "pregunta",
    "label": "Qué debe cumplirse para hablar de un \"proyecto\" (temporal, resultados únicos, orientado a objetivos, elaboración gradual).",
    "exam": "RECUP",
@@ -12808,7 +13058,7 @@
    "loc": "p. 1 / pregunta 5"
   },
   {
-   "id": "pregunta:335",
+   "id": "pregunta:360",
    "type": "pregunta",
    "label": "Qué son las user stories (necesidad, especificación, ítem de planificación, token para una conversación, mecanismo para diferir una conversación).",
    "exam": "RECUP",
@@ -12818,7 +13068,7 @@
    "loc": "p. 1 / pregunta 6"
   },
   {
-   "id": "pregunta:336",
+   "id": "pregunta:361",
    "type": "pregunta",
    "label": "Concepto definido como especificación/producto revisado formalmente que sirve de base y sólo cambia por procedimiento formal.",
    "exam": "RECUP",
@@ -12828,7 +13078,7 @@
    "loc": "p. 1 / pregunta 7"
   },
   {
-   "id": "pregunta:337",
+   "id": "pregunta:362",
    "type": "pregunta",
    "label": "Pregunta no relevante para una daily meeting.",
    "exam": "RECUP",
@@ -12838,7 +13088,7 @@
    "loc": "p. 1 / pregunta 8"
   },
   {
-   "id": "pregunta:338",
+   "id": "pregunta:363",
    "type": "pregunta",
    "label": "V/F: el criterio de Done es un checklist exhaustivo que asegura que sólo lo completamente hecho se entrega, en funcionalidad y calidad.",
    "exam": "RECUP",
@@ -12848,7 +13098,7 @@
    "loc": "p. 1 / pregunta 9"
   },
   {
-   "id": "pregunta:339",
+   "id": "pregunta:364",
    "type": "pregunta",
    "label": "Por qué Brooks separa las dificultades en dos categorías (esenciales/accidentales).",
    "exam": "RECUP",
@@ -12858,7 +13108,7 @@
    "loc": "p. 2 / pregunta 10"
   },
   {
-   "id": "pregunta:340",
+   "id": "pregunta:365",
    "type": "pregunta",
    "label": "Síntoma de problema de la US \"Como responsable de Carrera quiero definir un plan de carrera rápidamente\" (no negociable / no testeable).",
    "exam": "RECUP",
@@ -12868,7 +13118,7 @@
    "loc": "p. 2 / pregunta 11"
   },
   {
-   "id": "pregunta:341",
+   "id": "pregunta:366",
    "type": "pregunta",
    "label": "Afirmaciones correctas sobre métodos ágiles (no implementar más de lo acordado, cambios durante la iteración, excelencia técnica, proceso definido por el equipo).",
    "exam": "RECUP",
@@ -12878,7 +13128,7 @@
    "loc": "p. 2 / pregunta 12"
   },
   {
-   "id": "pregunta:342",
+   "id": "pregunta:367",
    "type": "pregunta",
    "label": "Cómo se reconoce un ítem de configuración.",
    "exam": "RECUP",
@@ -12888,7 +13138,7 @@
    "loc": "p. 2 / pregunta 13"
   },
   {
-   "id": "pregunta:343",
+   "id": "pregunta:368",
    "type": "pregunta",
    "label": "Concepto asociado a mantener la integridad, compartir información con control de accesos e historia de cada IC (repositorio).",
    "exam": "RECUP",
@@ -12898,7 +13148,7 @@
    "loc": "p. 2 / pregunta 14"
   },
   {
-   "id": "pregunta:344",
+   "id": "pregunta:369",
    "type": "pregunta",
    "label": "Cómo debe el PO descomponer temas de alto nivel del Product Backlog en user stories.",
    "exam": "RECUP",
@@ -12908,7 +13158,7 @@
    "loc": "p. 2 / pregunta 15"
   },
   {
-   "id": "pregunta:345",
+   "id": "pregunta:370",
    "type": "pregunta",
    "label": "Pregunta abierta: justificar por qué es cierta la frase \"No existe una relación lineal de Story Points a Horas\".",
    "exam": "RECUP",
@@ -12918,7 +13168,7 @@
    "loc": "p. 2 (dorso, por transparencia) / pregunta 16"
   },
   {
-   "id": "pregunta:346",
+   "id": "pregunta:371",
    "type": "pregunta",
    "label": "Juan, Scrum Master, en una Daily donde el equipo discute a fondo y se culpa entre sí: ¿qué debería hacer?",
    "exam": "SIN_IDENTIFICAR",
@@ -12928,7 +13178,7 @@
    "loc": "foto / inciso a"
   },
   {
-   "id": "pregunta:347",
+   "id": "pregunta:372",
    "type": "pregunta",
    "label": "Sprint Review en la que el build oficial no está disponible y el equipo ofrece una demo en el ambiente de desarrollo: ¿qué debería hacer el PO?",
    "exam": "SIN_IDENTIFICAR",
@@ -12938,7 +13188,7 @@
    "loc": "foto / inciso b"
   },
   {
-   "id": "pregunta:348",
+   "id": "pregunta:373",
    "type": "pregunta",
    "label": "\"El error es bloqueante\": ¿qué significa? ¿qué se puede hacer para solucionarlo?",
    "exam": "SIN_IDENTIFICAR",
@@ -12948,7 +13198,7 @@
    "loc": "foto / inciso c"
   },
   {
-   "id": "pregunta:349",
+   "id": "pregunta:374",
    "type": "pregunta",
    "label": "Tiempo máximo aconsejable para una reunión de Inspección al revisar casos de prueba; justificar.",
    "exam": "SIN_IDENTIFICAR",
@@ -12958,7 +13208,7 @@
    "loc": "foto / inciso d"
   },
   {
-   "id": "pregunta:350",
+   "id": "pregunta:375",
    "type": "pregunta",
    "label": "Según CMMI, características de las organizaciones inmaduras.",
    "exam": "SIN_IDENTIFICAR",
@@ -12968,7 +13218,7 @@
    "loc": "foto / inciso e"
   },
   {
-   "id": "pregunta:351",
+   "id": "pregunta:376",
    "type": "pregunta",
    "label": "¿Cuál es la relación existente entre PROCESO DE DESARROLLO y CICLO DE VIDA? Explique con un ejemplo que aplique al dominio descripto (F1 Multiviewer Pro). (10 puntos)",
    "exam": "P1",
@@ -12978,7 +13228,7 @@
    "loc": "p. 1 / pregunta 1"
   },
   {
-   "id": "pregunta:352",
+   "id": "pregunta:377",
    "type": "pregunta",
    "label": "Elabore un ejemplo de Spike que aplique en el dominio descripto. Justifique su respuesta. (10 puntos)",
    "exam": "P1",
@@ -12988,7 +13238,7 @@
    "loc": "p. 1 / pregunta 2"
   },
   {
-   "id": "pregunta:353",
+   "id": "pregunta:378",
    "type": "pregunta",
    "label": "Respecto de las estimaciones: ¿qué aspectos del proyecto y del producto se estimarán, con qué unidad de medida, quién o quiénes serán los responsables de realizar esas estimaciones y en qué momento del proyecto se harán? (15 puntos)",
    "exam": "P1",
@@ -12998,7 +13248,7 @@
    "loc": "p. 1 / pregunta 3"
   },
   {
-   "id": "pregunta:354",
+   "id": "pregunta:379",
    "type": "pregunta",
    "label": "El MVP definido, ¿podría ser también el MMP? Justifique su respuesta. (15 puntos)",
    "exam": "P1",
@@ -13008,7 +13258,7 @@
    "loc": "p. 1 / pregunta 4"
   },
   {
-   "id": "pregunta:355",
+   "id": "pregunta:380",
    "type": "pregunta",
    "label": "Caso F1 Multiviewer Pro (Tema A). Como Product Owner, defina el MVP: a) identifique las User Stories del MVP solo por su frase verbal; b) explique el alcance y justifique la inclusión de cada una. (18 puntos; el alumno obtuvo 18)",
    "exam": "P1",
@@ -13018,7 +13268,7 @@
    "loc": "p. 1 / ejercicio 1 (a y b)"
   },
   {
-   "id": "pregunta:356",
+   "id": "pregunta:381",
    "type": "pregunta",
    "label": "Como Product Owner, escriba la tarjeta completa de 2 User Stories (frase verbal, descripción, criterios de aceptación y pruebas de usuario) para 'Ver información básica de la carrera' y 'Simular cambios de configuración', con su estimación en story points, justificando complejidad, esfuerzo e incertidumbre y la relación con otras US. (Forma parte del ítem 2, 32 pts; el alumno obtuvo 22 en el ítem 2)",
    "exam": "P1",
@@ -13028,7 +13278,7 @@
    "loc": "p. 1 / ejercicio 2a"
   },
   {
-   "id": "pregunta:357",
+   "id": "pregunta:382",
    "type": "pregunta",
    "label": "Indique la User Story elegida como canónica (solo la frase verbal) y justifique su elección. (Forma parte del ítem 2, 32 pts)",
    "exam": "P1",
@@ -13038,7 +13288,7 @@
    "loc": "p. 1 / ejercicio 2b"
   },
   {
-   "id": "pregunta:358",
+   "id": "pregunta:383",
    "type": "pregunta",
    "label": "Caso F1 Multiviewer Pro (Tema B). Como Product Owner, defina el MVP: a) identifique las User Stories del MVP solo por su frase verbal; b) explique el alcance y justifique la inclusión de cada una. (18 puntos; el alumno obtuvo 13)",
    "exam": "P1",
@@ -13048,7 +13298,7 @@
    "loc": "p. 1 / ejercicio 1 (a y b)"
   },
   {
-   "id": "pregunta:359",
+   "id": "pregunta:384",
    "type": "pregunta",
    "label": "Como Product Owner, escriba la tarjeta completa de 2 User Stories (frase verbal, descripción, criterios de aceptación y pruebas de usuario) para 'Ver información avanzada de la carrera' y 'Consultar informe de carrera finalizada', con su estimación en story points, justificando complejidad, esfuerzo e incertidumbre y la relación con otras US. (Forma parte del ítem 2, 32 pts; el alumno obtuvo 24 en el ítem 2)",
    "exam": "P1",
@@ -13058,7 +13308,7 @@
    "loc": "p. 1 / ejercicio 2a"
   },
   {
-   "id": "pregunta:360",
+   "id": "pregunta:385",
    "type": "pregunta",
    "label": "Indique la User Story elegida como canónica (solo la frase verbal) y justifique su elección. (Forma parte del ítem 2, 32 pts)",
    "exam": "P1",
@@ -13068,7 +13318,7 @@
    "loc": "p. 1 / ejercicio 2b"
   },
   {
-   "id": "pregunta:361",
+   "id": "pregunta:386",
    "type": "pregunta",
    "label": "Las cosas que distinguen a la ingeniería de software de otras disciplinas de la ingeniería son: (A no se puede planificar, B fácil de construir, C no hace falta seguimiento, D el producto es intangible). Respuesta D, correcta.",
    "exam": "P1",
@@ -13078,7 +13328,7 @@
    "loc": "foto 23.23.15 / pregunta 1"
   },
   {
-   "id": "pregunta:362",
+   "id": "pregunta:387",
    "type": "pregunta",
    "label": "Las estimaciones de software según el enfoque tradicional: (A no deberían hacerse con incertidumbre, B no se benefician de experiencias pasadas, C pueden usar diversas técnicas y herramientas, D B y C). Respuesta C, correcta.",
    "exam": "P1",
@@ -13088,7 +13338,7 @@
    "loc": "foto 23.23.15 / pregunta 2"
   },
   {
-   "id": "pregunta:363",
+   "id": "pregunta:388",
    "type": "pregunta",
    "label": "Brooks en 'No existen balas de plata' define como características esenciales del software: Respuesta A (Complejidad, Adaptabilidad, Modificabilidad, Invisibilidad), correcta.",
    "exam": "P1",
@@ -13098,7 +13348,7 @@
    "loc": "foto 23.23.15 / pregunta 3"
   },
   {
-   "id": "pregunta:364",
+   "id": "pregunta:389",
    "type": "pregunta",
    "label": "La relación entre PROCESO DE DESARROLLO y CICLO DE VIDA es: Respuesta B (un ciclo de vida es una representación de un proceso), correcta.",
    "exam": "P1",
@@ -13108,7 +13358,7 @@
    "loc": "foto 23.23.15 / pregunta 4"
   },
   {
-   "id": "pregunta:365",
+   "id": "pregunta:390",
    "type": "pregunta",
    "label": "Según el Manifiesto Ágil la satisfacción del cliente se logra con: Respuesta A (releases tempranos y manejo de las expectativas del cliente), correcta.",
    "exam": "P1",
@@ -13118,7 +13368,7 @@
    "loc": "foto 23.23.15 / pregunta 5"
   },
   {
-   "id": "pregunta:366",
+   "id": "pregunta:391",
    "type": "pregunta",
    "label": "El plan de administración de configuración de software: (A no se audita, B no evoluciona, C es un ítem de configuración, D todas). Respuesta C, correcta.",
    "exam": "P1",
@@ -13128,7 +13378,7 @@
    "loc": "foto 23.23.15 / pregunta 6"
   },
   {
-   "id": "pregunta:367",
+   "id": "pregunta:392",
    "type": "pregunta",
    "label": "Los reportes de estado: (A detallan cambios a las líneas base, B son componente de la SCM, C pueden automatizarse, D todas). Respuesta D, correcta.",
    "exam": "P1",
@@ -13138,7 +13388,7 @@
    "loc": "foto 23.23.15 / pregunta 7"
   },
   {
-   "id": "pregunta:368",
+   "id": "pregunta:393",
    "type": "pregunta",
    "label": "Una solicitud de cambio: (A debe analizarse para determinar el cambio, B debe aprobarla el líder técnico, C requiere tratamiento por la CCB, D A y C). Respuesta D, correcta.",
    "exam": "P1",
@@ -13148,7 +13398,7 @@
    "loc": "foto 23.23.15 / pregunta 8"
   },
   {
-   "id": "pregunta:369",
+   "id": "pregunta:394",
    "type": "pregunta",
    "label": "¿Cuál de las siguientes preguntas no es relevante para una daily meeting? Respuesta B ('¿Serás capaz de terminar tu trabajo en tiempo?'), correcta.",
    "exam": "P1",
@@ -13158,7 +13408,7 @@
    "loc": "foto 23.23.15 / pregunta 9"
   },
   {
-   "id": "pregunta:370",
+   "id": "pregunta:395",
    "type": "pregunta",
    "label": "Un sprint se puede cancelar bajo determinadas condiciones; ¿de quién es la decisión? Respuesta B (el Product Owner), correcta.",
    "exam": "P1",
@@ -13168,7 +13418,7 @@
    "loc": "foto 23.23.15 / pregunta 10"
   },
   {
-   "id": "pregunta:371",
+   "id": "pregunta:396",
    "type": "pregunta",
    "label": "En la Sprint Review el equipo no tiene el incremento por un problema de build y muestra una demo en sus equipos: ¿qué debería hacer el PO? (A mirar las características pero no aceptarlas, B detener la reunión y marcar todo como no completo, C pedir otra reunión al SM, D A y C). El alumno puso A y la cambió por D; sin tilde.",
    "exam": "P1",
@@ -13178,7 +13428,7 @@
    "loc": "foto 23.23.15 (1) / pregunta 11"
   },
   {
-   "id": "pregunta:372",
+   "id": "pregunta:397",
    "type": "pregunta",
    "label": "Las user stories son: (A especificaciones de requerimientos ágiles, B unidad de estimación del poker planning, C divisibles en US más pequeñas, D A y C). Respuesta C, correcta.",
    "exam": "P1",
@@ -13188,7 +13438,7 @@
    "loc": "foto 23.23.15 (1) / pregunta 12"
   },
   {
-   "id": "pregunta:373",
+   "id": "pregunta:398",
    "type": "pregunta",
    "label": "¿En qué tipo de control de proceso se basa Scrum? (A empírico, B definido, C iterativo, D A y C). El alumno puso C y la cambió por A; sin tilde.",
    "exam": "P1",
@@ -13198,7 +13448,7 @@
    "loc": "foto 23.23.15 (1) / pregunta 13"
   },
   {
-   "id": "pregunta:374",
+   "id": "pregunta:399",
    "type": "pregunta",
    "label": "¿En qué casos se puede extender la duración de un sprint ya iniciado? Respuesta D (nunca), correcta.",
    "exam": "P1",
@@ -13208,7 +13458,7 @@
    "loc": "foto 23.23.15 (1) / pregunta 14"
   },
   {
-   "id": "pregunta:375",
+   "id": "pregunta:400",
    "type": "pregunta",
    "label": "El Product Backlog contiene temas de alto nivel; ¿qué debe hacer el PO para descomponerlos en user stories? Respuesta A (comenzar por los temas de la parte superior del Product Backlog), correcta.",
    "exam": "P1",
@@ -13218,7 +13468,7 @@
    "loc": "foto 23.23.15 (1) / pregunta 15"
   },
   {
-   "id": "pregunta:376",
+   "id": "pregunta:401",
    "type": "pregunta",
    "label": "Pregunta abierta a desarrollar (22 pts). El enunciado no está fotografiado; el alumno obtuvo 20.",
    "exam": "P1",
@@ -13228,7 +13478,7 @@
    "loc": "Hoja 4 de 4 (no fotografiada) / pregunta 16"
   },
   {
-   "id": "pregunta:377",
+   "id": "pregunta:402",
    "type": "pregunta",
    "label": "Dominio Reconocimientos y Recompensas para Empleados. Como PO defina el MVP (25 pts): a) conjunto de US del MVP solo con frase verbal (15); b) explique el alcance, justifique la inclusión y lo no contemplado (10). Tema B igual.",
    "exam": "P1",
@@ -13238,7 +13488,7 @@
    "loc": "foto 23.23.15 (2) / práctico Tema A punto 1a-1b"
   },
   {
-   "id": "pregunta:378",
+   "id": "pregunta:403",
    "type": "pregunta",
    "label": "Como PO indique la US canónica (frase verbal), asígnele story points y justifique la elección (5 pts). Tema B igual.",
    "exam": "P1",
@@ -13248,7 +13498,7 @@
    "loc": "foto 23.23.15 (2) / práctico Tema A punto 2a"
   },
   {
-   "id": "pregunta:379",
+   "id": "pregunta:404",
    "type": "pregunta",
    "label": "Tarjeta completa de 1 US vinculada al requerimiento 'registrar premio' (frase verbal, descripción, criterios de aceptación, pruebas de usuario) con estimación en puntos de historia, justificando cada componente (30 pts).",
    "exam": "P1",
@@ -13258,7 +13508,7 @@
    "loc": "foto 23.23.15 (2) / práctico Tema A punto 2b"
   },
   {
-   "id": "pregunta:380",
+   "id": "pregunta:405",
    "type": "pregunta",
    "label": "Tema B: tarjeta completa de 1 US vinculada al requerimiento 'dar reconocimiento a un compañero', con criterios, pruebas y estimación en story points justificada (30 pts).",
    "exam": "P1",
@@ -13268,7 +13518,7 @@
    "loc": "foto 23.23.16 (2) / práctico Tema B punto 2b"
   },
   {
-   "id": "pregunta:381",
+   "id": "pregunta:406",
    "type": "pregunta",
    "label": "Proyecto Música OnLine gestionado con proceso definido (gestión tradicional): describir el ciclo de vida que utilizará, justificando (10 pts).",
    "exam": "P1",
@@ -13278,7 +13528,7 @@
    "loc": "foto 1.59.04 PM / teórico pregunta 1"
   },
   {
-   "id": "pregunta:382",
+   "id": "pregunta:407",
    "type": "pregunta",
    "label": "Según el ciclo de vida elegido: plan de entregas, negociación de desviaciones y tratamiento de los pedidos de cambio de requerimientos (puede referenciar la triple restricción) (15 pts).",
    "exam": "P1",
@@ -13288,7 +13538,7 @@
    "loc": "foto 1.59.04 PM / teórico pregunta 2"
   },
   {
-   "id": "pregunta:383",
+   "id": "pregunta:408",
    "type": "pregunta",
    "label": "Estimaciones en gestión tradicional: qué aspectos del proyecto y del producto se estiman, con qué unidad, quién estima y en qué momento (15 pts).",
    "exam": "P1",
@@ -13298,7 +13548,7 @@
    "loc": "foto 1.59.04 PM / teórico pregunta 3"
   },
   {
-   "id": "pregunta:384",
+   "id": "pregunta:409",
    "type": "pregunta",
    "label": "Identifique al menos 3 ítems de configuración del proyecto con su esquema de nombrado (10 pts).",
    "exam": "P1",
@@ -13308,7 +13558,7 @@
    "loc": "foto 1.59.04 PM / teórico pregunta 4"
   },
   {
-   "id": "pregunta:385",
+   "id": "pregunta:410",
    "type": "pregunta",
    "label": "Música Online Tema B: como PO defina el MVP (18 pts): a) US del MVP solo con frase verbal; b) alcance y justificación, incluyendo objetivo, alcance no contemplado, criterio e hipótesis a probar y listado de US.",
    "exam": "P1",
@@ -13318,7 +13568,7 @@
    "loc": "foto 1.59.05 PM (2) / práctico punto 1"
   },
   {
-   "id": "pregunta:386",
+   "id": "pregunta:411",
    "type": "pregunta",
    "label": "Tarjeta completa de 1 US vinculada a 'Creación de una lista de reproducción' (frase verbal, descripción, criterios de aceptación, pruebas de usuario), con estimación en story points justificando cada componente y su relación con otras US.",
    "exam": "P1",
@@ -13328,7 +13578,7 @@
    "loc": "foto 1.59.05 PM (2) / práctico punto 2a"
   },
   {
-   "id": "pregunta:387",
+   "id": "pregunta:412",
    "type": "pregunta",
    "label": "Indique la US elegida como canónica solo con su frase verbal y justifique la elección.",
    "exam": "P1",
@@ -13338,7 +13588,7 @@
    "loc": "foto 1.59.05 PM (2) / práctico punto 2b"
   },
   {
-   "id": "pregunta:388",
+   "id": "pregunta:413",
    "type": "pregunta",
    "label": "Proyecto Música OnLine gestionado con proceso empírico (gestión ágil): describir el ciclo de vida que utilizará, justificando (10 pts).",
    "exam": "P1",
@@ -13348,7 +13598,7 @@
    "loc": "foto 2.00.46 PM / teórico pregunta 1"
   },
   {
-   "id": "pregunta:389",
+   "id": "pregunta:414",
    "type": "pregunta",
    "label": "En gestión ágil: plan de entregas, cómo se abordan las desviaciones y cómo se tratan los pedidos de cambio de requerimientos (puede referenciar la triple restricción) (15 pts).",
    "exam": "P1",
@@ -13358,7 +13608,7 @@
    "loc": "foto 2.00.46 PM / teórico pregunta 2"
   },
   {
-   "id": "pregunta:390",
+   "id": "pregunta:415",
    "type": "pregunta",
    "label": "Estimaciones en gestión ágil: qué se estima, con qué unidad, quién estima y en qué momento (15 pts).",
    "exam": "P1",
@@ -13368,7 +13618,7 @@
    "loc": "foto 2.00.46 PM / teórico pregunta 3"
   },
   {
-   "id": "pregunta:391",
+   "id": "pregunta:416",
    "type": "pregunta",
    "label": "Defina la estructura del repositorio que se utilizará e identifique al menos 3 ítems de configuración del proyecto (10 pts).",
    "exam": "P1",
@@ -13378,7 +13628,7 @@
    "loc": "foto 2.00.46 PM / teórico pregunta 4"
   },
   {
-   "id": "pregunta:392",
+   "id": "pregunta:417",
    "type": "pregunta",
    "label": "Música Online Tema A: como PO defina el MVP (18 pts): a) US del MVP solo con frase verbal; b) alcance y justificación, incluyendo objetivo, alcance no contemplado, criterio e hipótesis a probar y listado de US.",
    "exam": "P1",
@@ -13388,7 +13638,7 @@
    "loc": "foto 2.00.57 PM / práctico punto 1"
   },
   {
-   "id": "pregunta:393",
+   "id": "pregunta:418",
    "type": "pregunta",
    "label": "Tarjeta completa de 1 US vinculada a 'Reproducción de publicidad' (frase verbal, descripción, criterios de aceptación, pruebas de usuario), con estimación en story points justificando cada componente y su relación con otras US.",
    "exam": "P1",
@@ -13398,7 +13648,7 @@
    "loc": "foto 2.00.57 PM / práctico punto 2a"
   },
   {
-   "id": "pregunta:394",
+   "id": "pregunta:419",
    "type": "pregunta",
    "label": "Indique la US elegida como canónica solo con su frase verbal y justifique la elección. (El alumno eligió 'Guardar lista de reproducción'; el docente marcó 'No es una US que podría ser canónica'.)",
    "exam": "P1",
@@ -13408,7 +13658,7 @@
    "loc": "foto 2.00.57 PM / práctico punto 2b"
   },
   {
-   "id": "pregunta:395",
+   "id": "pregunta:420",
    "type": "pregunta",
    "label": "Startup con plataforma low-code para juniors: ¿qué afirmaciones son coherentes con Fred Brooks? (dificultades accidentales vs esenciales; herramientas mejoran productividad pero no eliminan las esenciales)",
    "exam": "P1",
@@ -13418,7 +13668,7 @@
    "loc": "teórico / pregunta 1"
   },
   {
-   "id": "pregunta:396",
+   "id": "pregunta:421",
    "type": "pregunta",
    "label": "Proyecto bancario que debe entregarse antes sin reducir alcance ni aumentar presupuesto: ¿qué afirmaciones son consistentes con la triple restricción?",
    "exam": "P1",
@@ -13428,7 +13678,7 @@
    "loc": "teórico / pregunta 2"
   },
   {
-   "id": "pregunta:397",
+   "id": "pregunta:422",
    "type": "pregunta",
    "label": "Cliente pide reducir sprints de dos semanas para acelerar la entrega: ¿qué afirmaciones son coherentes con la gestión del tiempo en proyectos ágiles?",
    "exam": "P1",
@@ -13438,7 +13688,7 @@
    "loc": "teórico / pregunta 3"
   },
   {
-   "id": "pregunta:398",
+   "id": "pregunta:423",
    "type": "pregunta",
    "label": "El equipo ágil reduce la documentación formal de requerimientos: ¿qué prácticas lo justifican según los principios ágiles? (comunicación directa, product backlog vivo, documentación mínima viable)",
    "exam": "P1",
@@ -13448,7 +13698,7 @@
    "loc": "teórico / pregunta 4"
   },
   {
-   "id": "pregunta:399",
+   "id": "pregunta:424",
    "type": "pregunta",
    "label": "En Scrum, ¿qué elementos influyen directamente en la planificación de un release? (velocidad, Definition of Done, capacidad, bugs, duración del sprint)",
    "exam": "P1",
@@ -13458,7 +13708,7 @@
    "loc": "teórico / pregunta 5"
   },
   {
-   "id": "pregunta:400",
+   "id": "pregunta:425",
    "type": "pregunta",
    "label": "Estimaciones ágiles: ¿cuáles afirmaciones son verdaderas? (puntos de historia relativos, horas/días, Planning Poker, precisión, WSJF)",
    "exam": "P1",
@@ -13468,7 +13718,7 @@
    "loc": "teórico / pregunta 6"
   },
   {
-   "id": "pregunta:401",
+   "id": "pregunta:426",
    "type": "pregunta",
    "label": "En una Sprint Review se cuestiona que el Scrum Master no intervino en decisiones técnicas y el PO propone reorganizar el equipo: ¿qué afirmaciones reflejan correctamente los roles de Scrum?",
    "exam": "P1",
@@ -13478,7 +13728,7 @@
    "loc": "teórico / pregunta 7"
   },
   {
-   "id": "pregunta:402",
+   "id": "pregunta:427",
    "type": "pregunta",
    "label": "Cronograma detallado en gestión tradicional con presión de stakeholders para acortar plazos: ¿qué acciones son buenas prácticas? (contingencia, supuestos documentados, estimaciones realistas)",
    "exam": "P1",
@@ -13488,7 +13738,7 @@
    "loc": "teórico / pregunta 8"
   },
   {
-   "id": "pregunta:403",
+   "id": "pregunta:428",
    "type": "pregunta",
    "label": "Pedido de cambio de alcance en un proyecto tradicional con un cliente que no acepta mover el cronograma: ¿qué acciones son buenas prácticas? (evaluar impacto, proceso de gestión de cambios, negociar cronograma)",
    "exam": "P1",
@@ -13498,7 +13748,7 @@
    "loc": "teórico / pregunta 9"
   },
   {
-   "id": "pregunta:404",
+   "id": "pregunta:429",
    "type": "pregunta",
    "label": "Auditoría de configuración funcional que detecta ítems de configuración sin trazabilidad con los requisitos: ¿qué acciones son buenas prácticas de auditoría de SCM?",
    "exam": "P1",
@@ -13508,7 +13758,7 @@
    "loc": "teórico / pregunta 10"
   },
   {
-   "id": "pregunta:405",
+   "id": "pregunta:430",
    "type": "pregunta",
    "label": "Venta Cambalache Solidario: como PO, defina el MVP: (a) US del MVP solo con su frase verbal; (b) explique el alcance y justifique la inclusión. (18 pts)",
    "exam": "P1",
@@ -13518,7 +13768,7 @@
    "loc": "práctico / consigna 1 (a-b)"
   },
   {
-   "id": "pregunta:406",
+   "id": "pregunta:431",
    "type": "pregunta",
    "label": "Como PO, identifique 1 US con tarjeta completa (frase verbal, descripción, criterios de aceptación, pruebas de usuario) para 'publicación de producto en venta', con estimación en puntos de historia justificando cada componente y su relación con otras US. (parte de 32 pts)",
    "exam": "P1",
@@ -13528,7 +13778,7 @@
    "loc": "práctico / consigna 2a"
   },
   {
-   "id": "pregunta:407",
+   "id": "pregunta:432",
    "type": "pregunta",
    "label": "Indique la US elegida como canónica solo mediante su frase verbal y justifique la elección. (parte de 32 pts)",
    "exam": "P1",
@@ -13538,7 +13788,7 @@
    "loc": "práctico / consigna 2b"
   },
   {
-   "id": "pregunta:408",
+   "id": "pregunta:433",
    "type": "pregunta",
    "label": "Re-circulá tus prendas: identifique TODAS las clases de equivalencia necesarias para probar la US 'Seleccionar prenda para publicar' (tarjeta provista con criterios de aceptación y pruebas de usuario), usando el cuadro de la cátedra. (40 pts)",
    "exam": "P2",
@@ -13548,7 +13798,7 @@
    "loc": "p. 3 / consigna 1"
   },
   {
-   "id": "pregunta:409",
+   "id": "pregunta:434",
    "type": "pregunta",
    "label": "Defina 1 caso de prueba para el escenario 'Selección de prendas exitoso con algunas prendas seleccionadas para vender y otras no'. (30 pts)",
    "exam": "P2",
@@ -13558,7 +13808,7 @@
    "loc": "p. 4 / consigna 2"
   },
   {
-   "id": "pregunta:410",
+   "id": "pregunta:435",
    "type": "pregunta",
    "label": "Dado el código validarSeleccionPrenda(Prenda p), aplique cobertura de decisión y cobertura de sentencia: identifique la cantidad mínima de casos de prueba con los datos a ingresar y las precondiciones. (30 pts)",
    "exam": "P2",
@@ -13568,7 +13818,7 @@
    "loc": "p. 4 / consigna 3"
   },
   {
-   "id": "pregunta:411",
+   "id": "pregunta:436",
    "type": "pregunta",
    "label": "Como PO, identificar las User Stories del MVP usando sólo su frase verbal (20 pts).",
    "exam": "P1",
@@ -13578,7 +13828,7 @@
    "loc": "p. 1 / punto 1a"
   },
   {
-   "id": "pregunta:412",
+   "id": "pregunta:437",
    "type": "pregunta",
    "label": "Explicar el alcance propuesto para el MVP y justificar la inclusión de las US seleccionadas (10 pts).",
    "exam": "P1",
@@ -13588,7 +13838,7 @@
    "loc": "p. 1 / punto 1b"
   },
   {
-   "id": "pregunta:413",
+   "id": "pregunta:438",
    "type": "pregunta",
    "label": "Escribir 2 US con tarjeta completa (frase verbal, descripción, criterios de aceptación, pruebas de usuario) sobre gestión/carga de cuentas y asociación a Mercado Pago, con estimación en story points justificando cada componente del punto de historia.",
    "exam": "P1",
@@ -13598,7 +13848,7 @@
    "loc": "p. 1 / punto 2a"
   },
   {
-   "id": "pregunta:414",
+   "id": "pregunta:439",
    "type": "pregunta",
    "label": "Elegir la US canónica (solo frase verbal) del conjunto completo y justificar la elección.",
    "exam": "P1",
@@ -13608,7 +13858,7 @@
    "loc": "p. 1 / punto 2b"
   },
   {
-   "id": "pregunta:415",
+   "id": "pregunta:440",
    "type": "pregunta",
    "label": "Como PO definir el MVP: US con frase verbal + explicar alcance y justificar la inclusión.",
    "exam": "SIMULACRO",
@@ -13618,7 +13868,7 @@
    "loc": "p. 1 / punto 1"
   },
   {
-   "id": "pregunta:416",
+   "id": "pregunta:441",
    "type": "pregunta",
    "label": "2 US completas del rol Transportista (parte del MVP) con criterios, pruebas de usuario y estimación en SP justificando componentes; opcional: 2 US del rol Dador de Carga.",
    "exam": "SIMULACRO",
@@ -13628,7 +13878,7 @@
    "loc": "p. 1 / punto 2a (+ opcional Dador de Carga)"
   },
   {
-   "id": "pregunta:417",
+   "id": "pregunta:442",
    "type": "pregunta",
    "label": "Elegir la US canónica, asignarle story points y justificar.",
    "exam": "SIMULACRO",
@@ -48834,2605 +49084,3050 @@
   },
   {
    "from": "pregunta:309",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 180 (fila 02/12/2026) / 1"
+  },
+  {
+   "from": "pregunta:309",
+   "to": "U1.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:309",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:309",
+   "to": "concepto:restriccion triple",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:310",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 180 (fila 02/12/2026) / 2"
+  },
+  {
+   "from": "pregunta:310",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:310",
+   "to": "concepto:restriccion triple",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:311",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 180 (fila 02/12/2026) / 3"
+  },
+  {
+   "from": "pregunta:311",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:311",
+   "to": "concepto:riesgo",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:312",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 180 (fila 02/12/2026) / 4"
+  },
+  {
+   "from": "pregunta:312",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:312",
+   "to": "U2.5",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:312",
+   "to": "concepto:metrica",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:313",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 180 (fila 02/12/2026) / 5"
+  },
+  {
+   "from": "pregunta:313",
+   "to": "U4.6",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:313",
+   "to": "concepto:agil testing",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:314",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 181 (fila 16/12/2026) / 1"
+  },
+  {
+   "from": "pregunta:314",
+   "to": "U4.6",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:314",
+   "to": "concepto:agil testing",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:315",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 181 (fila 16/12/2026) / 2"
+  },
+  {
+   "from": "pregunta:315",
+   "to": "U3.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:316",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 181 (fila 16/12/2026) / 3"
+  },
+  {
+   "from": "pregunta:316",
+   "to": "U4.4",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:316",
+   "to": "U4.6",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:317",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 181 (fila 16/12/2026) / 4"
+  },
+  {
+   "from": "pregunta:317",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:317",
+   "to": "concepto:metrica",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:318",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 182 (fila 16/12/2026) / 1"
+  },
+  {
+   "from": "pregunta:318",
+   "to": "U2.7",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:318",
+   "to": "concepto:mvp",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:319",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 182 (fila 16/12/2026) / 2"
+  },
+  {
+   "from": "pregunta:319",
+   "to": "U2.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:319",
+   "to": "concepto:story user",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:320",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 182 (fila 16/12/2026) / 3"
+  },
+  {
+   "from": "pregunta:320",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:320",
+   "to": "concepto:estimacion",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:320",
+   "to": "concepto:metrica",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:321",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 182 (fila 16/12/2026) / 4"
+  },
+  {
+   "from": "pregunta:321",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:321",
+   "to": "U2.5",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:321",
+   "to": "U2.6",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:321",
+   "to": "concepto:metrica",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:322",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 184 (fila 16/12/2026) / 1"
+  },
+  {
+   "from": "pregunta:322",
+   "to": "U1.2",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:322",
+   "to": "concepto:dirigido plan proceso",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:322",
+   "to": "concepto:empirico proceso",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:323",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 184 (fila 16/12/2026) / 2"
+  },
+  {
+   "from": "pregunta:323",
+   "to": "U3.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:324",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 184 (fila 16/12/2026) / 3"
+  },
+  {
+   "from": "pregunta:324",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:324",
+   "to": "U2.4",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:324",
+   "to": "concepto:estimacion tradicional",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:324",
+   "to": "concepto:agil estimacion",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:325",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 185 (fila 16/12/2026) / 1"
+  },
+  {
+   "from": "pregunta:325",
+   "to": "U2.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:325",
+   "to": "U2.4",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:325",
+   "to": "concepto:estimacion",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:326",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 185 (fila 16/12/2026) / 2"
+  },
+  {
+   "from": "pregunta:326",
+   "to": "U3.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:327",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 185 (fila 16/12/2026) / 3"
+  },
+  {
+   "from": "pregunta:327",
+   "to": "U3.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:327",
+   "to": "U3.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:327",
+   "to": "concepto:configuracion gestion software",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:328",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 185 (fila 16/12/2026) / 4"
+  },
+  {
+   "from": "pregunta:328",
+   "to": "U3.2",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:328",
+   "to": "concepto:configuracion gestion software",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:329",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 186 (fila 16/12/2026) / 1"
+  },
+  {
+   "from": "pregunta:329",
+   "to": "U1.2",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:329",
+   "to": "concepto:dirigido plan proceso",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:329",
+   "to": "concepto:empirico proceso",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:330",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 186 (fila 16/12/2026) / 2"
+  },
+  {
+   "from": "pregunta:330",
+   "to": "U1.2",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:330",
+   "to": "concepto:modelo proceso software",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:331",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 186 (fila 16/12/2026) / 3"
+  },
+  {
+   "from": "pregunta:331",
+   "to": "U2.5",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:331",
+   "to": "concepto:scrum",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:332",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 186 (fila 16/12/2026) / 4"
+  },
+  {
+   "from": "pregunta:332",
+   "to": "U4.3",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:332",
+   "to": "concepto:auditoria software",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:333",
+   "to": "doc:Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "type": "FUENTE",
+   "loc": "línea 186 (fila 16/12/2026) / 5"
+  },
+  {
+   "from": "pregunta:333",
+   "to": "U3.1",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:333",
+   "to": "U3.2",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:333",
+   "to": "concepto:configuracion gestion software",
+   "type": "EVALUA"
+  },
+  {
+   "from": "pregunta:334",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 1 (a,b)"
   },
   {
-   "from": "pregunta:309",
+   "from": "pregunta:334",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:309",
+   "from": "pregunta:334",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:309",
+   "from": "pregunta:334",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:309",
+   "from": "pregunta:334",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 2a"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:310",
+   "from": "pregunta:335",
    "to": "concepto:esfuerzo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:311",
+   "from": "pregunta:336",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 2b"
   },
   {
-   "from": "pregunta:311",
+   "from": "pregunta:336",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:311",
+   "from": "pregunta:336",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:312",
+   "from": "pregunta:337",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 3a"
   },
   {
-   "from": "pregunta:312",
+   "from": "pregunta:337",
    "to": "U1.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:312",
+   "from": "pregunta:337",
    "to": "concepto:empirico proceso",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:312",
+   "from": "pregunta:337",
    "to": "concepto:dirigido plan proceso",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:312",
+   "from": "pregunta:337",
    "to": "concepto:ciclo incremental iterativo vida",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:313",
+   "from": "pregunta:338",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 3b"
   },
   {
-   "from": "pregunta:313",
+   "from": "pregunta:338",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:313",
+   "from": "pregunta:338",
    "to": "concepto:restriccion triple",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:313",
+   "from": "pregunta:338",
    "to": "concepto:ambito software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:314",
+   "from": "pregunta:339",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 3c"
   },
   {
-   "from": "pregunta:314",
+   "from": "pregunta:339",
    "to": "U1.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:314",
+   "from": "pregunta:339",
    "to": "concepto:ciclo producto proyecto vida vs",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:314",
+   "from": "pregunta:339",
    "to": "concepto:proyecto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:314",
+   "from": "pregunta:339",
    "to": "concepto:software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:315",
+   "from": "pregunta:340",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 3d"
   },
   {
-   "from": "pregunta:315",
+   "from": "pregunta:340",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:315",
+   "from": "pregunta:340",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:315",
+   "from": "pregunta:340",
    "to": "concepto:mmp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:316",
+   "from": "pregunta:341",
    "to": "doc:Examenes/Parcial_1/2024_4K4_TemaB_DraftNBA/enunciado_y_resolucion_nota8.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 3e"
   },
   {
-   "from": "pregunta:316",
+   "from": "pregunta:341",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:316",
+   "from": "pregunta:341",
    "to": "concepto:invest",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:316",
+   "from": "pregunta:341",
    "to": "concepto:definition ready",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:317",
+   "from": "pregunta:342",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 1 (a,b)"
   },
   {
-   "from": "pregunta:317",
+   "from": "pregunta:342",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:317",
+   "from": "pregunta:342",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:317",
+   "from": "pregunta:342",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:317",
+   "from": "pregunta:342",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:318",
+   "from": "pregunta:343",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 2a"
   },
   {
-   "from": "pregunta:318",
+   "from": "pregunta:343",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:318",
+   "from": "pregunta:343",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:318",
+   "from": "pregunta:343",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:318",
+   "from": "pregunta:343",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:318",
+   "from": "pregunta:343",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:319",
+   "from": "pregunta:344",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ítem 2b"
   },
   {
-   "from": "pregunta:319",
+   "from": "pregunta:344",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:320",
+   "from": "pregunta:345",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 6 / MC 1"
   },
   {
-   "from": "pregunta:320",
+   "from": "pregunta:345",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:320",
+   "from": "pregunta:345",
    "to": "concepto:bullet no silver",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:320",
+   "from": "pregunta:345",
    "to": "concepto:dificultad esencial",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:320",
+   "from": "pregunta:345",
    "to": "concepto:accidental dificultad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:321",
+   "from": "pregunta:346",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 6 / MC 2"
   },
   {
-   "from": "pregunta:321",
+   "from": "pregunta:346",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:321",
+   "from": "pregunta:346",
    "to": "concepto:restriccion triple",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:321",
+   "from": "pregunta:346",
    "to": "concepto:calidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:322",
+   "from": "pregunta:347",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 6 / MC 3"
   },
   {
-   "from": "pregunta:322",
+   "from": "pregunta:347",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:322",
+   "from": "pregunta:347",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:322",
+   "from": "pregunta:347",
    "to": "concepto:sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:322",
+   "from": "pregunta:347",
    "to": "concepto:timebox",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:323",
+   "from": "pregunta:348",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 7 / MC 4"
   },
   {
-   "from": "pregunta:323",
+   "from": "pregunta:348",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:323",
+   "from": "pregunta:348",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:323",
+   "from": "pregunta:348",
    "to": "concepto:agil manifiesto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:323",
+   "from": "pregunta:348",
    "to": "concepto:backlog product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 7 / MC 5"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "concepto:plan release",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "concepto:velocidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "concepto:definition done",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:324",
+   "from": "pregunta:349",
    "to": "concepto:capacidad equipo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:325",
+   "from": "pregunta:350",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 7 / MC 6"
   },
   {
-   "from": "pregunta:325",
+   "from": "pregunta:350",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:325",
+   "from": "pregunta:350",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:325",
+   "from": "pregunta:350",
    "to": "concepto:planning poker",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:326",
+   "from": "pregunta:351",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 7 / MC 7"
   },
   {
-   "from": "pregunta:326",
+   "from": "pregunta:351",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:326",
+   "from": "pregunta:351",
    "to": "concepto:master scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:326",
+   "from": "pregunta:351",
    "to": "concepto:owner product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:326",
+   "from": "pregunta:351",
    "to": "concepto:developer",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:326",
+   "from": "pregunta:351",
    "to": "concepto:review sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:327",
+   "from": "pregunta:352",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 8 / MC 8"
   },
   {
-   "from": "pregunta:327",
+   "from": "pregunta:352",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:327",
+   "from": "pregunta:352",
    "to": "concepto:estimacion tradicional",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:328",
+   "from": "pregunta:353",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 8 / MC 9"
   },
   {
-   "from": "pregunta:328",
+   "from": "pregunta:353",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:328",
+   "from": "pregunta:353",
    "to": "concepto:ambito software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:328",
+   "from": "pregunta:353",
    "to": "concepto:restriccion triple",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "doc:Examenes/Parcial_1/2025_4K3_TemaB_CambalacheSolidario/enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 8 / MC 10"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "U4.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "concepto:auditoria configuracion funcional",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "concepto:cambio control",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:329",
+   "from": "pregunta:354",
    "to": "concepto:trazabilidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:330",
+   "from": "pregunta:355",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 1"
   },
   {
-   "from": "pregunta:330",
+   "from": "pregunta:355",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:330",
+   "from": "pregunta:355",
    "to": "concepto:bullet no silver",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:331",
+   "from": "pregunta:356",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 2"
   },
   {
-   "from": "pregunta:331",
+   "from": "pregunta:356",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:331",
+   "from": "pregunta:356",
    "to": "concepto:3c story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:332",
+   "from": "pregunta:357",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 3"
   },
   {
-   "from": "pregunta:332",
+   "from": "pregunta:357",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:333",
+   "from": "pregunta:358",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 4"
   },
   {
-   "from": "pregunta:333",
+   "from": "pregunta:358",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:333",
+   "from": "pregunta:358",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:334",
+   "from": "pregunta:359",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 5"
   },
   {
-   "from": "pregunta:334",
+   "from": "pregunta:359",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:334",
+   "from": "pregunta:359",
    "to": "concepto:proyecto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:335",
+   "from": "pregunta:360",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 6"
   },
   {
-   "from": "pregunta:335",
+   "from": "pregunta:360",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:335",
+   "from": "pregunta:360",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:336",
+   "from": "pregunta:361",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 7"
   },
   {
-   "from": "pregunta:336",
+   "from": "pregunta:361",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:336",
+   "from": "pregunta:361",
    "to": "concepto:base linea",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:337",
+   "from": "pregunta:362",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 8"
   },
   {
-   "from": "pregunta:337",
+   "from": "pregunta:362",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:337",
+   "from": "pregunta:362",
    "to": "concepto:daily scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:338",
+   "from": "pregunta:363",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 9"
   },
   {
-   "from": "pregunta:338",
+   "from": "pregunta:363",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:338",
+   "from": "pregunta:363",
    "to": "concepto:definition done",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:339",
+   "from": "pregunta:364",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 / pregunta 10"
   },
   {
-   "from": "pregunta:339",
+   "from": "pregunta:364",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:339",
+   "from": "pregunta:364",
    "to": "concepto:bullet no silver",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:339",
+   "from": "pregunta:364",
    "to": "concepto:dificultad esencial",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:339",
+   "from": "pregunta:364",
    "to": "concepto:accidental dificultad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:340",
+   "from": "pregunta:365",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 / pregunta 11"
   },
   {
-   "from": "pregunta:340",
+   "from": "pregunta:365",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:340",
+   "from": "pregunta:365",
    "to": "concepto:invest",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:341",
+   "from": "pregunta:366",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 / pregunta 12"
   },
   {
-   "from": "pregunta:341",
+   "from": "pregunta:366",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:341",
+   "from": "pregunta:366",
    "to": "concepto:agil manifiesto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:341",
+   "from": "pregunta:366",
    "to": "concepto:agil principio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:342",
+   "from": "pregunta:367",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 / pregunta 13"
   },
   {
-   "from": "pregunta:342",
+   "from": "pregunta:367",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:342",
+   "from": "pregunta:367",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:342",
+   "from": "pregunta:367",
    "to": "concepto:configuracion gestion plan",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:343",
+   "from": "pregunta:368",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 / pregunta 14"
   },
   {
-   "from": "pregunta:343",
+   "from": "pregunta:368",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:343",
+   "from": "pregunta:368",
    "to": "concepto:repositorio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:343",
+   "from": "pregunta:368",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:344",
+   "from": "pregunta:369",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 / pregunta 15"
   },
   {
-   "from": "pregunta:344",
+   "from": "pregunta:369",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:344",
+   "from": "pregunta:369",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:344",
+   "from": "pregunta:369",
    "to": "concepto:backlog product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:344",
+   "from": "pregunta:369",
    "to": "concepto:epica",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:344",
+   "from": "pregunta:369",
    "to": "concepto:backlog product refinamiento",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:345",
+   "from": "pregunta:370",
    "to": "doc:Examenes/Parcial_1/2023_Recuperatorio_Teorico_Noche/recuperatorio_teorico.pdf",
    "type": "FUENTE",
    "loc": "p. 2 (dorso, por transparencia) / pregunta 16"
   },
   {
-   "from": "pregunta:345",
+   "from": "pregunta:370",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:345",
+   "from": "pregunta:370",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:345",
+   "from": "pregunta:370",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:346",
+   "from": "pregunta:371",
    "to": "doc:Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
    "type": "FUENTE",
    "loc": "foto / inciso a"
   },
   {
-   "from": "pregunta:346",
+   "from": "pregunta:371",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:346",
+   "from": "pregunta:371",
    "to": "concepto:master scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:346",
+   "from": "pregunta:371",
    "to": "concepto:daily scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:347",
+   "from": "pregunta:372",
    "to": "doc:Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
    "type": "FUENTE",
    "loc": "foto / inciso b"
   },
   {
-   "from": "pregunta:347",
+   "from": "pregunta:372",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:347",
+   "from": "pregunta:372",
    "to": "concepto:review sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:347",
+   "from": "pregunta:372",
    "to": "concepto:owner product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:347",
+   "from": "pregunta:372",
    "to": "concepto:incremento",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:347",
+   "from": "pregunta:372",
    "to": "concepto:definition done",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:348",
+   "from": "pregunta:373",
    "to": "doc:Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
    "type": "FUENTE",
    "loc": "foto / inciso c"
   },
   {
-   "from": "pregunta:348",
+   "from": "pregunta:373",
    "to": "U4.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:348",
+   "from": "pregunta:373",
    "to": "concepto:defecto densidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:349",
+   "from": "pregunta:374",
    "to": "doc:Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
    "type": "FUENTE",
    "loc": "foto / inciso d"
   },
   {
-   "from": "pregunta:349",
+   "from": "pregunta:374",
    "to": "U4.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:349",
+   "from": "pregunta:374",
    "to": "concepto:revision tecnica",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:350",
+   "from": "pregunta:375",
    "to": "doc:Examenes/Sin_identificar/2024-10-25_hoja4_teorico_Scrum_Inspecciones_CMMI.jpeg",
    "type": "FUENTE",
    "loc": "foto / inciso e"
   },
   {
-   "from": "pregunta:350",
+   "from": "pregunta:375",
    "to": "U4.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:350",
+   "from": "pregunta:375",
    "to": "concepto:cmmi",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:351",
+   "from": "pregunta:376",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/teorico_enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 1"
   },
   {
-   "from": "pregunta:351",
+   "from": "pregunta:376",
    "to": "U1.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:351",
+   "from": "pregunta:376",
    "to": "concepto:modelo proceso software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:352",
+   "from": "pregunta:377",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/teorico_enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 2"
   },
   {
-   "from": "pregunta:352",
+   "from": "pregunta:377",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:352",
+   "from": "pregunta:377",
    "to": "concepto:spike",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/teorico_enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 3"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "concepto:estimacion",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "concepto:tamano",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "concepto:esfuerzo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:353",
+   "from": "pregunta:378",
    "to": "concepto:desarrollo equipo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:354",
+   "from": "pregunta:379",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/teorico_enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / pregunta 4"
   },
   {
-   "from": "pregunta:354",
+   "from": "pregunta:379",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:354",
+   "from": "pregunta:379",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:354",
+   "from": "pregunta:379",
    "to": "concepto:mmp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/practico_enunciado_y_resolucion_nota7.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ejercicio 1 (a y b)"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "concepto:hipotesi valor",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:355",
+   "from": "pregunta:380",
    "to": "concepto:owner product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/practico_enunciado_y_resolucion_nota7.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ejercicio 2a"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:356",
+   "from": "pregunta:381",
    "to": "concepto:esfuerzo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:357",
+   "from": "pregunta:382",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaA_Formula1/practico_enunciado_y_resolucion_nota7.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ejercicio 2b"
   },
   {
-   "from": "pregunta:357",
+   "from": "pregunta:382",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:357",
+   "from": "pregunta:382",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:357",
+   "from": "pregunta:382",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:357",
+   "from": "pregunta:382",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaB_Formula1/practico_enunciado_y_resolucion_nota6.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ejercicio 1 (a y b)"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "concepto:hipotesi valor",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:358",
+   "from": "pregunta:383",
    "to": "concepto:owner product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaB_Formula1/practico_enunciado_y_resolucion_nota6.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ejercicio 2a"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:359",
+   "from": "pregunta:384",
    "to": "concepto:esfuerzo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:360",
+   "from": "pregunta:385",
    "to": "doc:Examenes/Parcial_1/2025_4K4_TemaB_Formula1/practico_enunciado_y_resolucion_nota6.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / ejercicio 2b"
   },
   {
-   "from": "pregunta:360",
+   "from": "pregunta:385",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:360",
+   "from": "pregunta:385",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:360",
+   "from": "pregunta:385",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:360",
+   "from": "pregunta:385",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:361",
+   "from": "pregunta:386",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 1"
   },
   {
-   "from": "pregunta:361",
+   "from": "pregunta:386",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:362",
+   "from": "pregunta:387",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 2"
   },
   {
-   "from": "pregunta:362",
+   "from": "pregunta:387",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:362",
+   "from": "pregunta:387",
    "to": "concepto:estimacion software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:362",
+   "from": "pregunta:387",
    "to": "concepto:administracion proyecto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:363",
+   "from": "pregunta:388",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 3"
   },
   {
-   "from": "pregunta:363",
+   "from": "pregunta:388",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:363",
+   "from": "pregunta:388",
    "to": "concepto:bullet no silver",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:363",
+   "from": "pregunta:388",
    "to": "concepto:esencial propiedad software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:364",
+   "from": "pregunta:389",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 4"
   },
   {
-   "from": "pregunta:364",
+   "from": "pregunta:389",
    "to": "U1.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:364",
+   "from": "pregunta:389",
    "to": "concepto:modelo proceso software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:364",
+   "from": "pregunta:389",
    "to": "concepto:proceso software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:365",
+   "from": "pregunta:390",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 5"
   },
   {
-   "from": "pregunta:365",
+   "from": "pregunta:390",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:365",
+   "from": "pregunta:390",
    "to": "concepto:agil manifiesto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:365",
+   "from": "pregunta:390",
    "to": "concepto:agil principio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:366",
+   "from": "pregunta:391",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 6"
   },
   {
-   "from": "pregunta:366",
+   "from": "pregunta:391",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:366",
+   "from": "pregunta:391",
    "to": "concepto:configuracion gestion plan",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:366",
+   "from": "pregunta:391",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:367",
+   "from": "pregunta:392",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 7"
   },
   {
-   "from": "pregunta:367",
+   "from": "pregunta:392",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:367",
+   "from": "pregunta:392",
    "to": "concepto:configuracion estado informe",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:367",
+   "from": "pregunta:392",
    "to": "concepto:base linea",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:368",
+   "from": "pregunta:393",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 8"
   },
   {
-   "from": "pregunta:368",
+   "from": "pregunta:393",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:368",
+   "from": "pregunta:393",
    "to": "concepto:cambio control",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:368",
+   "from": "pregunta:393",
    "to": "concepto:cambio comite control",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:369",
+   "from": "pregunta:394",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 9"
   },
   {
-   "from": "pregunta:369",
+   "from": "pregunta:394",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:369",
+   "from": "pregunta:394",
    "to": "concepto:daily scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:370",
+   "from": "pregunta:395",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 / pregunta 10"
   },
   {
-   "from": "pregunta:370",
+   "from": "pregunta:395",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:370",
+   "from": "pregunta:395",
    "to": "concepto:owner product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:371",
+   "from": "pregunta:396",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (1) / pregunta 11"
   },
   {
-   "from": "pregunta:371",
+   "from": "pregunta:396",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:371",
+   "from": "pregunta:396",
    "to": "concepto:review sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:371",
+   "from": "pregunta:396",
    "to": "concepto:incremento",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:371",
+   "from": "pregunta:396",
    "to": "concepto:definition done",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:372",
+   "from": "pregunta:397",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (1) / pregunta 12"
   },
   {
-   "from": "pregunta:372",
+   "from": "pregunta:397",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:372",
+   "from": "pregunta:397",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:373",
+   "from": "pregunta:398",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (1) / pregunta 13"
   },
   {
-   "from": "pregunta:373",
+   "from": "pregunta:398",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:373",
+   "from": "pregunta:398",
    "to": "U1.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:373",
+   "from": "pregunta:398",
    "to": "concepto:empirico proceso",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:373",
+   "from": "pregunta:398",
    "to": "concepto:scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:374",
+   "from": "pregunta:399",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (1) / pregunta 14"
   },
   {
-   "from": "pregunta:374",
+   "from": "pregunta:399",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:374",
+   "from": "pregunta:399",
    "to": "concepto:sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:374",
+   "from": "pregunta:399",
    "to": "concepto:timebox",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:375",
+   "from": "pregunta:400",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (1) / pregunta 15"
   },
   {
-   "from": "pregunta:375",
+   "from": "pregunta:400",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:375",
+   "from": "pregunta:400",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:375",
+   "from": "pregunta:400",
    "to": "concepto:backlog product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:375",
+   "from": "pregunta:400",
    "to": "concepto:epica",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:375",
+   "from": "pregunta:400",
    "to": "concepto:backlog product refinamiento",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:376",
+   "from": "pregunta:401",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "Hoja 4 de 4 (no fotografiada) / pregunta 16"
   },
   {
-   "from": "pregunta:377",
+   "from": "pregunta:402",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (2) / práctico Tema A punto 1a-1b"
   },
   {
-   "from": "pregunta:377",
+   "from": "pregunta:402",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:377",
+   "from": "pregunta:402",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:377",
+   "from": "pregunta:402",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:377",
+   "from": "pregunta:402",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:378",
+   "from": "pregunta:403",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (2) / práctico Tema A punto 2a"
   },
   {
-   "from": "pregunta:378",
+   "from": "pregunta:403",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:378",
+   "from": "pregunta:403",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:378",
+   "from": "pregunta:403",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:379",
+   "from": "pregunta:404",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.15 (2) / práctico Tema A punto 2b"
   },
   {
-   "from": "pregunta:379",
+   "from": "pregunta:404",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:379",
+   "from": "pregunta:404",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:379",
+   "from": "pregunta:404",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:379",
+   "from": "pregunta:404",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:379",
+   "from": "pregunta:404",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:380",
+   "from": "pregunta:405",
    "to": "doc:Examenes/Parcial_1/2023_4K4_ReconocimientosYRecompensas/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 23.23.16 (2) / práctico Tema B punto 2b"
   },
   {
-   "from": "pregunta:380",
+   "from": "pregunta:405",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:380",
+   "from": "pregunta:405",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:380",
+   "from": "pregunta:405",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:380",
+   "from": "pregunta:405",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:380",
+   "from": "pregunta:405",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:381",
+   "from": "pregunta:406",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.04 PM / teórico pregunta 1"
   },
   {
-   "from": "pregunta:381",
+   "from": "pregunta:406",
    "to": "U1.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:381",
+   "from": "pregunta:406",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:381",
+   "from": "pregunta:406",
    "to": "concepto:ciclo incremental iterativo vida",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:381",
+   "from": "pregunta:406",
    "to": "concepto:dirigido plan proceso",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:381",
+   "from": "pregunta:406",
    "to": "concepto:ciclo criterio eleccion vida",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:382",
+   "from": "pregunta:407",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.04 PM / teórico pregunta 2"
   },
   {
-   "from": "pregunta:382",
+   "from": "pregunta:407",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:382",
+   "from": "pregunta:407",
    "to": "U1.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:382",
+   "from": "pregunta:407",
    "to": "concepto:restriccion triple",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:383",
+   "from": "pregunta:408",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.04 PM / teórico pregunta 3"
   },
   {
-   "from": "pregunta:383",
+   "from": "pregunta:408",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:383",
+   "from": "pregunta:408",
    "to": "concepto:estimacion software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:383",
+   "from": "pregunta:408",
    "to": "concepto:tamano",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:383",
+   "from": "pregunta:408",
    "to": "concepto:esfuerzo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:383",
+   "from": "pregunta:408",
    "to": "concepto:cono incertidumbre",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:384",
+   "from": "pregunta:409",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.04 PM / teórico pregunta 4"
   },
   {
-   "from": "pregunta:384",
+   "from": "pregunta:409",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:384",
+   "from": "pregunta:409",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:384",
+   "from": "pregunta:409",
    "to": "concepto:version",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:385",
+   "from": "pregunta:410",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.05 PM (2) / práctico punto 1"
   },
   {
-   "from": "pregunta:385",
+   "from": "pregunta:410",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:385",
+   "from": "pregunta:410",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:385",
+   "from": "pregunta:410",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:385",
+   "from": "pregunta:410",
    "to": "concepto:lean startup",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:386",
+   "from": "pregunta:411",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.05 PM (2) / práctico punto 2a"
   },
   {
-   "from": "pregunta:386",
+   "from": "pregunta:411",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:386",
+   "from": "pregunta:411",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:386",
+   "from": "pregunta:411",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:386",
+   "from": "pregunta:411",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:386",
+   "from": "pregunta:411",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:387",
+   "from": "pregunta:412",
    "to": "doc:Examenes/Parcial_1/2024_4K1_TemaB_MusicaOnline_nota7/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 1.59.05 PM (2) / práctico punto 2b"
   },
   {
-   "from": "pregunta:387",
+   "from": "pregunta:412",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:387",
+   "from": "pregunta:412",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:387",
+   "from": "pregunta:412",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:388",
+   "from": "pregunta:413",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.46 PM / teórico pregunta 1"
   },
   {
-   "from": "pregunta:388",
+   "from": "pregunta:413",
    "to": "U1.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:388",
+   "from": "pregunta:413",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:388",
+   "from": "pregunta:413",
    "to": "concepto:empirico proceso",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:388",
+   "from": "pregunta:413",
    "to": "concepto:ciclo incremental iterativo vida",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:388",
+   "from": "pregunta:413",
    "to": "concepto:timebox",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:389",
+   "from": "pregunta:414",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.46 PM / teórico pregunta 2"
   },
   {
-   "from": "pregunta:389",
+   "from": "pregunta:414",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:389",
+   "from": "pregunta:414",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:389",
+   "from": "pregunta:414",
    "to": "concepto:agil triangulo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:389",
+   "from": "pregunta:414",
    "to": "concepto:backlog product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:390",
+   "from": "pregunta:415",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.46 PM / teórico pregunta 3"
   },
   {
-   "from": "pregunta:390",
+   "from": "pregunta:415",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:390",
+   "from": "pregunta:415",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:390",
+   "from": "pregunta:415",
    "to": "concepto:planning poker",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:390",
+   "from": "pregunta:415",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:390",
+   "from": "pregunta:415",
    "to": "concepto:velocidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:391",
+   "from": "pregunta:416",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.46 PM / teórico pregunta 4"
   },
   {
-   "from": "pregunta:391",
+   "from": "pregunta:416",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:391",
+   "from": "pregunta:416",
    "to": "U3.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:391",
+   "from": "pregunta:416",
    "to": "concepto:repositorio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:391",
+   "from": "pregunta:416",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:392",
+   "from": "pregunta:417",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.57 PM / práctico punto 1"
   },
   {
-   "from": "pregunta:392",
+   "from": "pregunta:417",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:392",
+   "from": "pregunta:417",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:392",
+   "from": "pregunta:417",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:393",
+   "from": "pregunta:418",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.57 PM / práctico punto 2a"
   },
   {
-   "from": "pregunta:393",
+   "from": "pregunta:418",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:393",
+   "from": "pregunta:418",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:393",
+   "from": "pregunta:418",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:393",
+   "from": "pregunta:418",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:393",
+   "from": "pregunta:418",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:394",
+   "from": "pregunta:419",
    "to": "doc:Examenes/Parcial_1/2024_4K1_MusicaOnline_variante_nota5/TRANSCRIPCION.md",
    "type": "FUENTE",
    "loc": "foto 2.00.57 PM / práctico punto 2b"
   },
   {
-   "from": "pregunta:394",
+   "from": "pregunta:419",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:394",
+   "from": "pregunta:419",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:394",
+   "from": "pregunta:419",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:394",
+   "from": "pregunta:419",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:395",
+   "from": "pregunta:420",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1492.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 1"
   },
   {
-   "from": "pregunta:395",
+   "from": "pregunta:420",
    "to": "U1.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:395",
+   "from": "pregunta:420",
    "to": "concepto:bullet no silver",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:395",
+   "from": "pregunta:420",
    "to": "concepto:dificultad esencial",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:395",
+   "from": "pregunta:420",
    "to": "concepto:accidental dificultad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:396",
+   "from": "pregunta:421",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1492.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 2"
   },
   {
-   "from": "pregunta:396",
+   "from": "pregunta:421",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:396",
+   "from": "pregunta:421",
    "to": "concepto:restriccion triple",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:396",
+   "from": "pregunta:421",
    "to": "concepto:ambito software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:396",
+   "from": "pregunta:421",
    "to": "concepto:calidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:397",
+   "from": "pregunta:422",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1492.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 3"
   },
   {
-   "from": "pregunta:397",
+   "from": "pregunta:422",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:397",
+   "from": "pregunta:422",
    "to": "concepto:sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:397",
+   "from": "pregunta:422",
    "to": "concepto:timebox",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:398",
+   "from": "pregunta:423",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1493.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 4"
   },
   {
-   "from": "pregunta:398",
+   "from": "pregunta:423",
    "to": "U2.2",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:398",
+   "from": "pregunta:423",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:398",
+   "from": "pregunta:423",
    "to": "concepto:agil manifiesto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:398",
+   "from": "pregunta:423",
    "to": "concepto:backlog product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1493.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 5"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "concepto:plan release",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "concepto:velocidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "concepto:definition done",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:399",
+   "from": "pregunta:424",
    "to": "concepto:capacidad equipo",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:400",
+   "from": "pregunta:425",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1493.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 6"
   },
   {
-   "from": "pregunta:400",
+   "from": "pregunta:425",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:400",
+   "from": "pregunta:425",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:400",
+   "from": "pregunta:425",
    "to": "concepto:planning poker",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:400",
+   "from": "pregunta:425",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:401",
+   "from": "pregunta:426",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1493.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 7"
   },
   {
-   "from": "pregunta:401",
+   "from": "pregunta:426",
    "to": "U2.5",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:401",
+   "from": "pregunta:426",
    "to": "concepto:master scrum",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:401",
+   "from": "pregunta:426",
    "to": "concepto:owner product",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:401",
+   "from": "pregunta:426",
    "to": "concepto:developer",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:401",
+   "from": "pregunta:426",
    "to": "concepto:review sprint",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:402",
+   "from": "pregunta:427",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1494.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 8"
   },
   {
-   "from": "pregunta:402",
+   "from": "pregunta:427",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:402",
+   "from": "pregunta:427",
    "to": "concepto:estimacion tradicional",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:403",
+   "from": "pregunta:428",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1494.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 9"
   },
   {
-   "from": "pregunta:403",
+   "from": "pregunta:428",
    "to": "U2.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:403",
+   "from": "pregunta:428",
    "to": "concepto:ambito software",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:403",
+   "from": "pregunta:428",
    "to": "concepto:plan proyecto",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:404",
+   "from": "pregunta:429",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1494.jpg",
    "type": "FUENTE",
    "loc": "teórico / pregunta 10"
   },
   {
-   "from": "pregunta:404",
+   "from": "pregunta:429",
    "to": "U3.1",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:404",
+   "from": "pregunta:429",
    "to": "concepto:auditoria configuracion funcional",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:404",
+   "from": "pregunta:429",
    "to": "concepto:configuracion item",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:404",
+   "from": "pregunta:429",
    "to": "concepto:trazabilidad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:404",
+   "from": "pregunta:429",
    "to": "concepto:cambio control",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:405",
+   "from": "pregunta:430",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1495.jpg",
    "type": "FUENTE",
    "loc": "práctico / consigna 1 (a-b)"
   },
   {
-   "from": "pregunta:405",
+   "from": "pregunta:430",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:405",
+   "from": "pregunta:430",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:405",
+   "from": "pregunta:430",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:405",
+   "from": "pregunta:430",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1495.jpg",
    "type": "FUENTE",
    "loc": "práctico / consigna 2a"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:406",
+   "from": "pregunta:431",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:407",
+   "from": "pregunta:432",
    "to": "doc:Examenes/Parcial_1/2025_4K2_TemaA_CambalacheSolidario/fotos/IMG_1495.jpg",
    "type": "FUENTE",
    "loc": "práctico / consigna 2b"
   },
   {
-   "from": "pregunta:407",
+   "from": "pregunta:432",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:407",
+   "from": "pregunta:432",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:407",
+   "from": "pregunta:432",
    "to": "concepto:estimacion relativa",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:407",
+   "from": "pregunta:432",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:408",
+   "from": "pregunta:433",
    "to": "doc:Examenes/Parcial_2/ReCircula_tus_prendas_TemaB/practico_enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 3 / consigna 1"
   },
   {
-   "from": "pregunta:408",
+   "from": "pregunta:433",
    "to": "U4.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:408",
+   "from": "pregunta:433",
    "to": "concepto:equivalencia particion",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:408",
+   "from": "pregunta:433",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:409",
+   "from": "pregunta:434",
    "to": "doc:Examenes/Parcial_2/ReCircula_tus_prendas_TemaB/practico_enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 4 / consigna 2"
   },
   {
-   "from": "pregunta:409",
+   "from": "pregunta:434",
    "to": "U4.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:409",
+   "from": "pregunta:434",
    "to": "concepto:caso prueba",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:409",
+   "from": "pregunta:434",
    "to": "concepto:prioridad",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:410",
+   "from": "pregunta:435",
    "to": "doc:Examenes/Parcial_2/ReCircula_tus_prendas_TemaB/practico_enunciado_y_resolucion.pdf",
    "type": "FUENTE",
    "loc": "p. 4 / consigna 3"
   },
   {
-   "from": "pregunta:410",
+   "from": "pregunta:435",
    "to": "U4.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:410",
+   "from": "pregunta:435",
    "to": "concepto:blanca caja",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:410",
+   "from": "pregunta:435",
    "to": "concepto:cobertura decision",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:410",
+   "from": "pregunta:435",
    "to": "concepto:cobertura sentencia",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:410",
+   "from": "pregunta:435",
    "to": "concepto:caso prueba",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:411",
+   "from": "pregunta:436",
    "to": "doc:Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 1a"
   },
   {
-   "from": "pregunta:411",
+   "from": "pregunta:436",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:411",
+   "from": "pregunta:436",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:411",
+   "from": "pregunta:436",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:412",
+   "from": "pregunta:437",
    "to": "doc:Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 1b"
   },
   {
-   "from": "pregunta:412",
+   "from": "pregunta:437",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:412",
+   "from": "pregunta:437",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "doc:Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 2a"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:413",
+   "from": "pregunta:438",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:414",
+   "from": "pregunta:439",
    "to": "doc:Examenes/Parcial_1/2020_GrupoB_MonopatinElectrico/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 2b"
   },
   {
-   "from": "pregunta:414",
+   "from": "pregunta:439",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:414",
+   "from": "pregunta:439",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:415",
+   "from": "pregunta:440",
    "to": "doc:Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 1"
   },
   {
-   "from": "pregunta:415",
+   "from": "pregunta:440",
    "to": "U2.7",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:415",
+   "from": "pregunta:440",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:415",
+   "from": "pregunta:440",
    "to": "concepto:mvp",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "doc:Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 2a (+ opcional Dador de Carga)"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "U2.3",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "concepto:story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "concepto:aceptacion criterio",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "concepto:aceptacion prueba us",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:416",
+   "from": "pregunta:441",
    "to": "concepto:point story",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:417",
+   "from": "pregunta:442",
    "to": "doc:Examenes/Parcial_1/2023_4K4_Simulacro_TrangoApp/enunciado.pdf",
    "type": "FUENTE",
    "loc": "p. 1 / punto 2b"
   },
   {
-   "from": "pregunta:417",
+   "from": "pregunta:442",
    "to": "U2.4",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:417",
+   "from": "pregunta:442",
    "to": "concepto:canonica story user",
    "type": "EVALUA"
   },
   {
-   "from": "pregunta:417",
+   "from": "pregunta:442",
    "to": "concepto:point story",
    "type": "EVALUA"
   },

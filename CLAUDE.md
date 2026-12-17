@@ -70,5 +70,5 @@ En `_texto/*.txt` cada página empieza con `=== [p. N] ===`, donde N es el **ín
 - Bolillas conocidas: 19. Los códigos 10014, 10016 y 10020 nunca aparecieron, así que su tema es desconocido.
 
 ## Datos útiles
-- Temas más repreguntados en el final, sobre 83 relatos (hasta la mesa del 02/12/2026): SCM (28+6), Scrum/Nexus/métricas (25), Kanban (24) y prácticas continuas (22). "Línea base" es la pregunta más repetida. El detalle está en EXAMENES.md.
+- Temas más repreguntados en el final, sobre 89 relatos (hasta la mesa del 16/12/2026): SCM (30+6), Scrum/Nexus/métricas (28), Kanban (25) y prácticas continuas (25). "Línea base" es la pregunta más repetida. El detalle está en EXAMENES.md.
 - Los exámenes transcriptos omiten nombres y legajos, pero algunas fotos originales los muestran.

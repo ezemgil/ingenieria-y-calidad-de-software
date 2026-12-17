@@ -15,15 +15,15 @@ Preguntas y respuestas cortas para preparar el coloquio, ordenadas por unidad y 
 
 ## Qué priorizar
 
-El tribunal sortea una bolilla y, si va bien, pide 2 temas más. Los "comodines" que más aparecen como 2º o 3er tema (sobre 83 relatos):
+El tribunal sortea una bolilla y, si va bien, pide 2 temas más. Los "comodines" que más aparecen como 2º o 3er tema (sobre 89 relatos):
 
 | Tema | Veces | Dónde está en este FAQ |
 |---|---|---|
-| SCM (con **línea base**, la pregunta más repetida de todo el corpus) | 28 + 6 como bolilla | U3.1 y U3.2 |
-| Scrum, Nexus y métricas ágiles | 25 | U2.5 |
-| Kanban | 24 | U2.6 |
-| Prácticas continuas | 22 | U3.3 y U3.4 |
-| Testing ágil (la bolilla más sorteada, con los cuadrantes) | 12 + 12 | U4.6 |
+| SCM (con **línea base**, la pregunta más repetida de todo el corpus) | 30 + 6 como bolilla | U3.1 y U3.2 |
+| Scrum, Nexus y métricas ágiles | 28 | U2.5 |
+| Kanban | 25 | U2.6 |
+| Prácticas continuas | 25 | U3.3 y U3.4 |
+| Testing ágil (la bolilla más sorteada, con los cuadrantes) | 13 + 13 | U4.6 |
 
 ## Respuestas donde los apuntes se contradicen (usá la de la cátedra)
 
@@ -779,7 +779,7 @@ Enfoque centrado en el usuario con pensamiento divergente y convergente: empatiz
 # U3: Gestión del Software como Producto
 
 > Marcas: 🔥 = se repregunta seguido · ⚠️ = trampa o errata (se usa la versión de la cátedra) · 🕳️ = sin material de cátedra.
-> **SCM es el tema más repreguntado de todo el final** (34 coloquios de 83). "Línea base" es la pregunta más repetida de todo el corpus (~18).
+> **SCM es el tema más repreguntado de todo el final** (36 coloquios de 89). "Línea base" es la pregunta más repetida de todo el corpus (~18).
 
 ---
 

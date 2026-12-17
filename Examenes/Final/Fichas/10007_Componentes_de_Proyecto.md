@@ -1,5 +1,5 @@
 # Bolilla 10007 — Componentes de un Proyecto de Software
-Temas del programa: U1.3, U2.1 · Veces sorteada: 5 (Pl. L13 16/10/2024; Pl. L21 18/12/2024 sin relato; Pl. L86 04/02/2026; WA t1 y t7, ambos 05/08/2026) · Repreguntada en: ~3 coloquios por U1.3 (Pl. L36, L110; WA t8) y ~4 por plan de proyecto (Pl. L32b; WA t1, t8, t9), más 1 por riesgos (Pl. L93) (EXAMENES.md §2-3; aproximado)
+Temas del programa: U1.3, U2.1 · Veces sorteada: 6 (Pl. L180 02/12/2026; Pl. L13 16/10/2024; Pl. L21 18/12/2024 sin relato; Pl. L86 04/02/2026; WA t1 y t7, ambos 05/08/2026) · Repreguntada en: ~3 coloquios por U1.3 (Pl. L36, L110; WA t8) y ~4 por plan de proyecto (Pl. L32b; WA t1, t8, t9), más 1 por riesgos (Pl. L93) (EXAMENES.md §2-3; aproximado)
 Programa oficial: U1.3 "Vínculo proceso-proyecto-producto en la gestión de un proyecto de desarrollo de software" · U2.1 "Gestión de Proyectos basados en procesos definidos. Planificación para el desarrollo y el mantenimiento de productos de software. Métricas y Estimaciones de Software".
 
 ## Guion de exposición (5-8 min)

@@ -1,5 +1,5 @@
 # Bolilla 10009 — Planificación de Productos en ambientes Lean-Ágiles
-Temas del programa: U2.7 (más los niveles de planificación y el release planning de PPT_07, que el índice ubica en U2.5/U2.7) · Veces sorteada: 6 (Pl. L24, L28, L59, L63, L106, L168; Pl. L80 es duplicado) · Repreguntada en: 2 coloquios como subtema U2.7 (Pl. L34; WA t1), según EXAMENES.md §2. Conteos aproximados.
+Temas del programa: U2.7 (más los niveles de planificación y el release planning de PPT_07, que el índice ubica en U2.5/U2.7) · Veces sorteada: 7 (Pl. L182 16/12/2026; Pl. L24, L28, L59, L63, L106, L168; Pl. L80 es duplicado) · Repreguntada en: 2 coloquios como subtema U2.7 (Pl. L34; WA t1), según EXAMENES.md §2. Conteos aproximados.
 Programa oficial: U2 — "Gestión de Productos de Software – Planificación de Productos – Herramientas para Definición de Productos de Software: ▪ Lean UX ▪ Design Thinking".
 
 > **Atención al enfoque.** En Pl. L106 (Meles) arrancar por el MVP fue considerado "no del tema": buscaba **niveles de planificación, sobre todo release planning, y entradas/salidas de un sprint**. En cambio, en Pl. L28, L59 y L63 (Covaro, Massano) el MVP fue el centro. La exposición tiene que cubrir **las dos patas**, y conviene arrancar por la planificación.

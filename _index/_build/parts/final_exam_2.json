@@ -1078,6 +1078,659 @@
    "examiners": [
     "Mica y un ayudante"
    ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 180 (fila 02/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Componentes de un proyecto de software; lo frenaron en la triple restricción. Nota: 6.",
+   "topics": [
+    "U1.3",
+    "U2.1"
+   ],
+   "concepts": [
+    "Triple restricción"
+   ],
+   "exam_id": "CSV-L180",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Componentes de un proyecto de software",
+   "drawn_topic_as_written": "Componentes de un proyecto de software",
+   "examiners": [
+    "Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 180 (fila 02/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Si se reduce el tiempo, cómo afecta a las otras restricciones (recortar alcance).",
+   "topics": [
+    "U2.1"
+   ],
+   "concepts": [
+    "Triple restricción"
+   ],
+   "exam_id": "CSV-L180",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Componentes de un proyecto de software",
+   "drawn_topic_as_written": "Componentes de un proyecto de software",
+   "examiners": [
+    "Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 180 (fila 02/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Gestión de riesgos del plan: todo, con ejemplos reales, y cómo priorizar con la misma exposición (principio de Pareto).",
+   "topics": [
+    "U2.1"
+   ],
+   "concepts": [
+    "Gestión de riesgos"
+   ],
+   "exam_id": "CSV-L180",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Componentes de un proyecto de software",
+   "drawn_topic_as_written": "Componentes de un proyecto de software",
+   "examiners": [
+    "Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 180 (fila 02/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Métricas y control del plan; métricas ágiles; dominios de métricas con un ejemplo de cada uno.",
+   "topics": [
+    "U2.1",
+    "U2.5"
+   ],
+   "concepts": [
+    "Métricas"
+   ],
+   "exam_id": "CSV-L180",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Componentes de un proyecto de software",
+   "drawn_topic_as_written": "Componentes de un proyecto de software",
+   "examiners": [
+    "Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 180 (fila 02/12/2026) / 5",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Testing ágil: diferencia con el tradicional, valores, principios y cuadrantes.",
+   "topics": [
+    "U4.6"
+   ],
+   "concepts": [
+    "Testing ágil"
+   ],
+   "exam_id": "CSV-L180",
+   "role": "repregunta_tribunal",
+   "order": 5,
+   "date": "02/12/2026",
+   "date_iso": "2026-12-02",
+   "year_inferred": false,
+   "drawn_topic": "Componentes de un proyecto de software",
+   "drawn_topic_as_written": "Componentes de un proyecto de software",
+   "examiners": [
+    "Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 181 (fila 16/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Testing en ambientes ágiles, directo con preguntas: cuadrantes y diferencias con el testing tradicional.",
+   "topics": [
+    "U4.6"
+   ],
+   "concepts": [
+    "Testing ágil"
+   ],
+   "exam_id": "CSV-L181",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Testing en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes ágiles",
+   "examiners": [
+    "Covaro y un ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 181 (fila 16/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Prácticas continuas.",
+   "topics": [
+    "U3.3"
+   ],
+   "concepts": [
+    "Prácticas continuas"
+   ],
+   "exam_id": "CSV-L181",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Testing en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes ágiles",
+   "examiners": [
+    "Covaro y un ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 181 (fila 16/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Niveles de testing: ¿se mantienen en ágil?",
+   "topics": [
+    "U4.4",
+    "U4.6"
+   ],
+   "concepts": [
+    "Niveles de testing"
+   ],
+   "exam_id": "CSV-L181",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Testing en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes ágiles",
+   "examiners": [
+    "Covaro y un ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 181 (fila 16/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Dominios de las métricas (producto, proyecto, proceso): objetivo y un ejemplo de cada uno.",
+   "topics": [
+    "U2.1"
+   ],
+   "concepts": [
+    "Métricas"
+   ],
+   "exam_id": "CSV-L181",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Testing en ambientes ágiles",
+   "drawn_topic_as_written": "Testing en ambientes ágiles",
+   "examiners": [
+    "Covaro y un ayudante"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 182 (fila 16/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Planificación en ambientes ágiles; qué user story del MVP priorizamos.",
+   "topics": [
+    "U2.7"
+   ],
+   "concepts": [
+    "MVP"
+   ],
+   "exam_id": "CSV-L182",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de productos en ambientes ágiles",
+   "drawn_topic_as_written": "Planificación de productos en ambientes ágiles",
+   "examiners": [
+    "Coty y Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 182 (fila 16/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué es una user story.",
+   "topics": [
+    "U2.3"
+   ],
+   "concepts": [
+    "User Story"
+   ],
+   "exam_id": "CSV-L182",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de productos en ambientes ágiles",
+   "drawn_topic_as_written": "Planificación de productos en ambientes ágiles",
+   "examiners": [
+    "Coty y Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 182 (fila 16/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué es una estimación; diferencia entre estimación y métrica.",
+   "topics": [
+    "U2.1"
+   ],
+   "concepts": [
+    "Estimación",
+    "Métricas"
+   ],
+   "exam_id": "CSV-L182",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de productos en ambientes ágiles",
+   "drawn_topic_as_written": "Planificación de productos en ambientes ágiles",
+   "examiners": [
+    "Coty y Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 182 (fila 16/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Métricas tradicionales y métricas de Lean y Ágil.",
+   "topics": [
+    "U2.1",
+    "U2.5",
+    "U2.6"
+   ],
+   "concepts": [
+    "Métricas"
+   ],
+   "exam_id": "CSV-L182",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Planificación de productos en ambientes ágiles",
+   "drawn_topic_as_written": "Planificación de productos en ambientes ágiles",
+   "examiners": [
+    "Coty y Valeria"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 184 (fila 16/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Procesos definidos y empíricos; lo dejaron desarrollar.",
+   "topics": [
+    "U1.2"
+   ],
+   "concepts": [
+    "Proceso definido",
+    "Proceso empírico"
+   ],
+   "exam_id": "CSV-L184",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": [
+    "Garnero y Crespo"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 184 (fila 16/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Las tres prácticas continuas.",
+   "topics": [
+    "U3.3"
+   ],
+   "concepts": [
+    "Prácticas continuas"
+   ],
+   "exam_id": "CSV-L184",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": [
+    "Garnero y Crespo"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 184 (fila 16/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Estimaciones: enfoque tradicional y ágil.",
+   "topics": [
+    "U2.1",
+    "U2.4"
+   ],
+   "concepts": [
+    "Estimaciones tradicionales",
+    "Estimaciones ágiles"
+   ],
+   "exam_id": "CSV-L184",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": [
+    "Garnero y Crespo"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 185 (fila 16/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Estimaciones de software (qué es, para qué se estima, riesgos, errores comunes, métodos). Nota: 10.",
+   "topics": [
+    "U2.1",
+    "U2.4"
+   ],
+   "concepts": [
+    "Estimación"
+   ],
+   "exam_id": "CSV-L185",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Estimaciones de Software",
+   "drawn_topic_as_written": "Estimaciones de Software",
+   "examiners": [
+    "Coty"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 185 (fila 16/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué son las prácticas continuas, cuáles son los tres niveles y su relación con el testing.",
+   "topics": [
+    "U3.3"
+   ],
+   "concepts": [
+    "Prácticas continuas"
+   ],
+   "exam_id": "CSV-L185",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Estimaciones de Software",
+   "drawn_topic_as_written": "Estimaciones de Software",
+   "examiners": [
+    "Coty"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 185 (fila 16/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Con qué disciplina se relacionan las prácticas continuas, por qué SCM y qué es SCM.",
+   "topics": [
+    "U3.1",
+    "U3.3"
+   ],
+   "concepts": [
+    "Gestión de la configuración de software (SCM)"
+   ],
+   "exam_id": "CSV-L185",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Estimaciones de Software",
+   "drawn_topic_as_written": "Estimaciones de Software",
+   "examiners": [
+    "Coty"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 185 (fila 16/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "¿SCM se aplica igual en tradicional y en ágil?",
+   "topics": [
+    "U3.2"
+   ],
+   "concepts": [
+    "Gestión de la configuración de software (SCM)"
+   ],
+   "exam_id": "CSV-L185",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Estimaciones de Software",
+   "drawn_topic_as_written": "Estimaciones de Software",
+   "examiners": [
+    "Coty"
+   ]
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 186 (fila 16/12/2026) / 1",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Tema sorteado: Procesos definidos vs empíricos: proceso, proceso de software y pilares del empirismo.",
+   "topics": [
+    "U1.2"
+   ],
+   "concepts": [
+    "Proceso definido",
+    "Proceso empírico"
+   ],
+   "exam_id": "CSV-L186",
+   "role": "tema_sorteado",
+   "order": 1,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 186 (fila 16/12/2026) / 2",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "PUD y Scrum: cómo funciona la iteración en cada uno.",
+   "topics": [
+    "U1.2"
+   ],
+   "concepts": [
+    "Ciclo de vida"
+   ],
+   "exam_id": "CSV-L186",
+   "role": "repregunta_tribunal",
+   "order": 2,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 186 (fila 16/12/2026) / 3",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Explicar cada ceremonia de Scrum.",
+   "topics": [
+    "U2.5"
+   ],
+   "concepts": [
+    "Scrum"
+   ],
+   "exam_id": "CSV-L186",
+   "role": "repregunta_tribunal",
+   "order": 3,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 186 (fila 16/12/2026) / 4",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Auditorías: qué tipos conoce.",
+   "topics": [
+    "U4.3"
+   ],
+   "concepts": [
+    "Auditoría"
+   ],
+   "exam_id": "CSV-L186",
+   "role": "repregunta_tribunal",
+   "order": 4,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": []
+  },
+  {
+   "source": "Examenes/Final/Temas_sorteados_al_inscribirse_planilla.csv",
+   "loc": "línea 186 (fila 16/12/2026) / 5",
+   "exam": "FINAL",
+   "year": "2026",
+   "course": "",
+   "kind": "coloquio",
+   "text": "Qué otra actividad se relaciona con las auditorías (SCM) y si son compatibles con ágil.",
+   "topics": [
+    "U3.1",
+    "U3.2"
+   ],
+   "concepts": [
+    "Gestión de la configuración de software (SCM)"
+   ],
+   "exam_id": "CSV-L186",
+   "role": "repregunta_tribunal",
+   "order": 5,
+   "date": "16/12/2026",
+   "date_iso": "2026-12-16",
+   "year_inferred": false,
+   "drawn_topic": "Procesos definidos vs procesos empíricos",
+   "drawn_topic_as_written": "Procesos definidos vs procesos empíricos",
+   "examiners": []
   }
  ]
 }

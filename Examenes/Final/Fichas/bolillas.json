@@ -40,7 +40,7 @@
         "U2.1",
         "U2.4"
       ],
-      "veces_sorteada": 5,
+      "veces_sorteada": 6,
       "ficha": "10004_Estimaciones.md"
     },
     {
@@ -59,7 +59,7 @@
         "U1.2",
         "U2.2"
       ],
-      "veces_sorteada": 6,
+      "veces_sorteada": 8,
       "ficha": "10006_Definidos_vs_Empiricos.md"
     },
     {
@@ -69,7 +69,7 @@
         "U1.3",
         "U2.1"
       ],
-      "veces_sorteada": 5,
+      "veces_sorteada": 6,
       "ficha": "10007_Componentes_de_Proyecto.md"
     },
     {
@@ -89,7 +89,7 @@
       "temas": [
         "U2.7"
       ],
-      "veces_sorteada": 6,
+      "veces_sorteada": 7,
       "ficha": "10009_Planificacion_de_Productos.md"
     },
     {
@@ -144,7 +144,7 @@
       "temas": [
         "U4.6"
       ],
-      "veces_sorteada": 12,
+      "veces_sorteada": 13,
       "ficha": "10017_Testing_Agil.md"
     },
     {

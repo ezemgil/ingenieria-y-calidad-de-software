@@ -150,7 +150,7 @@ Material (40 tramos):
 
 Conceptos (38): Actividades estructurales del proceso · Actividades fundamentales del proceso de software · Actividades sombrilla · Cascada con fases solapadas · Cascada con retroalimentación · Cascada con subproyectos · Ciclo de vida · Ciclo de vida iterativo/incremental · Ciclo de vida recursivo · Ciclo de vida secuencial · Code and Fix · Criterios de elección del ciclo de vida · Criterios de selección de ciclo de vida · Desarrollo basado en componentes · Diseño para cronograma · Diseño para herramientas · Entrega incremental · Factores determinantes del proceso · Flujo del proceso · Modelo concurrente · Modelo de entrega por etapas · Modelo en cascada · Modelo en cascada puro · Modelo en espiral · Modelo evolutivo · Modelo incremental · Patrón de conocimiento empírico · Patrón de conocimiento en procesos empíricos · Patrón del proceso · Pilares del empirismo · Proceso de software · Proceso definido · Proceso del equipo de software (TSP) · Proceso empírico · Proceso personal del software (PSP) · Proceso Unificado · Prototipación evolutiva · Prototipado
 
-Preguntas de examen: 23 (FINAL: 17, P1: 6) — ver EXAMENES.md
+Preguntas de examen: 26 (FINAL: 20, P1: 6) — ver EXAMENES.md
 
 ### U1.3 Vínculo proceso-proyecto-producto
 Carpeta: `U1_IS_en_Contexto/U1.3_Proceso_Proyecto_Producto/`
@@ -196,7 +196,7 @@ Material (22 tramos):
 
 Conceptos (7): Ciclo de vida del producto vs del proyecto · Dualidad producto-proceso · Las cuatro P · Personas (factor humano-intensivo) · Proyecto de software · Relación proceso-proyecto-producto · Vínculo proceso-proyecto-producto
 
-Preguntas de examen: 6 (FINAL: 4, P1: 2) — ver EXAMENES.md
+Preguntas de examen: 7 (FINAL: 5, P1: 2) — ver EXAMENES.md
 
 ## U2 — Gestión Lean-Ágil de Productos de Software  (`U2_Gestion_Lean_Agil/`, 36 h)
 
@@ -329,7 +329,7 @@ Material (100 tramos):
 
 Conceptos (63): Actividades omitidas · Administración de proyectos · Administración de proyectos de software · Alcance del producto · Alcance del producto vs alcance del proyecto · Alcance del proyecto · Ámbito del software · Análisis de valor ganado · Bottom-up / Top-down · COCOMO II · Cono de la incertidumbre · Datos históricos · Dominios de métricas de software · Eficiencia en la remoción de defectos (DRE) · Entregable · Equipo de proyecto · Errores clásicos · Esfuerzo · Estimación bottom-up y top-down · Estimación de software · Estimación de tres puntos (PERT) · Estimación por analogía · Estimación por descomposición · Estimación tradicional · Exposición al riesgo · Hito · Indicador · Juicio experto · Líder de proyecto · Línea base de métricas · Medición · Medida · Medida, métrica e indicador · Método optimista-pesimista-habitual · Métodos algorítmicos de estimación · Métodos de estimación tradicionales · Métrica de software · Métrica directa e indirecta · Métricas básicas · Métricas básicas de un proyecto · Métricas de control y de predicción · Métricas de proceso · Métricas de producto · Métricas de proyecto · Métricas orientadas al tamaño · Mitigación y contingencia · Monitoreo y control · Plan de contingencia · Plan de mitigación · Plan de proyecto · Plan MMMR (RMMM) · Planes de soporte · Planificación de proyectos de software · Principio W5HH · Principios de medición · Programación de proyectos · Proyecto · Puntos de función · Riesgo · Stakeholders · Tipos de riesgo · Triple restricción · Wideband Delphi
 
-Preguntas de examen: 63 (FINAL: 49, P1: 12, RECUP: 2) — ver EXAMENES.md
+Preguntas de examen: 72 (FINAL: 58, P1: 12, RECUP: 2) — ver EXAMENES.md
 
 ### U2.2 Manifiesto Ágil y filosofía Lean
 Carpeta: `U2_Gestion_Lean_Agil/U2.2_Manifiesto_Agil_Lean/`
@@ -474,7 +474,7 @@ Material (43 tramos):
 
 Conceptos (24): 3 C de la User Story · BRUF (Big Requirements Up Front) · Criterios de aceptación · Definition of Ready · Épica · ERS · INVEST · Investment Themes · Modelado de roles · Modelado de roles de usuario · Plantilla de User Story · Porción vertical (slicing) · Pruebas de aceptación de una US · Requerimiento de negocio · Requerimiento de usuario · Requerimientos ágiles · Requerimientos Just in Time · Spike · Tema (Theme) · Tipos de requerimientos · Triángulo de hierro tradicional vs ágil · Up Front Specification · User Story · Usuarios proxy
 
-Preguntas de examen: 56 (FINAL: 24, P1: 26, RECUP: 4, SIMULACRO: 2) — ver EXAMENES.md
+Preguntas de examen: 57 (FINAL: 25, P1: 26, RECUP: 4, SIMULACRO: 2) — ver EXAMENES.md
 
 ### U2.4 Estimaciones ágiles
 Carpeta: `U2_Gestion_Lean_Agil/U2.4_Estimaciones_Agiles/`
@@ -530,7 +530,7 @@ Material (29 tramos):
 
 Conceptos (15): Estimación · Estimación ágil (Pressman) · Estimación relativa · Estimaciones en Lean · Historia canónica (base story) · Horas/días ideales · Juego de planeación · Planificación de iteración · Planning Poker · Reestimación · Serie de Fibonacci (estimación) · Story Point · Tamaño (estimación ágil) · Tamaño vs esfuerzo · User Story canónica
 
-Preguntas de examen: 46 (FINAL: 18, P1: 25, RECUP: 1, SIMULACRO: 2) — ver EXAMENES.md
+Preguntas de examen: 48 (FINAL: 20, P1: 25, RECUP: 1, SIMULACRO: 2) — ver EXAMENES.md
 
 ### U2.5 Scrum (equipo y escala) y métricas ágiles
 Carpeta: `U2_Gestion_Lean_Agil/U2.5_Scrum_Nexus_Metricas_Agiles/`
@@ -651,7 +651,7 @@ Material (85 tramos):
 
 Conceptos (46): Burn-Down Chart · Burn-Up Chart · Burndown chart · Cadencia · Capacidad (Capacity) · Capacidad del equipo · Daily Scrum · Definition of Done · Developers · Equipo Scrum · Escalamiento ágil · Etapas de la retrospectiva · Eventos de Nexus · Eventos de Scrum · Incremento · Incremento Integrado · LeSS · LeSS Huge · Nexus · Nexus Integration Team (NIT) · Nexus Sprint Backlog · Niveles de planificación · Niveles de planificación ágil · Overall Retrospective · Pilares de Scrum · Plan de release · Product Backlog · Product Goal · Product Owner · Refinamiento del Product Backlog · Refinamiento entre equipos · Regla de oro ágil sobre métricas · Running Tested Features (RTF) · Scrum · Scrum Master · Sprint · Sprint Backlog · Sprint Burndown Chart · Sprint Goal · Sprint Planning · Sprint Retrospective · Sprint Review · Taskboard · Timebox · Valores de Scrum · Velocidad (Velocity)
 
-Preguntas de examen: 67 (FINAL: 48, P1: 14, RECUP: 3, SIN_IDENTIFICAR: 2) — ver EXAMENES.md
+Preguntas de examen: 70 (FINAL: 51, P1: 14, RECUP: 3, SIN_IDENTIFICAR: 2) — ver EXAMENES.md
 
 ### U2.6 Kanban y métricas Lean
 Carpeta: `U2_Gestion_Lean_Agil/U2.6_Kanban_Metricas_Lean/`
@@ -740,7 +740,7 @@ Material (61 tramos):
 
 Conceptos (23): Clases de servicio · Cuello de botella · Cycle Time · Eficiencia del ciclo de proceso · Kanban (método) · Lead Time · Ley de Little · Límite de WIP · Mejora continua (Kaizen) · Métricas orientadas a servicio · Políticas explícitas · Prácticas de Kanban · Prácticas generales de Kanban · Principios de Kanban · Principios directores de Kanban · Scrum vs Kanban · Sistema Pull · STATIK · Tablero Kanban · Tipos de trabajo y asignación de capacidad · Touch Time · Valores de Kanban · Visualizar el flujo
 
-Preguntas de examen: 42 (FINAL: 42) — ver EXAMENES.md
+Preguntas de examen: 43 (FINAL: 43) — ver EXAMENES.md
 
 ### U2.7 Gestión de productos de software
 Carpeta: `U2_Gestion_Lean_Agil/U2.7_Gestion_de_Producto/`
@@ -796,7 +796,7 @@ Material (31 tramos):
 
 Conceptos (26): Aprendizaje validado · Audacia de cero · Ciclo Construir-Experimentar-Aprender · Design Thinking · Dinosaurio carpaccio · Evolución de los productos de software · Gestión de producto · Hipótesis de crecimiento · Hipótesis de valor · Hipótesis de valor y de crecimiento · Lean Startup · Lean UX · Matriz de priorización del MVP · MMF (Característica Mínima Comercializable) · MMP (Producto Mínimo Comercializable) · MMR (Release Mínimo Comercializable) · MRF (Características Mínimas del Release) · MVF (Característica Mínima Viable) · MVP (Producto Mínimo Viable) · Pivot · Pivotar · Propuesta de Valor para el Usuario (UVP) · Roadmap de producto · Supuestos de salto de fe · UVP (Propuesta de valor única) · Valor vs desperdicio
 
-Preguntas de examen: 26 (FINAL: 13, P1: 12, SIMULACRO: 1) — ver EXAMENES.md
+Preguntas de examen: 27 (FINAL: 14, P1: 12, SIMULACRO: 1) — ver EXAMENES.md
 
 ## U3 — Gestión del Software como producto  (`U3_Software_como_Producto/`, 18 h)
 
@@ -893,7 +893,7 @@ Material (65 tramos):
 
 Conceptos (52): Actividades de SCM · Actualización de línea base · Análisis de impacto · Auditoría de configuración · Auditoría física de configuración (PCA) · Auditoría funcional de configuración (FCA) · Biblioteca de soporte de programas (PSL) · Check-out / Check-in · Checkin/Checkout · Clases de cambio · Comité de Control de Cambios (CCB) · Configuración del software · Control de cambios · Disciplina de soporte (paraguas) · Espacios de trabajo de CM · Estructura del repositorio · Etiqueta (tag) · Gestión de Configuración de Software (SCM) · Gestor de configuración · Identificación de ítems de configuración · Informe de estado (status accounting) · Informe de estado de la configuración · Informe de inventario · Integridad del producto · Integridad del producto de software · Ítem de configuración · Ley fundamental de la CM · Línea base · Línea base a establecer · Línea principal (mainline) · Líneas base funcional, asignada y de producto · Matriz de rastreabilidad de requerimientos · Merge (integración de ramas) · Objeto de diseño · Orden de cambio de ingeniería (OCI) · Plan de Gestión de Configuración · Problemas en el manejo de componentes · Quality gate · Rama (branch) · Reglas de nombrado · Release · Repositorio · Software Development Library (SDL) · Software Version Description (SVD) · Solicitud de cambio · Tag · Tipos de ítems de configuración · Trazabilidad · Validación · Variante · Verificación · Versión
 
-Preguntas de examen: 48 (FINAL: 38, P1: 7, RECUP: 3) — ver EXAMENES.md
+Preguntas de examen: 50 (FINAL: 40, P1: 7, RECUP: 3) — ver EXAMENES.md
 
 ### U3.2 SCM en ambientes ágiles
 Carpeta: `U3_Software_como_Producto/U3.2_SCM_Agil/`
@@ -929,7 +929,7 @@ Material (14 tramos):
 
 Conceptos (8): Codeline · Combinación (merging) · Mainline (línea principal) · Patrones de SCM · Private System Build · Ramificación (branching) · SCM en ambientes ágiles · Workspace privado
 
-Preguntas de examen: 14 (FINAL: 13, P1: 1) — ver EXAMENES.md
+Preguntas de examen: 16 (FINAL: 15, P1: 1) — ver EXAMENES.md
 
 ### U3.3 Prácticas continuas (CI / CD / Continuous Deployment)
 Carpeta: `U3_Software_como_Producto/U3.3_CI_CD/`
@@ -964,7 +964,7 @@ Material (14 tramos):
 
 Conceptos (8): Build (construcción) · Build completo vs incremental · Construcción del sistema · Despliegue continuo · Entrega continua · Integración continua · Integration Build · Release Build
 
-Preguntas de examen: 29 (FINAL: 29) — ver EXAMENES.md
+Preguntas de examen: 33 (FINAL: 33) — ver EXAMENES.md
 
 ### U3.4 Despliegue de producto
 Carpeta: `U3_Software_como_Producto/U3.4_Despliegue/`
@@ -1159,7 +1159,7 @@ Material (24 tramos):
 
 Conceptos (13): Auditoría de calidad · Auditoría de proyecto · Auditoría de software · Auditoría externa de aseguramiento de calidad · Buena práctica (auditoría) · Checklist de auditoría · Desviación (auditoría) · Evidencia objetiva · Métricas de auditoría · Observación (auditoría) · Proceso de auditoría · Reporte de auditoría · Roles de auditoría
 
-Preguntas de examen: 14 (FINAL: 13, P1: 1) — ver EXAMENES.md
+Preguntas de examen: 15 (FINAL: 14, P1: 1) — ver EXAMENES.md
 
 ### U4.4 Testing: planificación, niveles, tipos y técnicas
 Carpeta: `U4_Aseguramiento_Calidad/U4.4_Testing/`
@@ -1256,7 +1256,7 @@ Material (73 tramos):
 
 Conceptos (71): Adivinanza de defectos · Agrupamiento de defectos · Ambientes de desarrollo y prueba · Ambientes de prueba · Ambientes de testing · Análisis de valores límite · Caja blanca · Caja negra · Camino básico (basis path) · Caso de prueba · Ciclo de prueba · Clase de equivalencia · Cobertura (testing coverage) · Cobertura de condición · Cobertura de decisión · Cobertura de decisión-condición · Cobertura de sentencias · Combinación por pares (pairwise) · Complejidad ciclomática · Condición de prueba · Criterio de aceptación de testing · Defecto · Depuración · Error · Error vs Defecto · Falacia de la ausencia de errores · Grafo causa-efecto · Integración bottom-up · Integración top-down · JUnit · Modelo en V · Oráculo de prueba · Paradoja del pesticida · Partición de equivalencias · Plan de pruebas · Principios del testing · Prioridad · Proceso de pruebas · Prueba alfa · Prueba basada en casos de uso · Prueba beta · Prueba de aceptación de usuario · Prueba de caja blanca · Prueba de caja negra · Prueba de carga · Prueba de componentes · Prueba de configuración · Prueba de performance · Prueba de regresión · Prueba de stress · Prueba de usabilidad · Prueba de validación · Pruebas alfa y beta · Pruebas de aceptación · Pruebas de desarrollo · Pruebas no funcionales · Psicología del testing · Reporte de defectos · Sanity test · Severidad · Smoke test · Tabla de decisión · Testing ad hoc · Testing de software · Testing exhaustivo · Testing exploratorio · Testing funcional · Testing independiente · Testing no funcional · Verificación vs validación · Verificación y validación (V&V)
 
-Preguntas de examen: 24 (FINAL: 20, SIN_IDENTIFICAR: 1, P2: 3) — ver EXAMENES.md
+Preguntas de examen: 25 (FINAL: 21, SIN_IDENTIFICAR: 1, P2: 3) — ver EXAMENES.md
 
 ### U4.5 Revisiones técnicas
 Carpeta: `U4_Aseguramiento_Calidad/U4.5_Revisiones_Tecnicas/`
@@ -1383,4 +1383,4 @@ Material (48 tramos):
 
 Conceptos (18): Assert · ATDD · Automatización de pruebas · BDD (Behavior-Driven Development) · Ciclo Red-Green-Refactor · Cuadrantes del testing ágil · Desafíos culturales del testing ágil · Enfoque de equipo completo (whole-team) · Fake it · Patrones de TDD · Pirámide de automatización de pruebas · Prácticas del testing ágil · Refactoring · TDD (Test-Driven Development) · Test First Development · Testing ágil · Tres leyes de TDD · Triangulación (TDD)
 
-Preguntas de examen: 27 (FINAL: 27) — ver EXAMENES.md
+Preguntas de examen: 30 (FINAL: 30) — ver EXAMENES.md

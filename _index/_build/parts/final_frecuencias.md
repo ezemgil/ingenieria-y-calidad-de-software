@@ -11,12 +11,12 @@ Los datos completos, con una entrada por pregunta, están en `final_exam.json`, 
 
 ## 0. Método y advertencias
 
-- **Ocurrencias únicas: 98 coloquios** (88 de la base original: 78 de la planilla y 10 de WA; más 10 agregados después, ver §8). Se excluyeron 2 duplicados:
+- **Ocurrencias únicas: 104 coloquios** (88 de la base original: 78 de la planilla y 10 de WA; más 16 agregados después, ver §8 y §9). Se excluyeron 2 duplicados:
   - Pl. L80 repite a Pl. L63.
   - WA t10 repite a Pl. L128.
 - **Celda partida**: Pl. L32 tiene dos relatos en la misma celda, separados por "|". Se tratan como dos coloquios: L32a (tema desconocido) y L32b (Testing).
-- **Tema sorteado**: se conoce en 95 coloquios. Falta en Pl. L18, L31 y L32a.
-- **Relatos**: 83 coloquios traen al menos una repregunta. Los demás solo registran el tema sorteado.
+- **Tema sorteado**: se conoce en 101 coloquios. Falta en Pl. L18, L31 y L32a.
+- **Relatos**: 89 coloquios traen al menos una repregunta. Los demás solo registran el tema sorteado.
 - **Cómo se cuenta**:
   - "Sorteado" = la bolilla que le tocó al alumno.
   - "Repregunta" = número de coloquios en los que el tribunal (o el alumno, al encadenar) pasó a ese subtema sin que fuera el tema sorteado.
@@ -37,15 +37,15 @@ Los datos completos, con una entrada por pregunta, están en `final_exam.json`, 
 
 | Bolilla (título normalizado) | Código reconstruido | Veces sorteada | Fechas (planilla) / otras fuentes |
 |---|---|---|---|
-| Testing de software en ambientes ágiles | 10017 | 12 | 16/10/24, 27/11/24 (dudoso, Pl. L15), 18/12/24, 23/07/25, 17/12/25 ×3, 18/02/26; WA t11, 22/07/26, 05/08/26, 02/12/26 |
+| Testing de software en ambientes ágiles | 10017 | 13 | 16/10/24, 27/11/24 (dudoso, Pl. L15), 18/12/24, 23/07/25, 17/12/25 ×3, 18/02/26; WA t11, 22/07/26, 05/08/26, 02/12/26, 16/12/26 |
 | Métricas de software | 10003 | 8 | 24/07/24, 05/02/25, 23/07/25, 17/12/25, 04/02/26, 04/03/26, 10/06/26, 05/08/26 |
 | Testing de software | 10010 | 7 | 18/12/24, 05/02/25, 19/02/25, 05/03/25, 17/12/25, 04/02/26; WA t3 |
 | Gestión de configuración de software (SCM) | 10002 | 6 | 24/07/24, 18/12/24, 05/03/25, 23/04/25, 01/10/25, 04/03/26 |
 | Filosofía Lean y Filosofía Ágil | 10015 | 6 | 07/08/24, 05/02/25, 19/02/25, 23/07/25, 17/12/25; WA t2 ("pensamiento ágil y lean") |
-| Procesos definidos vs empíricos | 10006 | 6 | 24/07/24, 05/02/25, 05/03/25, ¿2026? (Pl. L110 sin fecha); WA t8, 22/06/26 |
-| Componentes de un proyecto de software | 10007 | 5 | 16/10/24, 18/12/24, 04/02/26; WA t1, t7 |
-| Estimaciones de software | 10004 | 5 | 04/12/24, 18/12/24, 07/08/25, 18/02/26; WA t9 |
-| Planificación de productos lean-ágil | 10009 | 6 | 18/12/24, 03/12/25, 17/12/25, 18/02/26 (+ duplicado Pl. L80), 02/12/26 |
+| Procesos definidos vs empíricos | 10006 | 8 | 24/07/24, 05/02/25, 05/03/25, ¿2026? (Pl. L110 sin fecha); WA t8, 22/06/26, 16/12/26 ×2 |
+| Componentes de un proyecto de software | 10007 | 6 | 16/10/24, 18/12/24, 04/02/26; WA t1, t7; 02/12/26 |
+| Estimaciones de software | 10004 | 6 | 04/12/24, 18/12/24, 07/08/25, 18/02/26; WA t9; 16/12/26 |
+| Planificación de productos lean-ágil | 10009 | 7 | 18/12/24, 03/12/25, 17/12/25, 18/02/26 (+ duplicado Pl. L80), 02/12/26, 16/12/26 |
 | Prácticas continuas | 10021 | 5 | 07/08/24, 06/08/25, 18/02/26; WA t6, 05/08/26 |
 | Auditorías de software | 10011 | 4 | 07/08/24, 17/12/25, 04/02/26, 18/02/26 |
 | Calidad de procesos / Aseguramiento de calidad de procesos y productos | 10008 (escrito "1008") | 4 | 18/12/24, 17/12/25, 04/03/26; WA t4 |
@@ -57,7 +57,7 @@ Los datos completos, con una entrada por pregunta, están en `final_exam.json`, 
 | Gestión ágil de proyectos: Scrum | ¿10001? | 2 | 27/11/24, 18/02/26 |
 | Disciplinas de la IS | — | 1 | 04/12/24 |
 
-Total: 95 sorteos conocidos (85 hasta ago-2026 sin las filas nuevas + 10 coloquios agregados después; ver §8).
+Total: 101 sorteos conocidos (85 hasta ago-2026 sin las filas nuevas + 16 coloquios agregados después; ver §8 y §9).
 
 ## 2. Subtemas del programa: sorteado vs repregunta
 
@@ -65,41 +65,41 @@ Total: 95 sorteos conocidos (85 hasta ago-2026 sin las filas nuevas + 10 coloqui
   - Estimaciones → U2.1 y U2.4.
   - Lean/Kanban → U2.2 y U2.6.
 - **"Sorteado (secundario)"** marca lo que la bolilla cubre de forma parcial: SCM → U3.2; Prácticas continuas → U3.4; Métricas → U2.5/U2.6 (métricas ágiles y de Kanban).
-- **"Repregunta"** = número de coloquios (de los 83 con relato) en los que se preguntó ese subtema sin que fuera la bolilla.
+- **"Repregunta"** = número de coloquios (de los 89 con relato) en los que se preguntó ese subtema sin que fuera la bolilla.
 
 | Subtema | Sorteado | Sorteado (secundario) | Repregunta | Ejemplos de repregunta |
 |---|---|---|---|---|
 | U1.1 Disciplina IS | 1 | – | 0 | – |
-| U1.2 Ciclos de vida / empíricos vs definidos | 8 | – | 6 | Pl. L9, L17, L36, L75; WA t9 |
+| U1.2 Ciclos de vida / empíricos vs definidos | 10 | – | 6 | Pl. L9, L17, L36, L75; WA t9 |
 | U1.3 Proceso-proyecto-producto | 0 | – | 3 | Pl. L36, L110; WA t8 |
-| U2.1 Gestión tradicional, métricas, estimaciones tradicionales, plan de proyecto | 18 (Métricas 7, Estimaciones 5, Componentes 5) | – | 17 | Pl. L30, L37, L47, L68, L71, L119; WA t2, t8, t11 |
+| U2.1 Gestión tradicional, métricas, estimaciones tradicionales, plan de proyecto | 20 (Métricas 8, Estimaciones 6, Componentes 6) | – | 20 | Pl. L30, L37, L47, L68, L71, L119; WA t2, t8, t11 |
 | U2.2 Manifiesto Ágil / Lean | 11 | – | 13 (*) | Pl. L18, L45, L60, L81, L94, L107, L124 |
-| U2.3 Requerimientos ágiles / US | 3 | – | 18 | Pl. L25, L44, L65, L74, L86, L93, L94, L105, L126; WA t1, t2 |
-| U2.4 Estimaciones ágiles | 5 | – | 9 | Pl. L30, L44; WA t2, t6, t11 |
-| U2.5 Scrum, escalado y métricas ágiles | 7 (Nexus 4, Scrum 2) | 8 (Métricas) | **25** | Pl. L12, L13, L25, L31, L42, L55, L75, L86, L105, L110; WA t5, t6, t7, t9 |
-| U2.6 Kanban y métricas Lean | 5 | 8 (Métricas) | **24** | Pl. L5, L8, L15, L16, L25, L28, L42, L43, L44, L74, L101, L106; WA t1, t2 |
-| U2.7 Gestión de producto (MVP, etc.) | 6 | – | 2 | Pl. L34; WA t1 |
-| U3.1 SCM: conceptos y actividades | 6 | – | **28** | Pl. L12, L14, L16, L18, L26, L27, L31, L53, L54, L55, L60, L63, L64, L68, L72, L81, L101, L124, L125, L126, L128; WA t3, t4, t11 |
-| U3.2 SCM en ágil | 0 | 6 | 6 | Pl. L18, L63, L72, L81; WA t11 |
-| U3.3 Prácticas continuas | 5 | – | **22** | Pl. L13, L22, L26, L29, L30, L37, L43, L45, L46, L47, L53, L56, L72, L82, L108, L109, L128; WA t7 |
+| U2.3 Requerimientos ágiles / US | 3 | – | 19 | Pl. L25, L44, L65, L74, L86, L93, L94, L105, L126; WA t1, t2 |
+| U2.4 Estimaciones ágiles | 6 | – | 10 | Pl. L30, L44; WA t2, t6, t11 |
+| U2.5 Scrum, escalado y métricas ágiles | 7 (Nexus 4, Scrum 2) | 8 (Métricas) | **28** | Pl. L12, L13, L25, L31, L42, L55, L75, L86, L105, L110; WA t5, t6, t7, t9 |
+| U2.6 Kanban y métricas Lean | 5 | 8 (Métricas) | **25** | Pl. L5, L8, L15, L16, L25, L28, L42, L43, L44, L74, L101, L106; WA t1, t2 |
+| U2.7 Gestión de producto (MVP, etc.) | 7 | – | 2 | Pl. L34; WA t1 |
+| U3.1 SCM: conceptos y actividades | 6 | – | **30** | Pl. L12, L14, L16, L18, L26, L27, L31, L53, L54, L55, L60, L63, L64, L68, L72, L81, L101, L124, L125, L126, L128; WA t3, t4, t11 |
+| U3.2 SCM en ágil | 0 | 6 | 8 | Pl. L18, L63, L72, L81; WA t11 |
+| U3.3 Prácticas continuas | 5 | – | **25** | Pl. L13, L22, L26, L29, L30, L37, L43, L45, L46, L47, L53, L56, L72, L82, L108, L109, L128; WA t7 |
 | U3.4 Estrategias de despliegue | 0 | 5 | 5 | Pl. L13, L22, L26, L30 |
 | U4.1 Calidad / SQA | 4 | – | 2 | Pl. L43 (V&V); además, relacionar con SQA en Pl. L36 y L124 |
 | U4.2 CMMI / modelos | 0 | – | 6 | Pl. L15, L71, L110; WA t4, t6 |
-| U4.3 Auditorías | 4 | – | 6 | Pl. L15, L34, L52, L55, L59; WA t3 |
-| U4.4 Testing (tradicional) | 7 | – | 12 | Pl. L8, L14, L57, L72, L82, L101, L106, L110; WA t4 |
+| U4.3 Auditorías | 4 | – | 7 | Pl. L15, L34, L52, L55, L59; WA t3 |
+| U4.4 Testing (tradicional) | 7 | – | 13 | Pl. L8, L14, L57, L72, L82, L101, L106, L110; WA t4 |
 | U4.5 Revisiones técnicas / V&V | 3 | – | 7 | Pl. L29, L36, L43, L52, L55, L59; WA t3 |
-| U4.6 Testing ágil | 12 | – | 12 | Pl. L14, L22, L54, L57, L61, L94, L101, L106, L110; WA t4, t5 |
+| U4.6 Testing ágil | 13 | – | 13 | Pl. L14, L22, L54, L57, L61, L94, L101, L106, L110; WA t4, t5 |
 
 (*) El conteo de U2.2 está inflado: varias repreguntas de Kanban mencionan su relación con Lean y se contaron en los dos códigos.
 
 **Lectura rápida.** Los cuatro "comodines" que el tribunal pregunta como 2º o 3er tema son:
 
-| Comodín | Coloquios (de 83 con relato) |
+| Comodín | Coloquios (de 89 con relato) |
 |---|---|
-| SCM | 28 como repregunta, más 6 en que fue la bolilla → 34 |
-| Scrum / Nexus / métricas ágiles | 25 |
-| Kanban | 24 |
-| Prácticas continuas | 22 |
+| SCM | 30 como repregunta, más 6 en que fue la bolilla → 36 |
+| Scrum / Nexus / métricas ágiles | 28 |
+| Kanban | 25 |
+| Prácticas continuas | 25 |
 
 Esto coincide con el ranking del PDF (p. 1-2), que pone SCM primero ("aparece en casi todos los exámenes").
 
@@ -252,8 +252,8 @@ Detalle completo en `final_exam.json` → `bolillas`.
 | Confianza | Códigos |
 |---|---|
 | Alta (≥ 3 registros coherentes, o hoja oficial) | 10002 SCM; 10003 Métricas; 10009 Planificación de productos; 10011 Auditorías; 10017 Testing ágil; 10018 Lean/Kanban; 10005 y 10013 (oficiales) |
-| Media (2 registros) | 10007 Componentes; 10010 Testing; 10015 Filosofía Lean y Ágil; 10019 Nexus |
-| Baja (1 registro) | 10004 Estimaciones; 10006 Procesos definidos vs empíricos; 10008 Calidad de procesos (escrito "1008"); 10012 Revisiones técnicas; 10021 Prácticas continuas |
+| Media (2 registros) | 10004 Estimaciones; 10006 Procesos definidos vs empíricos; 10007 Componentes; 10010 Testing; 10015 Filosofía Lean y Ágil; 10019 Nexus |
+| Baja (1 registro) | 10008 Calidad de procesos (escrito "1008"); 10012 Revisiones técnicas; 10021 Prácticas continuas |
 
 **Conflicto: 10001.** Leído literalmente es Scrum (Pl. L14); leído con el desfase sería Testing ágil (Pl. L15), lo que choca con 10017 y con el relato de la L15, que habla de auditoría y CMMI. Queda como incierto, con Scrum como opción más plausible.
 
@@ -310,3 +310,17 @@ Detalle completo en `final_exam.json` → `bolillas`.
   - Pl. L168 (Mica y ayudante): Planificación de productos → release planning y niveles, backlog, INVEST/DoR/DoD, estimación tradicional vs ágil, elevator pitch.
   - Pl. L175 (Mica y ayudante): Nexus → backlog y granularidad, INVEST, SCM, configuración y actividades. Nota: 10.
   - Pl. L179 (Mica y ayudante): Lean/Kanban → el alumno encadenó SCM, SQA y testing; proceso definido, empírico y ciclo de vida.
+
+## 9. Actualización 17/12/2026 (mesa del 16/12/2026 y un relato del 02/12/2026)
+
+- **Qué se sumó**: 6 coloquios, agregados al final de la planilla (Pl. L180, L181, L182, L184, L185, L186). Los conteos de §0-2 ya los incluyen; los ejemplos de §2 y las secciones 3, 4 y 6 no.
+- **Coloquios (tema sorteado → repreguntas)**:
+  - Pl. L180 (02/12/26, Valeria): Componentes → triple restricción, riesgos con ejemplos reales, métricas y sus dominios, testing ágil. Nota: 6.
+  - Pl. L181 (16/12/26, Covaro y ayudante): Testing ágil → cuadrantes, prácticas continuas, niveles de testing, dominios de métricas.
+  - Pl. L182 (16/12/26, Coty y Valeria): Planificación de productos → US del MVP, estimación vs métrica, métricas tradicionales y lean/ágil.
+  - Pl. L184 (16/12/26, Garnero y Crespo): Definidos vs empíricos → prácticas continuas, estimaciones.
+  - Pl. L185 (16/12/26, Coty): Estimaciones → prácticas continuas y testing, SCM, SCM en tradicional vs ágil. Nota: 10.
+  - Pl. L186 (16/12/26): Definidos vs empíricos → pilares del empirismo, PUD vs Scrum, ceremonias, auditorías, SCM, auditorías en ágil.
+- **Patrones**: prácticas continuas fue repregunta en 3 de los 6 (L181, L184, L185); volvió a aparecer "estimación vs métrica" (L182) y el dominio de las métricas (L180, L181).
+- **Preguntas nuevas o poco vistas** (según los alumnos, sin verificar): cómo priorizar riesgos con la misma exposición ("principio de Pareto", L180); ¿se mantienen en ágil los niveles de testing? (L181).
+- **Códigos**: en L185 (10004) y L186 (10006) el código está en la misma línea que el tema.

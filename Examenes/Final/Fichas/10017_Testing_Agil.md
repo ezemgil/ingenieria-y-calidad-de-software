@@ -1,5 +1,5 @@
 # Bolilla 10017 — Testing de Software en ambientes ágiles
-Temas del programa: U4.6 · Veces sorteada: 12 (incluye Pl. L138 22/07/2026, L164 05/08/2026 y L165 02/12/2026; es la **bolilla más sorteada**; uno de los sorteos, Pl. L15, es dudoso) · Repreguntada en: 12 coloquios (según EXAMENES.md §2; conteo aproximado)
+Temas del programa: U4.6 · Veces sorteada: 13 (incluye Pl. L181 16/12/2026, Pl. L138 22/07/2026, L164 05/08/2026 y L165 02/12/2026; es la **bolilla más sorteada**; uno de los sorteos, Pl. L15, es dudoso) · Repreguntada en: 13 coloquios (según EXAMENES.md §2; conteo aproximado)
 Programa oficial: Testing en ambientes Ágiles.
 
 > **Sobre las fuentes.** PPT_08b_Agile_Testing es casi todo imágenes: el manifiesto, los cuadrantes, la pirámide y el rol del tester no tienen texto extraíble. Para esta ficha:

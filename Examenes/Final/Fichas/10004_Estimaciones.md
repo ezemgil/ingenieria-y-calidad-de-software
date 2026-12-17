@@ -1,5 +1,5 @@
 # Bolilla 10004 — Estimaciones de Software
-Temas del programa: U2.1, U2.4 · Veces sorteada: 5 (Pl. L16 04/12/2024; Pl. L27 18/12/2024; Pl. L53 07/08/2025; Pl. L108 18/02/2026; WA t9) · Repreguntada en: ~9 coloquios por estimaciones ágiles (Pl. L30, L44; WA t2, t6, t11) y ~6 por "métrica vs estimación" (Pl. L30, L71; WA t2, t9, t11) (EXAMENES.md §2-3; aproximado). Código 10004 con confianza baja (1 registro, EXAMENES.md §5).
+Temas del programa: U2.1, U2.4 · Veces sorteada: 6 (Pl. L185 16/12/2026; Pl. L16 04/12/2024; Pl. L27 18/12/2024; Pl. L53 07/08/2025; Pl. L108 18/02/2026; WA t9) · Repreguntada en: ~9 coloquios por estimaciones ágiles (Pl. L30, L44; WA t2, t6, t11) y ~6 por "métrica vs estimación" (Pl. L30, L71; WA t2, t9, t11) (EXAMENES.md §2-3; aproximado). Código 10004 con confianza media (2 registros, EXAMENES.md §5).
 Programa oficial: U2.1 "Gestión de Proyectos basados en procesos definidos. Planificación… Métricas y Estimaciones de Software" · U2.4 "Estimaciones en ambientes ágiles".
 
 ## Guion de exposición (5-8 min)
